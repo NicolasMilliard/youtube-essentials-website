@@ -1,0 +1,112 @@
+{
+  "title": "YouTube ilman häiriöitä",
+  "description": "Piilota Shorts-videot, pelit ja suositukset.",
+  "benefit": "Keskity videoihin, joita tulit katsomaan.",
+  "meta": "Piilota Shorts-videot, pelit ja suositukset YouTubessa. Maksuton avoimen lähdekoodin laajennus Chromeen ja Firefoxiin. Ei seurantaa.",
+  "install": {
+    "chrome": "Lisää Chromeen",
+    "firefox": "Lisää Firefoxiin"
+  },
+  "facts": ["Maksuton", "Avoin lähdekoodi", "Ei seurantaa"],
+  "language": "Kieli",
+  "suggest": "Näytä suomeksi",
+  "search": "Hae",
+  "dismissSuggestion": "Sulje kieliehdotus",
+  "demo": {
+    "name": "Kokeile laajennusta",
+    "home": "YouTuben etusivu",
+    "hint": "Valitse video tai kokeile asetuksia",
+    "reset": "Nollaa demo",
+    "shortsHeading": "Shorts",
+    "shorts": "Piilota Shorts-videot",
+    "allow": "Näytä kanavasivuilla",
+    "games": "Piilota Pelattavat",
+    "promo": "Piilota YouTuben nostot",
+    "shopping": "Piilota ostoskortit videosoittimesta",
+    "quiet": "{{quietWatch}}",
+    "quietHint": "Piilota sivupalkki ja sen suositukset katselusivulla.",
+    "subscriptions": "Avaa oletuksena Tilaukset-sivu",
+    "content": "Sisältö",
+    "navigation": "Navigointi",
+    "system": "Järjestelmän oletus",
+    "light": "Vaalea",
+    "dark": "Tumma",
+    "theme": "Vaihda teemaksi ”{{next}}”",
+    "watchNow": "Katso nyt",
+    "featured": "YouTuben nostot",
+    "playables": "Pelattavat",
+    "product": "Ostokset",
+    "subs": "Tilaukset",
+    "play": "Toista esikatselu",
+    "pause": "Keskeytä esikatselu",
+    "feed": "Selaa videoita",
+    "recommended": "Seuraavaksi",
+    "mountain": "Yksin Alppien yli talvella",
+    "car": "Päivän viimeisen valon perässä klassikko-Porschella",
+    "tokyo": "Tokio pimeän tultua • Yökävely sateessa",
+    "wave": "Atlantin suurimpien aaltojen keskellä",
+    "forest": "Tie halki metsän",
+    "camera": "Viikko filmikameran kanssa",
+    "building": "Betonin kätketty kauneus",
+    "settings": "Demon asetukset",
+    "shortLabel": "Shorts-video · {{title}}"
+  },
+  "features": {
+    "nav": "Ominaisuudet",
+    "title": "Päätä itse, mitä näet",
+    "shorts": {
+      "title": "Shorts-videoita silloin, kun haluat",
+      "description": "Piilota Shorts-videot hakutuloksista, valikoista ja suosituksista. Voit silti jättää Shorts-välilehden näkyviin kanavasivuille."
+    },
+    "home": {
+      "title": "Aloita tilauksistasi",
+      "description": "Avaa YouTube suoraan Tilaukset-sivulle. Käytätkö mieluummin etusivua? Voit piilottaa sieltä pelit, esiin nostetut videot ja mainosbannerit."
+    },
+    "watch": {
+      "title": "Enemmän tilaa videolle",
+      "description": "{{quietWatch}} piilottaa sivupalkin ja sen suositukset. Voit myös piilottaa ostoskortit videosoittimesta."
+    },
+    "privacy": {
+      "title": "Asetukset pysyvät laitteellasi",
+      "description": "Selain tallentaa asetuksesi paikallisesti. Laajennus ei vaadi tiliä, kerää tietoja eikä lähetä ulkoisia verkkopyyntöjä."
+    }
+  },
+  "faq": {
+    "title": "Usein kysyttyä",
+    "install": {
+      "question": "Miten asennan laajennuksen?",
+      "answer": "Avaa tietokoneella laajennuksen sivu <chrome>Chromen</chrome> tai <firefox>Firefoxin</firefox> laajennuskaupassa ja vahvista asennus. Avaa sitten YouTube ja valitse selaimen laajennusvalikosta YouTube Essentials, niin pääset muuttamaan asetuksia."
+    },
+    "restore": {
+      "question": "Saanko piilottamani kohteet takaisin näkyviin?",
+      "answer": "Kyllä. Poista kyseinen suodatin käytöstä laajennuksessa, niin kohteet tulevat taas näkyviin avoimilla YouTube-välilehdillä. Tämän sivun kytkimet vaikuttavat vain demoon."
+    },
+    "access": {
+      "question": "Miksi laajennus tarvitsee pääsyn YouTubeen?",
+      "answer": "Laajennus tarvitsee pääsyn osoitteeseen www.youtube.com, jotta se voi tunnistaa ja piilottaa valitsemasi sivun osat. Voit tarkistaa <codeLink>lähdekoodista</codeLink>, miten laajennus toimii."
+    },
+    "ads": {
+      "question": "Estääkö laajennus mainokset?",
+      "answer": "Ei. YouTube Essentials voi piilottaa etusivun mainosbannerit ja videosoittimen ostoskortit. Mainokset näkyvät edelleen ennen videoita ja niiden aikana."
+    },
+    "sidebar": {
+      "question": "Mihin livechat ja soittolistat katosivat?",
+      "answer": "{{quietWatch}} piilottaa koko sivupalkin ja samalla siellä näkyvät livechatit, soittolistat ja tekstiversiot. Saat ne takaisin näkyviin poistamalla toiminnon käytöstä. Automaattinen toisto ja päätösruudut eivät muutu."
+    },
+    "mobile": {
+      "question": "Toimiiko laajennus puhelimella?",
+      "answer": "YouTube Essentials on tarkoitettu Chromen ja Firefoxin tietokoneversioille. Se ei muuta YouTube-sovelluksen toimintaa iOS- tai Android-laitteilla."
+    }
+  },
+  "cta": {
+    "title": "Takaisin videoiden pariin",
+    "description": "Saat laajennuksen maksutta tietokoneesi Chromeen ja Firefoxiin."
+  },
+  "footer": {
+    "privacyLink": "Tietosuoja",
+    "credit": "Itsenäinen laajennus, jonka on kehittänyt <author>Nicolas Milliard</author>. Laajennuksella ei ole virallista yhteyttä YouTubeen.",
+    "support": "Tue projektia"
+  },
+  "skipMain": "Siirry sisältöön",
+  "skipDemo": "Ohita demo"
+}

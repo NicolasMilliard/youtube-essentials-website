@@ -5,7 +5,7 @@ is unclear. Use the website translations as a reference for the extension settin
 Before releasing a language, compare the demo labels with the extension popup
 and apply any corrections to both projects.
 
-## Planned languages
+## Additional languages
 
 | Language   | Locale | Writing guidelines                                                                                        |
 | ---------- | ------ | --------------------------------------------------------------------------------------------------------- |
@@ -92,3 +92,19 @@ Independent native-speaker review is pending for all three.
   during native review. Use the tag `pt-PT` and the lowercase route `/pt-pt/`.
 - All three policies retain the source date, local storage API names and
   preference list. The Shopping setting still needs confirmation in the extension.
+
+## Finnish, Polish and Russian review notes
+
+All three translations have had a second AI pass against the English source.
+Independent native-speaker review is pending for all three.
+
+- Finnish uses [Pelattavat](https://support.google.com/youtube/answer/14328604?hl=fi)
+  in the demo and “pelit” in introductory copy. Keep the hyphen in compounds
+  such as “Shorts-videot” and “Tilaukset-sivu”.
+- Polish uses “filmy Shorts” for the videos and “Shorts” for the tab. Inflect
+  the noun before the brand in context. Confirm “Gry” in the Polish interface.
+- Russian uses [Игротека](https://support.google.com/youtube/answer/14328604?hl=ru)
+  for Playables and “Подписки” for the subscriptions tab. Theme labels agree
+  with the feminine noun “тема”.
+- The policy translations retain the source date, local storage API names
+  and preference list. The Shopping setting still needs confirmation.

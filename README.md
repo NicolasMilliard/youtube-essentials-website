@@ -2,7 +2,7 @@
 
 Run `bun install` and `bun run dev` for local development. Use `bun run typecheck`, `bun run lint` and `bun run build` for verification. Run `bun run preview` to test the static output in `dist/`.
 
-English lives at `/`, French at `/fr/`, Japanese at `/ja/`, Arabic at `/ar/`, Dutch at `/nl/`, Romanian at `/ro/` and European Portuguese at `/pt-pt/`. See the [localization guide](src/i18n/README.md) for the glossary, review checklist and instructions for enabling a locale.
+English lives at `/`, French at `/fr/`, Japanese at `/ja/`, Arabic at `/ar/`, Dutch at `/nl/`, Romanian at `/ro/`, European Portuguese at `/pt-pt/`, Finnish at `/fi/`, Polish at `/pl/` and Russian at `/ru/`. See the [localization guide](src/i18n/README.md) for the glossary, review checklist and instructions for enabling a locale.
 
 The interactive demo in `src/demo` starts unfiltered to make changes visible. It uses fictional metadata and simulated playback. The mountain image, thumbnail sheet and browser logos come from the supplied prototype. Confirm image rights before publication. The product icon comes from the extension. Store links are in `src/lib/constants.ts`.
 

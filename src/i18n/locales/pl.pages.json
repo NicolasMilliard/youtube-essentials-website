@@ -1,0 +1,111 @@
+{
+  "title": "Polityka prywatności",
+  "date": "Ostatnia aktualizacja: 23 października 2026 r.",
+  "back": "Wróć na stronę główną",
+  "missing": "Nie znaleziono strony",
+  "contact": "Otwórz zgłoszenie",
+  "sections": [
+    {
+      "title": "Zbieranie danych",
+      "blocks": [
+        "YouTube Essentials nie zbiera danych osobowych ani danych wrażliwych użytkowników.",
+        "Rozszerzenie nie korzysta z następujących rozwiązań:",
+        [
+          "Narzędzia analityczne",
+          "Śledzenie użytkowników",
+          "Reklamy",
+          "Konta użytkowników",
+          "Serwery zdalne",
+          "Zewnętrzne interfejsy API",
+          "Telemetria"
+        ]
+      ]
+    },
+    {
+      "title": "Ustawienia lokalne",
+      "blocks": [
+        "YouTube Essentials zapisuje ustawienia rozszerzenia lokalnie za pomocą udostępnianego przez przeglądarkę interfejsu API do przechowywania danych rozszerzeń (chrome.storage.local w Chrome i browser.storage.local w Firefoksie).",
+        "Obecnie zapisywane są między innymi następujące ustawienia:",
+        [
+          "Ukrywanie filmów Shorts",
+          "Pozostawienie filmów Shorts na stronach kanałów twórców",
+          "Ukrywanie gier",
+          "Ukrywanie wyróżnionych filmów",
+          "Ukrywanie panelu bocznego na stronie odtwarzania (Quiet watch)",
+          "Przekierowywanie ze strony głównej YouTube na kartę Subskrypcje",
+          "Wybrany motyw"
+        ],
+        "Ustawienia pozostają na Twoim urządzeniu i nie są przesyłane do twórcy rozszerzenia ani do osób trzecich."
+      ]
+    },
+    {
+      "title": "Dostęp do witryn",
+      "blocks": [
+        "YouTube Essentials działa wyłącznie na stronach YouTube.",
+        "Rozszerzenie korzysta z dostępu do YouTube wyłącznie w celu dostosowania interfejsu do Twoich preferencji, na przykład ukrycia filmów Shorts, gier, wyróżnionych filmów oraz powiązanych z nimi elementów nawigacji i rekomendacji."
+      ]
+    },
+    {
+      "title": "Przetwarzanie treści stron",
+      "blocks": [
+        "Aby rozpoznać elementy interfejsu do ukrycia, YouTube Essentials przetwarza lokalnie w przeglądarce ograniczoną część struktury stron YouTube.",
+        "Rozszerzenie może sprawdzać elementy DOM, etykiety, atrybuty i linki związane z filmami Shorts, grami, wyróżnionymi filmami lub odpowiadającymi im elementami sterującymi.",
+        "Informacje te:",
+        [
+          "Są przetwarzane wyłącznie na Twoim urządzeniu.",
+          "Nie są zapisywane jako dane przeglądania.",
+          "Nie są przesyłane do twórcy rozszerzenia.",
+          "Nie są przesyłane do osób trzecich.",
+          "Nie służą do analiz, profilowania ani wyświetlania reklam."
+        ],
+        "YouTube Essentials nie zbiera ani nie przesyła następujących danych:",
+        [
+          "Historia oglądania",
+          "Historia wyszukiwania",
+          "Informacje o Twoim koncie Google lub YouTube",
+          "Aktywność związana z filmami",
+          "Komentarze",
+          "Subskrypcje",
+          "Dane osobowe"
+        ]
+      ]
+    },
+    {
+      "title": "Żądania sieciowe",
+      "blocks": [
+        "YouTube Essentials nie wysyła zewnętrznych żądań sieciowych.",
+        "Dane przeglądania, treści witryn i dane rozszerzenia nie są przesyłane do twórcy rozszerzenia ani do osób trzecich."
+      ]
+    },
+    {
+      "title": "Przechowywanie danych",
+      "blocks": [
+        "Twórca rozszerzenia nie przechowuje danych użytkowników, ponieważ YouTube Essentials nie przesyła ich ani nie zapisuje na zdalnych serwerach.",
+        "Ustawienia zapisane lokalnie przez przeglądarkę pozostają na urządzeniu do momentu, gdy je zmienisz, usuniesz lub odinstalujesz rozszerzenie."
+      ]
+    },
+    {
+      "title": "Osoby trzecie",
+      "blocks": [
+        "YouTube Essentials nie sprzedaje danych użytkowników osobom trzecim, nie udostępnia im tych danych ani ich nie przekazuje."
+      ]
+    },
+    {
+      "title": "Zmiany w polityce prywatności",
+      "blocks": [
+        "Niniejsza polityka prywatności może zostać zaktualizowana w razie zmiany funkcji YouTube Essentials.",
+        "Wszelkie zmiany dotyczące zbierania, przetwarzania lub przesyłania danych zostaną opisane w tej polityce oraz w informacjach o prywatności w Chrome Web Store i Firefox Add-ons."
+      ]
+    },
+    {
+      "title": "Kontakt",
+      "blocks": [
+        "Jeśli masz pytania, problemy lub wątpliwości dotyczące prywatności, otwórz zgłoszenie w repozytorium YouTube Essentials w serwisie GitHub."
+      ]
+    }
+  ],
+  "intro": [
+    "Ochrona prywatności jest jedną z podstawowych zasad, którymi kierowano się przy projektowaniu YouTube Essentials.",
+    "Rozszerzenie nie zbiera, nie przesyła, nie sprzedaje, nie udostępnia ani nie analizuje danych osobowych."
+  ]
+}

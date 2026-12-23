@@ -1,0 +1,112 @@
+{
+  "title": "YouTube bez rozpraszaczy",
+  "description": "Ukryj filmy Shorts, gry i rekomendacje.",
+  "benefit": "Skup się na tym, co chcesz obejrzeć.",
+  "meta": "Ukryj filmy Shorts, gry i rekomendacje w YouTube. Bezpłatne rozszerzenie z otwartym kodem źródłowym do Chrome i Firefoksa. Bez śledzenia.",
+  "install": {
+    "chrome": "Dodaj do Chrome",
+    "firefox": "Dodaj do Firefoksa"
+  },
+  "facts": ["Bezpłatne", "Otwarty kod źródłowy", "Bez śledzenia"],
+  "language": "Język",
+  "suggest": "Wyświetl po polsku",
+  "search": "Szukaj",
+  "dismissSuggestion": "Zamknij sugestię zmiany języka",
+  "demo": {
+    "name": "Interaktywna wersja demonstracyjna",
+    "home": "Strona główna YouTube",
+    "hint": "Wybierz film lub wypróbuj ustawienia",
+    "reset": "Zresetuj demo",
+    "shortsHeading": "Shorts",
+    "shorts": "Ukryj filmy Shorts",
+    "allow": "Pokazuj na stronach kanałów",
+    "games": "Ukryj gry",
+    "promo": "Ukryj filmy wyróżnione przez YouTube",
+    "shopping": "Ukryj karty zakupowe w odtwarzaczu",
+    "quiet": "{{quietWatch}}",
+    "quietHint": "Ukryj panel boczny z polecanymi filmami na stronie odtwarzania.",
+    "subscriptions": "Domyślnie otwieraj kartę Subskrypcje",
+    "content": "Treści",
+    "navigation": "Nawigacja",
+    "system": "Systemowy",
+    "light": "Jasny",
+    "dark": "Ciemny",
+    "theme": "Zmień motyw na „{{next}}”",
+    "watchNow": "Obejrzyj teraz",
+    "featured": "Wyróżnione przez YouTube",
+    "playables": "Gry",
+    "product": "Zakupy",
+    "subs": "Subskrypcje",
+    "play": "Odtwórz podgląd",
+    "pause": "Wstrzymaj podgląd",
+    "feed": "Przeglądaj filmy",
+    "recommended": "Następny film",
+    "mountain": "Samotnie przez Alpy • Zimowa przeprawa",
+    "car": "Klasycznym Porsche za ostatnimi promieniami słońca",
+    "tokyo": "Tokio po zmroku • Nocny spacer w deszczu",
+    "wave": "Wśród największych fal Atlantyku",
+    "forest": "Droga przez las",
+    "camera": "Tydzień z aparatem analogowym",
+    "building": "Ukryte piękno betonu",
+    "settings": "Ustawienia wersji demonstracyjnej",
+    "shortLabel": "Short · {{title}}"
+  },
+  "features": {
+    "nav": "Funkcje",
+    "title": "Ty decydujesz, co widzisz",
+    "shorts": {
+      "title": "Filmy Shorts, kiedy chcesz",
+      "description": "Ukryj filmy Shorts w wynikach wyszukiwania, w menu i wśród polecanych filmów. Na stronach kanałów możesz nadal wyświetlać kartę Shorts."
+    },
+    "home": {
+      "title": "Zacznij od subskrypcji",
+      "description": "Otwieraj YouTube od razu na karcie Subskrypcje. Wolisz stronę główną? Możesz na niej ukryć gry, wyróżnione filmy i banery promocyjne."
+    },
+    "watch": {
+      "title": "Więcej miejsca na film",
+      "description": "Tryb {{quietWatch}} ukrywa panel boczny z polecanymi filmami. Możesz też ukryć karty zakupowe w odtwarzaczu."
+    },
+    "privacy": {
+      "title": "Ustawienia zostają na Twoim urządzeniu",
+      "description": "Przeglądarka zapisuje ustawienia lokalnie. Rozszerzenie nie wymaga konta, nie zbiera danych ani nie wysyła żądań do zewnętrznych serwerów."
+    }
+  },
+  "faq": {
+    "title": "Częste pytania",
+    "install": {
+      "question": "Jak zainstalować rozszerzenie?",
+      "answer": "Na komputerze otwórz stronę rozszerzenia dla <chrome>Chrome</chrome> lub <firefox>Firefoksa</firefox> i potwierdź instalację. Następnie otwórz YouTube i wybierz YouTube Essentials w menu rozszerzeń przeglądarki, aby dostosować ustawienia."
+    },
+    "restore": {
+      "question": "Czy mogę przywrócić ukryte elementy?",
+      "answer": "Tak. Wyłącz odpowiedni filtr w rozszerzeniu, a ukryte elementy pojawią się ponownie w otwartych kartach YouTube. Przełączniki na tej stronie działają tylko w wersji demonstracyjnej."
+    },
+    "access": {
+      "question": "Dlaczego rozszerzenie wymaga dostępu do YouTube?",
+      "answer": "Dostęp do www.youtube.com pozwala rozszerzeniu znaleźć i ukryć wybrane przez Ciebie elementy strony. Aby sprawdzić, jak to działa, zajrzyj do <codeLink>kodu źródłowego</codeLink>."
+    },
+    "ads": {
+      "question": "Czy rozszerzenie blokuje reklamy?",
+      "answer": "Nie. YouTube Essentials może ukryć banery promocyjne na stronie głównej i karty zakupowe w odtwarzaczu. Reklamy nadal wyświetlają się przed filmami i w trakcie ich odtwarzania."
+    },
+    "sidebar": {
+      "question": "Dlaczego nie widzę czatu na żywo ani playlist?",
+      "answer": "Tryb {{quietWatch}} ukrywa cały panel boczny, w tym czat na żywo, playlisty i transkrypcje, jeśli są w nim wyświetlane. Wyłącz ten tryb, aby je przywrócić. Autoodtwarzanie i ekrany końcowe pozostają bez zmian."
+    },
+    "mobile": {
+      "question": "Czy rozszerzenie działa na telefonie?",
+      "answer": "Rozszerzenie YouTube Essentials jest przeznaczone do Chrome i Firefoksa na komputerze. Nie wpływa na działanie aplikacji YouTube na urządzeniach z iOS lub Androidem."
+    }
+  },
+  "cta": {
+    "title": "Wróć do swoich filmów",
+    "description": "Bezpłatnie w Chrome i Firefoksie na komputerze."
+  },
+  "footer": {
+    "privacyLink": "Prywatność",
+    "credit": "Niezależne rozszerzenie, którego autorem jest <author>Nicolas Milliard</author>. Nie jest powiązane z YouTube.",
+    "support": "Wesprzyj projekt"
+  },
+  "skipMain": "Przejdź do treści",
+  "skipDemo": "Pomiń interaktywne demo"
+}

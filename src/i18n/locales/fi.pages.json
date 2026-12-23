@@ -1,0 +1,111 @@
+{
+  "title": "Tietosuojakäytäntö",
+  "date": "Päivitetty viimeksi 23. lokakuuta 2026",
+  "back": "Takaisin etusivulle",
+  "missing": "Sivua ei löytynyt",
+  "contact": "Tee ilmoitus GitHubissa",
+  "sections": [
+    {
+      "title": "Tietojen kerääminen",
+      "blocks": [
+        "YouTube Essentials ei kerää käyttäjien henkilötietoja eikä arkaluonteisia tietoja.",
+        "Laajennus ei käytä seuraavia:",
+        [
+          "Analytiikka",
+          "Käyttäjien seuranta",
+          "Mainonta",
+          "Käyttäjätilit",
+          "Etäpalvelimet",
+          "Ulkoiset ohjelmointirajapinnat",
+          "Telemetria"
+        ]
+      ]
+    },
+    {
+      "title": "Paikalliset asetukset",
+      "blocks": [
+        "YouTube Essentials tallentaa laajennuksen asetukset paikallisesti selaimen laajennuksille tarkoitetun tallennusrajapinnan avulla (Chromessa chrome.storage.local ja Firefoxissa browser.storage.local).",
+        "Tällä hetkellä tallennettaviin asetuksiin sisältyvät seuraavat valinnat:",
+        [
+          "Piilotetaanko Shorts-videot",
+          "Näytetäänkö Shorts-videot edelleen sisällöntuottajien kanavasivuilla",
+          "Piilotetaanko Pelattavat",
+          "Piilotetaanko esiin nostetut videot",
+          "Piilotetaanko katselusivun sivupalkki (Quiet watch)",
+          "Siirrytäänkö YouTuben etusivulta automaattisesti Tilaukset-sivulle",
+          "Valittu teema"
+        ],
+        "Nämä asetukset pysyvät laitteellasi. Niitä ei lähetetä kehittäjälle eikä kolmansille osapuolille."
+      ]
+    },
+    {
+      "title": "Sivustojen käyttöoikeudet",
+      "blocks": [
+        "YouTube Essentials toimii vain YouTuben sivuilla.",
+        "YouTuben käyttöoikeutta käytetään ainoastaan käyttöliittymän mukauttamiseen asetustesi mukaan. Sen avulla voidaan esimerkiksi piilottaa Shorts-videot, Pelattavat, esiin nostetut videot sekä niihin liittyvät navigointikohteet ja suositukset."
+      ]
+    },
+    {
+      "title": "Verkkosivujen sisällön käsittely",
+      "blocks": [
+        "YouTube Essentials käsittelee paikallisesti selaimessasi rajattua osaa YouTube-sivujen rakenteesta tunnistaakseen piilotettavat käyttöliittymän osat.",
+        "Laajennus voi tarkastella DOM-elementtejä, tunnisteita, attribuutteja ja linkkejä, jotka liittyvät Shorts-videoihin, peleihin, esiin nostettuihin videoihin tai niiden hallintatoimintoihin.",
+        "Näitä tietoja koskevat seuraavat rajoitukset:",
+        [
+          "Tietoja käsitellään vain laitteellasi.",
+          "Tietoja ei tallenneta selaustietoina.",
+          "Tietoja ei lähetetä kehittäjälle.",
+          "Tietoja ei lähetetä kolmansille osapuolille.",
+          "Tietoja ei käytetä analytiikkaan, profilointiin eikä mainontaan."
+        ],
+        "YouTube Essentials ei kerää eikä lähetä seuraavia tietoja:",
+        [
+          "Katseluhistoria",
+          "Hakuhistoria",
+          "Google- tai YouTube-tilisi tiedot",
+          "Videoihin liittyvä toiminta",
+          "Kommentit",
+          "Tilaukset",
+          "Henkilötiedot"
+        ]
+      ]
+    },
+    {
+      "title": "Verkkopyynnöt",
+      "blocks": [
+        "YouTube Essentials ei lähetä ulkoisia verkkopyyntöjä.",
+        "Selaustietoja, verkkosivujen sisältöä tai laajennuksen tietoja ei lähetetä kehittäjälle eikä kolmansille osapuolille."
+      ]
+    },
+    {
+      "title": "Tietojen säilytys",
+      "blocks": [
+        "Kehittäjä ei säilytä käyttäjätietoja, sillä YouTube Essentials ei lähetä niitä eikä tallenna niitä etäpalvelimille.",
+        "Selaimen paikallisesti tallentamat asetukset säilyvät laitteellasi, kunnes muutat niitä, tyhjennät ne tai poistat laajennuksen."
+      ]
+    },
+    {
+      "title": "Kolmannet osapuolet",
+      "blocks": [
+        "YouTube Essentials ei myy, jaa eikä siirrä käyttäjätietoja kolmansille osapuolille."
+      ]
+    },
+    {
+      "title": "Tietosuojakäytännön muutokset",
+      "blocks": [
+        "Tätä tietosuojakäytäntöä voidaan päivittää, jos YouTube Essentialsin toiminnot muuttuvat.",
+        "Tietojen keräämistä, käsittelyä tai lähettämistä koskevat muutokset ilmoitetaan tässä tietosuojakäytännössä sekä Chrome Web Storen ja Firefox Add-onsin tietosuojatiedoissa."
+      ]
+    },
+    {
+      "title": "Yhteydenotto",
+      "blocks": [
+        "Jos sinulla on tietosuojaan liittyviä kysymyksiä, ongelmia tai huolia, tee ilmoitus YouTube Essentialsin GitHub-tietovaraston Issues-osiossa."
+      ]
+    }
+  ],
+  "intro": [
+    "Yksityisyyden suoja on YouTube Essentialsin suunnittelun keskeinen periaate.",
+    "Laajennus ei kerää, lähetä, myy, jaa eikä analysoi henkilötietoja."
+  ]
+}
