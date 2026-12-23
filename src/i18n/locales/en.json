@@ -67,5 +67,32 @@
       "title": "Your settings stay with you",
       "description": "Your browser saves your preferences locally. The extension requires no account, collects no data, and makes no external requests."
     }
+  },
+  "faq": {
+    "title": "FAQ",
+    "install": {
+      "question": "How do I install it?",
+      "answer": "On your computer, open the listing for <chrome>Chrome</chrome> or <firefox>Firefox</firefox> and confirm the installation. Then open YouTube and select YouTube Essentials from your browser’s extensions menu to choose your settings."
+    },
+    "restore": {
+      "question": "Can I bring things back?",
+      "answer": "Yes. Turn off any filter in the extension to restore what it hides in your open YouTube tabs. The switches on this page only affect the demo."
+    },
+    "access": {
+      "question": "Why does it need access to YouTube?",
+      "answer": "Access to www.youtube.com lets the extension find and hide the parts of the page you choose. You can see how it works in the <codeLink>source code</codeLink>."
+    },
+    "ads": {
+      "question": "Does it block ads?",
+      "answer": "No. YouTube Essentials can hide promotional banners on the home page and Shopping cards in the player. Ads before and during videos still play."
+    },
+    "sidebar": {
+      "question": "Where did live chat and playlists go?",
+      "answer": "Quiet watch hides the entire sidebar, including live chat, playlists, and transcripts when they appear there. Turn it off to bring them back. Autoplay and end screens stay the same."
+    },
+    "mobile": {
+      "question": "Does it work on mobile?",
+      "answer": "YouTube Essentials is designed for Chrome and Firefox on desktop. It doesn’t change the YouTube app on iOS or Android."
+    }
   }
 }

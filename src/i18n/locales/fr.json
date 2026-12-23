@@ -67,5 +67,32 @@
       "title": "Vos réglages restent chez vous",
       "description": "Votre navigateur conserve vos préférences en local. L’extension fonctionne sans compte, sans collecte de données ni requête externe."
     }
+  },
+  "faq": {
+    "title": "FAQ",
+    "install": {
+      "question": "Comment installer l’extension ?",
+      "answer": "Sur ordinateur, ouvrez la fiche de l’extension pour <chrome>Chrome</chrome> ou <firefox>Firefox</firefox> et confirmez l’ajout. Sur YouTube, sélectionnez ensuite YouTube Essentials dans le menu des extensions de votre navigateur pour choisir vos réglages."
+    },
+    "restore": {
+      "question": "Puis-je réafficher les éléments masqués ?",
+      "answer": "Oui. Désactivez le filtre concerné dans l’extension. Les éléments réapparaissent dans les onglets YouTube ouverts. Les interrupteurs de cette page agissent uniquement sur la démo."
+    },
+    "access": {
+      "question": "Pourquoi autoriser l’accès à YouTube ?",
+      "answer": "L’accès à www.youtube.com permet à l’extension de repérer et de masquer les éléments de votre choix. Vous pouvez vérifier son fonctionnement dans le <codeLink>code source</codeLink>."
+    },
+    "ads": {
+      "question": "L’extension bloque-t-elle les publicités ?",
+      "answer": "Non. YouTube Essentials peut masquer les bannières promotionnelles sur l’accueil et les fiches Shopping dans le lecteur. Les publicités avant et pendant les vidéos restent inchangées."
+    },
+    "sidebar": {
+      "question": "Où sont passés le chat et les playlists ?",
+      "answer": "Quiet watch masque toute la barre latérale, y compris le chat, les playlists et la transcription lorsqu’ils s’y trouvent. Désactivez ce mode pour les retrouver. La lecture automatique et les écrans de fin restent inchangés."
+    },
+    "mobile": {
+      "question": "Puis-je l’utiliser sur mobile ?",
+      "answer": "YouTube Essentials est conçu pour Chrome et Firefox sur ordinateur. L’extension ne modifie pas l’application YouTube sur iOS ou Android."
+    }
   }
 }

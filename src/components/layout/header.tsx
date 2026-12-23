@@ -15,14 +15,17 @@ export function Header({ language }: { language: Language }) {
       <nav className="glass relative z-10 flex min-h-15 items-center justify-between gap-2 rounded-2xl border border-black/8 bg-white/85 px-3 text-sm font-medium tracking-tight backdrop-blur-md backdrop-saturate-150 sm:min-h-17 sm:rounded-3xl sm:px-6">
         <a
           href="#"
-          className="flex min-h-11 items-center gap-2 font-bold tracking-tighter sm:text-xl"
+          className="flex min-h-11 items-center gap-2 font-bold tracking-tighter sm:text-lg md:text-xl"
         >
           <img src="/icon.png" alt="" width="36" height="36" className="size-7 sm:size-9" />
           YouTube Essentials
         </a>
-        <div className="flex items-center gap-2 sm:gap-6">
+        <div className="flex items-center gap-2 sm:gap-4 md:gap-6">
           <a href="#features" className="hidden min-h-11 items-center sm:flex">
             {t('features.nav')}
+          </a>
+          <a href="#faq" className="hidden min-h-11 items-center sm:flex">
+            {t('faq.title')}
           </a>
           <a
             href={repository}
@@ -32,7 +35,7 @@ export function Header({ language }: { language: Language }) {
             className="flex min-h-11 min-w-11 items-center justify-center gap-1.5"
           >
             <GitHubMark />
-            <span className="hidden sm:inline">GitHub</span>
+            <span className="hidden md:inline">GitHub</span>
           </a>
           <span className="h-5 w-px bg-line" />
           <LanguageSelector language={language} onSelect={dismiss} />

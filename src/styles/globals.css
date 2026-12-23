@@ -207,3 +207,23 @@ h1 {
     animation: appear 460ms var(--ease-snap) backwards;
   }
 }
+
+#faq summary::-webkit-details-marker {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (interpolate-size: allow-keywords) {
+    #faq details::details-content {
+      interpolate-size: allow-keywords;
+      height: 0;
+      overflow: clip;
+      transition:
+        height 220ms var(--ease-snap),
+        content-visibility 220ms allow-discrete;
+    }
+    #faq details[open]::details-content {
+      height: auto;
+    }
+  }
+}

@@ -2,6 +2,7 @@ import { I18nextProvider } from 'react-i18next'
 import { codes, createI18n, pathFor, type Language } from './i18n/config'
 import { site } from './lib/constants'
 import { Header } from './components/layout/header'
+import { Faq } from './sections/faq'
 import { Features } from './sections/features'
 import { Hero } from './sections/hero'
 
@@ -20,6 +21,7 @@ export function renderPage(language: Language) {
       <main>
         <Hero />
         <Features />
+        <Faq />
       </main>
     </I18nextProvider>
   )

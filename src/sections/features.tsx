@@ -1,6 +1,5 @@
 import { HouseIcon, LockSimpleIcon, SidebarSimpleIcon } from '@phosphor-icons/react'
-import { inView } from 'motion/react'
-import { useEffect, useRef } from 'react'
+import { SplitSection } from '../components/layout/split-section'
 import { useTranslation } from 'react-i18next'
 
 function ShortsMark() {
@@ -27,30 +26,8 @@ const features = [
 
 export function Features() {
   const { t } = useTranslation()
-  const section = useRef<HTMLElement>(null)
-
-  useEffect(() => {
-    // In development Vite serves an empty root before the anchor exists.
-    if (import.meta.env.DEV && location.hash === '#features') {
-      section.current?.scrollIntoView({ behavior: 'instant' })
-    }
-    if (!section.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    return inView(section.current.querySelectorAll('h2, li'), (element) => {
-      element.classList.add('revealed')
-    })
-  }, [])
-
   return (
-    <section
-      ref={section}
-      id="features"
-      aria-labelledby="features-title"
-      className="split-section mx-auto grid scroll-mt-24 gap-y-8 border-t border-line py-13.5 md:py-16.5 lg:py-22.5"
-    >
-      <h2 id="features-title" className="section-title font-bold text-balance">
-        {t('features.title')}
-        <span className="text-youtube">.</span>
-      </h2>
+    <SplitSection id="features" title={t('features.title')}>
       <ul className="space-y-6 md:space-y-8">
         {features.map(([key, Icon]) => (
           <li key={key} className="flex items-start gap-4 md:gap-5.5">
@@ -68,6 +45,6 @@ export function Features() {
           </li>
         ))}
       </ul>
-    </section>
+    </SplitSection>
   )
 }
