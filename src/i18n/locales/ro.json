@@ -1,0 +1,112 @@
+{
+  "title": "YouTube fără distrageri",
+  "description": "Ascunde videoclipurile Shorts, jocurile și recomandările.",
+  "benefit": "Concentrează-te pe ce vrei să vezi.",
+  "meta": "Ascunde videoclipurile Shorts, jocurile și recomandările de pe YouTube. O extensie gratuită, cu sursă deschisă, pentru Chrome și Firefox. Nu îți urmărește activitatea.",
+  "install": {
+    "chrome": "Adaugă în Chrome",
+    "firefox": "Adaugă în Firefox"
+  },
+  "facts": ["Gratuită", "Cu sursă deschisă", "Fără urmărire"],
+  "language": "Limbă",
+  "suggest": "Vezi în română",
+  "search": "Caută",
+  "dismissSuggestion": "Închide sugestia de limbă",
+  "demo": {
+    "name": "Demonstrație interactivă",
+    "home": "Pagina principală YouTube",
+    "hint": "Alege un videoclip sau încearcă setările",
+    "reset": "Resetează demonstrația",
+    "shortsHeading": "Shorts",
+    "shorts": "Ascunde videoclipurile Shorts",
+    "allow": "Afișează-le pe canale",
+    "games": "Ascunde secțiunea Sală de jocuri",
+    "promo": "Ascunde videoclipurile din prim-plan",
+    "shopping": "Ascunde cardurile de cumpărături din player",
+    "quiet": "{{quietWatch}}",
+    "quietHint": "Ascunde bara laterală cu recomandări de pe pagina de vizionare.",
+    "subscriptions": "Deschide implicit pagina Abonamente",
+    "content": "Conținut",
+    "navigation": "Navigare",
+    "system": "Sistem",
+    "light": "Deschisă",
+    "dark": "Închisă",
+    "theme": "Schimbă tema în „{{next}}”",
+    "watchNow": "Vizionează acum",
+    "featured": "În prim-plan pe YouTube",
+    "playables": "Sală de jocuri",
+    "product": "Cumpărături",
+    "subs": "Abonamente",
+    "play": "Redă previzualizarea",
+    "pause": "Întrerupe previzualizarea",
+    "feed": "Explorează videoclipurile",
+    "recommended": "Urmează",
+    "mountain": "Singur în Alpi • O traversare pe timp de iarnă",
+    "car": "Pe urmele ultimelor raze de soare într-un Porsche clasic",
+    "tokyo": "Tokyo după lăsarea întunericului • Plimbare prin ploaie",
+    "wave": "În mijlocul celor mai mari valuri din Atlantic",
+    "forest": "Drumul prin pădure",
+    "camera": "O săptămână de fotografie pe film",
+    "building": "Frumusețea ascunsă a betonului",
+    "settings": "Setările demonstrației",
+    "shortLabel": "Short · {{title}}"
+  },
+  "features": {
+    "nav": "Funcții",
+    "title": "Tu alegi ce rămâne",
+    "shorts": {
+      "title": "Shorts, când vrei tu",
+      "description": "Ascunde videoclipurile Shorts din rezultatele căutării, din meniuri și din recomandări. Dacă vrei, poți păstra fila Shorts pe paginile canalelor."
+    },
+    "home": {
+      "title": "Începe cu abonamentele tale",
+      "description": "Deschide YouTube direct în pagina Abonamente. Preferi pagina principală? Poți ascunde jocurile, videoclipurile din prim-plan și bannerele promoționale."
+    },
+    "watch": {
+      "title": "Mai mult spațiu pentru videoclip",
+      "description": "{{quietWatch}} ascunde bara laterală și recomandările din ea. Poți ascunde și cardurile de cumpărături din player."
+    },
+    "privacy": {
+      "title": "Setările rămân pe dispozitivul tău",
+      "description": "Browserul salvează preferințele local. Extensia nu necesită un cont, nu colectează date și nu trimite solicitări externe."
+    }
+  },
+  "faq": {
+    "title": "Întrebări frecvente",
+    "install": {
+      "question": "Cum instalez extensia?",
+      "answer": "Pe computer, deschide pagina extensiei pentru <chrome>Chrome</chrome> sau <firefox>Firefox</firefox> și confirmă instalarea. Apoi deschide YouTube și selectează YouTube Essentials din meniul de extensii al browserului pentru a alege setările."
+    },
+    "restore": {
+      "question": "Pot afișa din nou elementele ascunse?",
+      "answer": "Da. Dezactivează filtrul respectiv în extensie, iar elementele vor reapărea în filele YouTube deschise. Comutatoarele de pe această pagină se aplică doar demonstrației."
+    },
+    "access": {
+      "question": "De ce are nevoie extensia de acces la YouTube?",
+      "answer": "Accesul la www.youtube.com îi permite extensiei să identifice și să ascundă elementele pe care le alegi. Poți vedea cum funcționează în <codeLink>codul sursă</codeLink>."
+    },
+    "ads": {
+      "question": "Extensia blochează reclamele?",
+      "answer": "Nu. YouTube Essentials poate ascunde bannerele promoționale de pe pagina principală și cardurile de cumpărături din player. Reclamele de dinaintea videoclipurilor și din timpul acestora se redau în continuare."
+    },
+    "sidebar": {
+      "question": "Unde au dispărut chatul live și playlisturile?",
+      "answer": "{{quietWatch}} ascunde întreaga bară laterală, inclusiv chatul live, playlisturile și transcrierile, atunci când apar acolo. Dezactivează această opțiune pentru a le vedea din nou. Redarea automată și ecranele de final rămân neschimbate."
+    },
+    "mobile": {
+      "question": "Funcționează și pe telefon?",
+      "answer": "Extensia YouTube Essentials este concepută pentru Chrome și Firefox pe computer. Extensia nu modifică aplicația YouTube pentru iOS sau Android."
+    }
+  },
+  "cta": {
+    "title": "Înapoi la videoclipurile tale",
+    "description": "Gratuită pentru Chrome și Firefox pe computer."
+  },
+  "footer": {
+    "privacyLink": "Confidențialitate",
+    "credit": "O extensie independentă creată de <author>Nicolas Milliard</author>, fără afiliere cu YouTube.",
+    "support": "Susține proiectul"
+  },
+  "skipMain": "Mergi la conținut",
+  "skipDemo": "Omite demonstrația interactivă"
+}

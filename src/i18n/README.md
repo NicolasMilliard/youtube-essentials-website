@@ -77,3 +77,18 @@ source. Independent native-speaker review is pending for both.
   YouTube interface during native review.
 - Both policies preserve the original date and list of preferences. Confirm
   whether the extension saves the Shopping setting before revising that list.
+
+## Dutch, Romanian and European Portuguese review notes
+
+All three translations have had a second AI pass against the English source.
+Independent native-speaker review is pending for all three.
+
+- Dutch uses informal “je”. The demo uses [Playables](https://support.google.com/youtube/answer/14328604?hl=nl)
+  for the feature and the introduction uses “games”.
+- Romanian uses the informal singular and [Sală de jocuri](https://support.google.com/youtube/answer/14328604?hl=ro)
+  for the YouTube section. Keep “în prim-plan” distinct from paid ads.
+- European Portuguese uses “definições”, “subscrições”, “separador”, “ecrã”
+  and “telemóvel”. Verify “Jogos” against the YouTube interface in Portugal
+  during native review. Use the tag `pt-PT` and the lowercase route `/pt-pt/`.
+- All three policies retain the source date, local storage API names and
+  preference list. The Shopping setting still needs confirmation in the extension.

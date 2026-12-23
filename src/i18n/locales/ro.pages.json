@@ -1,0 +1,111 @@
+{
+  "title": "Politica de confidențialitate",
+  "date": "Ultima actualizare: 23 octombrie 2026",
+  "back": "Înapoi la pagina principală",
+  "missing": "Pagina nu a fost găsită",
+  "contact": "Deschide o sesizare",
+  "sections": [
+    {
+      "title": "Colectarea datelor",
+      "blocks": [
+        "YouTube Essentials nu colectează date personale sau sensibile despre utilizatori.",
+        "Extensia nu folosește:",
+        [
+          "Instrumente de analiză",
+          "Urmărirea activității utilizatorilor",
+          "Publicitate",
+          "Conturi de utilizator",
+          "Servere la distanță",
+          "API-uri externe",
+          "Telemetrie"
+        ]
+      ]
+    },
+    {
+      "title": "Preferințe locale",
+      "blocks": [
+        "YouTube Essentials salvează preferințele extensiei pe dispozitivul tău prin intermediul API-ului de stocare pentru extensii al browserului (chrome.storage.local în Chrome și browser.storage.local în Firefox).",
+        "În prezent, aceste preferințe includ:",
+        [
+          "Ascunderea videoclipurilor Shorts",
+          "Păstrarea videoclipurilor Shorts pe paginile canalelor creatorilor",
+          "Ascunderea secțiunii Sală de jocuri",
+          "Ascunderea videoclipurilor din prim-plan",
+          "Ascunderea barei laterale de pe pagina de vizionare (Quiet watch)",
+          "Redirecționarea de la pagina principală YouTube la pagina Abonamente",
+          "Tema aleasă"
+        ],
+        "Aceste setări rămân pe dispozitivul tău și nu sunt transmise dezvoltatorului sau unor terți."
+      ]
+    },
+    {
+      "title": "Accesul la site-uri",
+      "blocks": [
+        "YouTube Essentials funcționează numai pe paginile YouTube.",
+        "Accesul la YouTube este folosit exclusiv pentru a adapta interfața la preferințele tale, de exemplu, pentru a ascunde videoclipurile Shorts, jocurile, videoclipurile din prim-plan și elementele de navigare sau recomandările asociate."
+      ]
+    },
+    {
+      "title": "Prelucrarea conținutului paginilor web",
+      "blocks": [
+        "Pentru a identifica elementele interfeței care trebuie ascunse, YouTube Essentials prelucrează local, în browserul tău, o parte limitată din structura paginilor YouTube.",
+        "Extensia poate examina elementele DOM, etichetele, atributele și linkurile asociate videoclipurilor Shorts, jocurilor, videoclipurilor din prim-plan sau comenzilor aferente.",
+        "Aceste informații:",
+        [
+          "Sunt prelucrate numai pe dispozitivul tău.",
+          "Nu sunt stocate ca date de navigare.",
+          "Nu sunt transmise dezvoltatorului.",
+          "Nu sunt transmise unor terți.",
+          "Nu sunt folosite pentru analiză, crearea de profiluri sau publicitate."
+        ],
+        "YouTube Essentials nu colectează și nu transmite următoarele informații:",
+        [
+          "Istoricul vizionărilor",
+          "Istoricul căutărilor",
+          "Informații despre contul tău Google sau YouTube",
+          "Activitatea legată de videoclipuri",
+          "Comentarii",
+          "Abonamente",
+          "Informații personale"
+        ]
+      ]
+    },
+    {
+      "title": "Solicitări de rețea",
+      "blocks": [
+        "YouTube Essentials nu trimite solicitări de rețea externe.",
+        "Datele de navigare, conținutul site-urilor și datele extensiei nu sunt transmise dezvoltatorului sau unor terți."
+      ]
+    },
+    {
+      "title": "Păstrarea datelor",
+      "blocks": [
+        "Dezvoltatorul nu păstrează date despre utilizatori deoarece YouTube Essentials nu transmite astfel de date și nu le stochează la distanță.",
+        "Preferințele salvate local de browser rămân pe dispozitivul tău până când le modifici, le ștergi sau dezinstalezi extensia."
+      ]
+    },
+    {
+      "title": "Terți",
+      "blocks": [
+        "YouTube Essentials nu vinde, nu divulgă și nu transferă date despre utilizatori către terți."
+      ]
+    },
+    {
+      "title": "Modificări ale politicii",
+      "blocks": [
+        "Această politică de confidențialitate poate fi actualizată dacă se modifică funcțiile extensiei YouTube Essentials.",
+        "Orice modificare privind colectarea, prelucrarea sau transmiterea datelor va fi menționată în această politică și în declarațiile de confidențialitate din Magazinul web Chrome și Firefox Add-ons."
+      ]
+    },
+    {
+      "title": "Contact",
+      "blocks": [
+        "Dacă ai întrebări, probleme sau nelămuriri legate de confidențialitate, deschide o sesizare în depozitul GitHub al proiectului YouTube Essentials."
+      ]
+    }
+  ],
+  "intro": [
+    "Protejarea vieții private este un principiu de bază în proiectarea extensiei YouTube Essentials.",
+    "Extensia nu colectează, nu transmite, nu vinde, nu divulgă și nu analizează date cu caracter personal."
+  ]
+}

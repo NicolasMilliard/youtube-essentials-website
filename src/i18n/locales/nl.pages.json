@@ -1,0 +1,111 @@
+{
+  "title": "Privacybeleid",
+  "date": "Laatst bijgewerkt op 23 oktober 2026",
+  "back": "Terug naar de homepage",
+  "missing": "Pagina niet gevonden",
+  "contact": "Een issue openen",
+  "sections": [
+    {
+      "title": "Gegevensverzameling",
+      "blocks": [
+        "YouTube Essentials verzamelt geen persoonlijke of gevoelige gegevens van gebruikers.",
+        "De extensie maakt geen gebruik van:",
+        [
+          "Analysetools",
+          "Tracking",
+          "Advertenties",
+          "Gebruikersaccounts",
+          "Externe servers",
+          "Externe API’s",
+          "Telemetrie"
+        ]
+      ]
+    },
+    {
+      "title": "Lokale voorkeuren",
+      "blocks": [
+        "YouTube Essentials slaat je voorkeuren lokaal op via de opslag-API voor browserextensies (chrome.storage.local in Chrome en browser.storage.local in Firefox).",
+        "Het gaat momenteel onder meer om de volgende instellingen:",
+        [
+          "Of Shorts verborgen zijn",
+          "Of Shorts beschikbaar blijven op kanaalpagina’s van creators",
+          "Of Playables verborgen zijn",
+          "Of uitgelichte video’s verborgen zijn",
+          "Of de zijbalk naast de video verborgen is (Quiet watch)",
+          "Of je bij het openen van de YouTube-homepage wordt doorgestuurd naar Abonnementen",
+          "Het gekozen thema"
+        ],
+        "Deze instellingen blijven op je apparaat en worden niet naar de ontwikkelaar of derden verzonden."
+      ]
+    },
+    {
+      "title": "Toegang tot websites",
+      "blocks": [
+        "YouTube Essentials werkt alleen op YouTube-pagina’s.",
+        "De extensie gebruikt de toegang tot YouTube uitsluitend om de interface aan je voorkeuren aan te passen. Zo kan de extensie Shorts, Playables, uitgelichte video’s en bijbehorende navigatie-elementen of aanbevelingen verbergen."
+      ]
+    },
+    {
+      "title": "Verwerking van webpagina’s",
+      "blocks": [
+        "Om te bepalen welke onderdelen verborgen moeten worden, verwerkt YouTube Essentials lokaal in je browser een beperkt deel van de structuur van YouTube-pagina’s.",
+        "De extensie kan daarbij DOM-elementen, labels, kenmerken en links bekijken die verband houden met Shorts, Playables, uitgelichte video’s of de bijbehorende bedieningselementen.",
+        "Voor deze informatie geldt het volgende:",
+        [
+          "De informatie wordt alleen op je apparaat verwerkt.",
+          "De informatie wordt niet opgeslagen als browsegegevens.",
+          "De informatie wordt niet naar de ontwikkelaar verzonden.",
+          "De informatie wordt niet naar derden verzonden.",
+          "De informatie wordt niet gebruikt voor analyses, profilering of advertenties."
+        ],
+        "YouTube Essentials verzamelt of verzendt geen van de volgende gegevens:",
+        [
+          "Kijkgeschiedenis",
+          "Zoekgeschiedenis",
+          "Gegevens van je Google- of YouTube-account",
+          "Activiteit rond video’s",
+          "Reacties",
+          "Abonnementen",
+          "Persoonsgegevens"
+        ]
+      ]
+    },
+    {
+      "title": "Netwerkverzoeken",
+      "blocks": [
+        "YouTube Essentials verstuurt geen externe netwerkverzoeken.",
+        "Er worden geen browsegegevens, website-inhoud of extensiegegevens naar de ontwikkelaar of derden verzonden."
+      ]
+    },
+    {
+      "title": "Bewaartermijn",
+      "blocks": [
+        "De ontwikkelaar bewaart geen gebruikersgegevens omdat YouTube Essentials die gegevens niet verzendt en niet op externe servers opslaat.",
+        "Voorkeuren die je browser lokaal opslaat, blijven op je apparaat totdat je ze wijzigt of wist, of de extensie verwijdert."
+      ]
+    },
+    {
+      "title": "Derden",
+      "blocks": [
+        "YouTube Essentials verkoopt geen gebruikersgegevens aan derden, deelt ze niet met derden en draagt ze ook niet aan derden over."
+      ]
+    },
+    {
+      "title": "Wijzigingen in dit privacybeleid",
+      "blocks": [
+        "Dit privacybeleid kan worden bijgewerkt als de functies van YouTube Essentials veranderen.",
+        "Wijzigingen in de manier waarop gegevens worden verzameld, verwerkt of verzonden, worden vermeld in dit beleid en in de privacyverklaringen in de Chrome Web Store en op Firefox Add-ons."
+      ]
+    },
+    {
+      "title": "Contact",
+      "blocks": [
+        "Heb je vragen, problemen of zorgen over je privacy? Open dan een issue in de GitHub-repository van YouTube Essentials."
+      ]
+    }
+  ],
+  "intro": [
+    "Privacy staat centraal in het ontwerp van YouTube Essentials.",
+    "De extensie verzamelt, verzendt, verkoopt, deelt of analyseert geen persoonsgegevens."
+  ]
+}

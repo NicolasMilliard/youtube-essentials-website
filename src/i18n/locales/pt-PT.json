@@ -1,0 +1,112 @@
+{
+  "title": "YouTube sem distrações",
+  "description": "Oculte os Shorts, os jogos e as recomendações.",
+  "benefit": "Veja os vídeos que escolheu.",
+  "meta": "Oculte os Shorts, os jogos e as recomendações no YouTube. Uma extensão gratuita e de código aberto para o Chrome e o Firefox, sem rastreio.",
+  "install": {
+    "chrome": "Adicionar ao Chrome",
+    "firefox": "Adicionar ao Firefox"
+  },
+  "facts": ["Gratuita", "Código aberto", "Sem rastreio"],
+  "language": "Idioma",
+  "suggest": "Ver em português",
+  "search": "Pesquisar",
+  "dismissSuggestion": "Fechar sugestão de idioma",
+  "demo": {
+    "name": "Demonstração interativa",
+    "home": "Página inicial do YouTube",
+    "hint": "Escolha um vídeo ou experimente as definições",
+    "reset": "Repor demonstração",
+    "shortsHeading": "Shorts",
+    "shorts": "Ocultar Shorts",
+    "allow": "Mostrar nos canais",
+    "games": "Ocultar jogos",
+    "promo": "Ocultar conteúdos em destaque no YouTube",
+    "shopping": "Ocultar cartões de compras no leitor",
+    "quiet": "{{quietWatch}}",
+    "quietHint": "Oculta a barra lateral e as recomendações na página do vídeo.",
+    "subscriptions": "Abrir a página Subscrições por predefinição",
+    "content": "Conteúdo",
+    "navigation": "Navegação",
+    "system": "Sistema",
+    "light": "Claro",
+    "dark": "Escuro",
+    "theme": "Mudar para o tema «{{next}}»",
+    "watchNow": "Ver agora",
+    "featured": "Em destaque no YouTube",
+    "playables": "Jogos",
+    "product": "Compras",
+    "subs": "Subscrições",
+    "play": "Reproduzir pré-visualização",
+    "pause": "Colocar a pré-visualização em pausa",
+    "feed": "Explorar vídeos",
+    "recommended": "A seguir",
+    "mountain": "A sós nos Alpes • Uma travessia de inverno",
+    "car": "À procura da última luz do dia num Porsche clássico",
+    "tokyo": "Tóquio à noite • Um passeio à chuva",
+    "wave": "Por dentro das maiores ondas do Atlântico",
+    "forest": "A estrada que atravessa a floresta",
+    "camera": "Uma semana a fotografar em película",
+    "building": "A beleza escondida do betão",
+    "settings": "Definições da demonstração",
+    "shortLabel": "Short · {{title}}"
+  },
+  "features": {
+    "nav": "Funcionalidades",
+    "title": "Escolha o que quer ver",
+    "shorts": {
+      "title": "Shorts, só quando quiser",
+      "description": "Oculte os Shorts nos resultados da pesquisa, nos menus e nas recomendações. Se quiser, pode manter o separador Shorts nas páginas dos canais."
+    },
+    "home": {
+      "title": "Comece pelas suas subscrições",
+      "description": "Abra o YouTube diretamente na página Subscrições. Prefere a página inicial? Pode ocultar os jogos, os vídeos em destaque e os banners promocionais."
+    },
+    "watch": {
+      "title": "Mais espaço para o vídeo",
+      "description": "O modo {{quietWatch}} oculta a barra lateral e as respetivas recomendações. Também pode ocultar os cartões de compras no leitor."
+    },
+    "privacy": {
+      "title": "As definições ficam no seu dispositivo",
+      "description": "O navegador guarda as suas preferências localmente. A extensão não requer uma conta, não recolhe dados nem envia pedidos externos."
+    }
+  },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "install": {
+      "question": "Como instalo a extensão?",
+      "answer": "No computador, abra a página da extensão para o <chrome>Chrome</chrome> ou o <firefox>Firefox</firefox> e confirme a instalação. Em seguida, abra o YouTube e selecione YouTube Essentials no menu de extensões do navegador para ajustar as definições."
+    },
+    "restore": {
+      "question": "Posso voltar a mostrar o que ocultei?",
+      "answer": "Sim. Desative o filtro correspondente na extensão e os elementos voltam a aparecer nos separadores do YouTube que estiverem abertos. Os controlos desta página só afetam a demonstração."
+    },
+    "access": {
+      "question": "Porque é que a extensão precisa de aceder ao YouTube?",
+      "answer": "O acesso a www.youtube.com permite à extensão localizar e ocultar os elementos da página que escolher. Pode consultar o <codeLink>código-fonte</codeLink> para saber como funciona."
+    },
+    "ads": {
+      "question": "A extensão bloqueia anúncios?",
+      "answer": "Não. O YouTube Essentials pode ocultar os banners promocionais na página inicial e os cartões de compras no leitor. Os anúncios continuam a ser apresentados antes e durante os vídeos."
+    },
+    "sidebar": {
+      "question": "Onde estão o chat em direto e as listas de reprodução?",
+      "answer": "O modo {{quietWatch}} oculta toda a barra lateral, incluindo o chat em direto, as listas de reprodução e as transcrições quando aí aparecem. Desative este modo para voltar a vê-los. A reprodução automática e os ecrãs finais mantêm-se inalterados."
+    },
+    "mobile": {
+      "question": "Funciona no telemóvel?",
+      "answer": "O YouTube Essentials foi concebido para o Chrome e o Firefox no computador. Não altera a aplicação do YouTube para iOS ou Android."
+    }
+  },
+  "cta": {
+    "title": "Volte aos seus vídeos",
+    "description": "Grátis para o Chrome e o Firefox no computador."
+  },
+  "footer": {
+    "privacyLink": "Privacidade",
+    "credit": "Uma extensão independente de <author>Nicolas Milliard</author>, sem afiliação ao YouTube.",
+    "support": "Apoie o projeto"
+  },
+  "skipMain": "Saltar para o conteúdo",
+  "skipDemo": "Saltar a demonstração interativa"
+}

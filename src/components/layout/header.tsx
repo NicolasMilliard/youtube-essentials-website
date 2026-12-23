@@ -23,11 +23,11 @@ export function Header({ language, page }: { language: Language; page: Page }) {
             YouTube Essentials
           </span>
         </a>
-        <div className="ms-auto flex flex-wrap items-center gap-2 @min-[40rem]:gap-4 @3xl:gap-6">
+        <div className="ms-auto flex flex-wrap items-center gap-2 @min-[40rem]:gap-4 @4xl:gap-6">
           <a href={home + '#features'} className="hidden min-h-11 items-center @min-[40rem]:flex">
             {t('features.nav')}
           </a>
-          <a href={home + '#faq'} className="hidden min-h-11 items-center @min-[40rem]:flex">
+          <a href={home + '#faq'} className="hidden min-h-11 items-center @3xl:flex">
             {t('faq.title')}
           </a>
           <a
@@ -38,7 +38,7 @@ export function Header({ language, page }: { language: Language; page: Page }) {
             className="flex min-h-11 min-w-11 items-center justify-center gap-1.5"
           >
             <GitHubMark />
-            <span className="hidden @3xl:inline">GitHub</span>
+            <span className="hidden @4xl:inline">GitHub</span>
           </a>
           <span className="h-5 w-px bg-line" />
           <LanguageSelector page={page} language={language} onSelect={dismiss} />

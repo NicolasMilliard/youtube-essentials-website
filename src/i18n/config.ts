@@ -36,6 +36,18 @@ export const published = {
     translation: () => import('./locales/ja.json'),
     pages: () => import('./locales/ja.pages.json'),
   },
+  nl: {
+    translation: () => import('./locales/nl.json'),
+    pages: () => import('./locales/nl.pages.json'),
+  },
+  ro: {
+    translation: () => import('./locales/ro.json'),
+    pages: () => import('./locales/ro.pages.json'),
+  },
+  'pt-PT': {
+    translation: () => import('./locales/pt-PT.json'),
+    pages: () => import('./locales/pt-PT.pages.json'),
+  },
 } satisfies Partial<
   Record<
     Locale,
