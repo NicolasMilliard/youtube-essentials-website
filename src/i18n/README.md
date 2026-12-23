@@ -1,0 +1,53 @@
+# Website and extension localization
+
+Use English as the source language. Consult the French version when the meaning
+is unclear. Use the website translations as a reference for the extension settings.
+Before releasing a language, compare the demo labels with the extension popup
+and apply any corrections to both projects.
+
+## Planned languages
+
+| Language   | Locale | Writing guidelines                                                                                        |
+| ---------- | ------ | --------------------------------------------------------------------------------------------------------- |
+| Nederlands | nl     | Use direct verbs and keep the tone consistent throughout the FAQ.                                         |
+| Română     | ro     | Preserve diacritics, especially ș and ț.                                                                  |
+| Português  | pt-PT  | Use European Portuguese. Prefer “ecrã”, “definições” and “utilizador”.                                    |
+| Suomi      | fi     | Check how compound words wrap on small screens.                                                           |
+| Polski     | pl     | Check grammatical case in context, especially after verbs.                                                |
+| Русский    | ru     | Check grammatical agreement and read theme names in complete sentences.                                   |
+| 日本語     | ja     | Use polite です・ます forms in explanations and short labels in menus.                                    |
+| العربية    | ar     | Use Modern Standard Arabic. Check Latin-script names, addresses and parentheses in right-to-left layouts. |
+
+## Settings glossary
+
+| Key under `demo` | English                           | French                                      | Meaning to preserve                                                                    |
+| ---------------- | --------------------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------- |
+| shorts           | Hide Shorts                       | Masquer les Shorts                          | Hides Shorts from view without deleting them.                                          |
+| allow            | Allow on channels                 | Autoriser sur les chaînes                   | Keeps the Shorts tab on channel pages when the Shorts filter is active.                |
+| games            | Hide Playables                    | Masquer les jeux                            | Applies to games you can play on YouTube. Gaming videos remain visible.                |
+| promo            | Hide YouTube featured content     | Masquer les mises en avant YouTube          | Hides featured content on the home page. Video ads still play.                         |
+| shopping         | Hide Shopping cards in the player | Masquer les fiches Shopping dans le lecteur | Hides product cards that appear in the video player.                                   |
+| quiet            | Quiet watch                       | Quiet watch                                 | Hides the entire sidebar, including any chat or playlists shown there. Audio stays on. |
+| subscriptions    | Open Subscriptions by default     | Ouvrir les abonnements par défaut           | Redirects the YouTube home page to the Subscriptions feed.                             |
+
+Keep YouTube Essentials, Chrome and Firefox unchanged. For now, keep the name
+Quiet watch in all languages, as in English and French. If the name changes,
+update the privacy policy too. It uses the name directly. Check YouTube terminology
+against the localized interface, especially Shorts, Playables and Shopping.
+
+## Pre-release review
+
+1. Adapt the tagline to convey the idea of watching the videos you chose without
+   distractions. Read the headline, description and benefit together. Avoid
+   implying that the extension removes background noise or blocks ads.
+2. Review the demo in each state. Check all three theme prompts using `{{next}}`,
+   the Short label using `{{title}}` and the links in the FAQ.
+3. Compare each paragraph of the privacy policy with the English source.
+   Keep local processing, storage and transmission distinct. Preserve the source
+   date. Both existing versions omit Shopping from the list of preferences.
+   Confirm that the extension saves this setting before adding it to the list.
+4. Run `bun test`. On mobile and desktop, check line breaks, the language menu,
+   accessible labels, the privacy policy and the 404 page.
+5. Ask a second fluent speaker to review the translation in context. Record
+   ambiguities and corrections in the review. Clearly flag translations that
+   still need review by a native speaker.
