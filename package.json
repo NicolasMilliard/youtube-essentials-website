@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build && bun scripts/prerender.tsx",
     "lint": "oxlint",
     "preview": "vite preview",
-    "format": "prettier --write src scripts index.html vite.config.ts",
+    "format": "prettier --write src scripts tests index.html vite.config.ts",
     "typecheck": "tsc -b"
   },
   "dependencies": {
@@ -23,6 +23,7 @@
   },
   "devDependencies": {
     "@tailwindcss/vite": "4",
+    "@types/bun": "^1.5.0",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
