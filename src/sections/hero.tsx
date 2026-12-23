@@ -27,6 +27,9 @@ export function Hero() {
           </li>
         ))}
       </ul>
+      <a href="#features" className="skip-link">
+        {t('skipDemo')}
+      </a>
       <Demo />
     </section>
   )

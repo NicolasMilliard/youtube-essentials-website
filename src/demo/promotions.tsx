@@ -121,7 +121,8 @@ export function Featured({ watch }: { watch: DemoState['watch'] }) {
       className="relative col-span-full isolate overflow-hidden rounded-xl bg-black p-4 text-left sm:p-6"
     >
       <img
-        src="/summit.webp"
+        src="/summit-preview.webp"
+        loading="lazy"
         alt=""
         className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:[mask-image:linear-gradient(90deg,transparent,black_85%)]"
       />

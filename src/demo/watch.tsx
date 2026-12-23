@@ -10,12 +10,9 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
   const { t } = useTranslation()
   const [playing, setPlaying] = useState(false)
   return (
-    <button
-      type="button"
-      aria-label={t(playing ? 'demo.pause' : 'demo.play')}
+    <div
       data-playing={playing}
       className="player relative block aspect-video w-full overflow-hidden rounded-xl"
-      onClick={() => setPlaying(!playing)}
     >
       <Still video={video} />
       <span
@@ -25,13 +22,20 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
         <ShoppingBagIcon size={16} />
         {t('demo.product')}
       </span>
-      <span className="play-control absolute inset-0 m-auto grid size-11 place-items-center rounded-full bg-black/60">
-        {playing ? <PauseIcon weight="fill" /> : <PlayIcon weight="fill" />}
-      </span>
-      <span className="absolute inset-x-3 bottom-3 h-1 bg-white/40">
+      <button
+        type="button"
+        className="absolute inset-0 grid place-items-center rounded-xl"
+        aria-label={t(playing ? 'demo.pause' : 'demo.play')}
+        onClick={() => setPlaying(!playing)}
+      >
+        <span className="play-control grid size-11 place-items-center rounded-full bg-black/60">
+          {playing ? <PauseIcon weight="fill" /> : <PlayIcon weight="fill" />}
+        </span>
+      </button>
+      <span className="pointer-events-none absolute inset-x-3 bottom-3 h-1 bg-white/40">
         <span className="progress block h-full bg-youtube" />
       </span>
-    </button>
+    </div>
   )
 }
 export function Watch({ video, state }: { video: Video; state: DemoState }) {
@@ -57,7 +61,7 @@ export function Watch({ video, state }: { video: Video; state: DemoState }) {
         </m.button>
       </m.div>
       {!settings.quiet && (
-        <aside className="grid content-start gap-3 sm:w-1/3">
+        <aside aria-label={t('demo.recommended')} className="grid content-start gap-3 sm:w-1/3">
           <h3 className="font-semibold">{t('demo.recommended')}</h3>
           {videos
             .filter((v) => v.id !== video.id)

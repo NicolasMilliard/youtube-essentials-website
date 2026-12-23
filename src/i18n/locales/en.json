@@ -34,7 +34,7 @@
     "watchNow": "Watch now",
     "featured": "Featured by YouTube",
     "playables": "Playables",
-    "product": "View products",
+    "product": "Shopping",
     "subs": "Subscriptions",
     "play": "Play preview",
     "pause": "Pause preview",
@@ -46,7 +46,9 @@
     "wave": "Inside the biggest waves of the Atlantic",
     "forest": "The road through the forest",
     "camera": "A week shooting on film",
-    "building": "The hidden beauty of concrete"
+    "building": "The hidden beauty of concrete",
+    "settings": "Demo settings",
+    "shortLabel": "Short · {{title}}"
   },
   "features": {
     "nav": "Features",
@@ -102,5 +104,7 @@
   "footer": {
     "credit": "An independent extension by <author>Nicolas Milliard</author>. Unaffiliated with YouTube.",
     "support": "Support the project"
-  }
+  },
+  "skipMain": "Skip to content",
+  "skipDemo": "Skip the interactive demo"
 }

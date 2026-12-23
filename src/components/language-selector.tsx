@@ -19,10 +19,10 @@ export function LanguageSelector({
   return (
     <DropdownMenu modal={false}>
       <DropdownMenuTrigger
-        aria-label={t('language') + ', ' + languages[language].name}
-        className="group flex min-h-11 items-center gap-1.5 uppercase data-[state=open]:text-link"
+        aria-label={`${language.toUpperCase()} — ${t('language')}, ${languages[language].name}`}
+        className="group flex min-h-11 min-w-11 justify-center items-center gap-1.5 uppercase data-[state=open]:text-link"
       >
-        <GlobeIcon size={19} className="max-[23rem]:hidden" aria-hidden />
+        <GlobeIcon size={19} className="@max-[23rem]:hidden" aria-hidden />
         {language}
         <CaretDownIcon
           aria-hidden

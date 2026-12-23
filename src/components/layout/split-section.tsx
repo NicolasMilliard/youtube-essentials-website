@@ -13,6 +13,7 @@ export function SplitSection({ id, title, children }: SplitSectionProps) {
     <section
       ref={section}
       id={id}
+      tabIndex={-1}
       aria-labelledby={`${id}-title`}
       className="split-section mx-auto grid scroll-mt-24 gap-y-8 border-t border-line py-13.5 md:py-16.5 lg:py-22.5"
     >

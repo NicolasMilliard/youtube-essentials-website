@@ -34,7 +34,7 @@
     "watchNow": "Regarder",
     "featured": "À la une sur YouTube",
     "playables": "Jeux",
-    "product": "Voir les produits",
+    "product": "Shopping",
     "subs": "Abonnements",
     "play": "Lire l’aperçu",
     "pause": "Suspendre l’aperçu",
@@ -46,7 +46,9 @@
     "wave": "Au cœur des vagues de l’Atlantique",
     "forest": "La route à travers la forêt",
     "camera": "Une semaine en argentique",
-    "building": "La beauté cachée du béton"
+    "building": "La beauté cachée du béton",
+    "settings": "Réglages de la démo",
+    "shortLabel": "Short · {{title}}"
   },
   "features": {
     "nav": "Fonctionnalités",
@@ -102,5 +104,7 @@
   "footer": {
     "credit": "Une extension indépendante de <author>Nicolas Milliard</author>, sans affiliation avec YouTube.",
     "support": "Soutenir le projet"
-  }
+  },
+  "skipMain": "Aller au contenu",
+  "skipDemo": "Passer la démo interactive"
 }

@@ -14,7 +14,7 @@ export function Still({ video }: { video: Video }) {
         video.tile
           ? { backgroundPosition: video.tile }
           : {
-              backgroundImage: 'url(/summit.webp)',
+              backgroundImage: 'var(--summit-image, url(/summit-preview.webp))',
               backgroundSize: 'cover',
               backgroundPosition: '42% center',
             }
@@ -88,7 +88,7 @@ export function Feed({ view, settings, watch }: DemoState) {
               <button
                 type="button"
                 key={video.id}
-                aria-label={t(`demo.${video.id}`)}
+                aria-label={t('demo.shortLabel', { title: t(`demo.${video.id}`) })}
                 onClick={() => watch(video)}
                 className="group relative aspect-3/4 overflow-hidden rounded-xl"
               >
@@ -100,7 +100,7 @@ export function Feed({ view, settings, watch }: DemoState) {
                 type="button"
                 className="group relative hidden aspect-3/4 overflow-hidden rounded-xl sm:block"
                 onClick={() => watch(videos[1])}
-                aria-label={t('demo.car')}
+                aria-label={t('demo.shortLabel', { title: t('demo.car') })}
               >
                 <Still video={videos[1]} />
               </button>

@@ -1,3 +1,4 @@
+import { site } from '../src/lib/constants'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { renderToString } from 'react-dom/server'
 import { renderPage } from '../src/App'
@@ -19,3 +20,21 @@ for (const code of codes) {
   await mkdir(dir, { recursive: true })
   await writeFile(dir + 'index.html', html)
 }
+
+const urls = codes.map((code) => `  <url><loc>${site}${pathFor(code)}</loc></url>`)
+await writeFile(
+  'dist/sitemap.xml',
+  `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.join('\n')}
+</urlset>
+`,
+)
+await writeFile(
+  'dist/robots.txt',
+  `User-agent: *
+Allow: /
+
+Sitemap: ${site}/sitemap.xml
+`,
+)

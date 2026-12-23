@@ -18,13 +18,16 @@ export function Demo() {
     <LazyMotion features={loadFeatures} strict>
       <MotionConfig reducedMotion="user" transition={{ duration: 0.24, ease: [0.23, 1, 0.32, 1] }}>
         <section
-          aria-label={t('demo.name')}
+          aria-labelledby="demo-title"
           className="showcase relative isolate px-4 pt-12 pb-18 sm:px-10 sm:pt-15"
         >
+          <h2 className="sr-only" id="demo-title">
+            {t('demo.name')}
+          </h2>
           <p className="mb-4 text-sm tracking-tight text-secondary">{t('demo.hint')}</p>
-          <div className="stage relative mx-auto text-left">
+          <div data-nosnippet="" className="stage relative mx-auto text-left">
             <div className="screen rounded-2xl bg-ink px-3 pb-3 text-white sm:rounded-3xl sm:px-5 sm:pb-5">
-              <div className="flex h-14 items-center justify-between gap-3 sm:h-16">
+              <div className="youtube-bar flex h-14 items-center justify-between gap-3 sm:h-16">
                 <div className="flex items-center gap-3">
                   <ListIcon aria-hidden size={19} />
                   <button
@@ -39,7 +42,7 @@ export function Demo() {
                 </div>
                 <div
                   aria-hidden
-                  className="hidden w-2/5 items-center justify-between overflow-hidden rounded-full border border-white/20 pl-4 text-sm text-white/70 sm:flex"
+                  className="hidden w-2/5 items-center justify-between overflow-hidden rounded-full border border-white/20 pl-4 text-sm text-white/70 @min-[40rem]:flex"
                 >
                   {t('search')}
                   <span className="bg-white/10 px-5 py-2">
@@ -48,7 +51,7 @@ export function Demo() {
                 </div>
                 <div aria-hidden className="flex items-center gap-4">
                   <BellIcon size={19} />
-                  <span className="size-7 rounded-full bg-[url(/summit.webp)] bg-cover bg-center" />
+                  <span className="size-7 rounded-full bg-[url(/summit-preview.webp)] bg-cover bg-center" />
                 </div>
               </div>
               <m.div

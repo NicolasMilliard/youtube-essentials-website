@@ -56,10 +56,11 @@ export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
   }
   return (
     <aside
+      aria-label={t('demo.settings')}
       data-theme={theme}
       className="popup rounded-3xl border border-line bg-background p-3 text-sm tracking-tight text-foreground"
     >
-      <div className="flex items-center gap-2 border-b border-line pb-1 pl-2">
+      <div className="popup-header flex items-center gap-2 border-b border-line pb-1 pl-2">
         <img src="/icon.png" alt="" className="size-7" />
         <strong className="grow text-base tracking-tighter">YouTube Essentials</strong>
         <button

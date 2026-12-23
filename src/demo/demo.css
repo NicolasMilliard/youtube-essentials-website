@@ -78,7 +78,7 @@
     scale: 1.04;
   }
 }
-@media (width>=64rem) {
+@container (width>=64rem) {
   .stage {
     width: 92%;
   }
@@ -96,7 +96,7 @@
     margin: 0;
   }
 }
-@media (width>=80rem) {
+@container (width>=80rem) {
   .popup {
     right: -6%;
     width: 19rem;
@@ -242,10 +242,64 @@
 .viewport button {
   transition: scale 150ms var(--ease-snap);
 }
-.viewport button:not(.player):active {
+.viewport button:not(.player button):active {
   scale: 0.98;
 }
 .viewport button:focus-visible {
   outline: 2px solid white;
   outline-offset: 2px;
+}
+
+@media (width >= 48rem) and (resolution >= 1.5dppx) {
+  .player {
+    --summit-image: url(/summit.webp);
+  }
+}
+.viewport .player button:focus-visible {
+  outline-offset: -3px;
+}
+
+@container (width < 18rem) {
+  .showcase {
+    padding-inline: 10px;
+  }
+  .screen,
+  .popup {
+    padding-inline: 8px;
+  }
+  .youtube-bar {
+    gap: 4px;
+    flex-wrap: wrap;
+    height: auto;
+  }
+  .youtube-bar > div {
+    gap: 4px;
+  }
+  .youtube-bar > div:last-child {
+    display: none;
+  }
+  .popup-header {
+    gap: 6px;
+    padding-left: 4px;
+  }
+  .popup-header img,
+  .setting > svg {
+    display: none;
+  }
+  .setting {
+    gap: 8px;
+    padding-inline: 4px;
+  }
+  .feed {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .shorts > div,
+  .feed ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Keep focus order aligned with the reflowed grid in supporting browsers. */
+.feed {
+  reading-flow: grid-rows;
 }
