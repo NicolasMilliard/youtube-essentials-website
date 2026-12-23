@@ -88,7 +88,7 @@ export function Feed({ view, settings, watch }: DemoState) {
         <m.section layout="position" className="col-span-full shorts">
           <h3 className="mb-3 flex items-center gap-1 text-lg font-bold">
             <YoutubeLogoIcon size={24} weight="fill" className="text-youtube" aria-hidden />
-            Shorts
+            {t('demo.shortsHeading')}
           </h3>
           <div className="grid grid-cols-4 gap-2 sm:grid-cols-5 @max-2xs:grid-cols-2">
             {(channel ? list : videos.slice(3)).map((video) => (

@@ -20,6 +20,9 @@
 :lang(ja) {
   line-break: strict;
 }
+.hero h1:lang(ja) {
+  word-break: keep-all;
+}
 :is(h1, h2, h3):is(:lang(ar), :lang(ja)) {
   line-height: 1.35;
 }

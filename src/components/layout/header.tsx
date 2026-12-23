@@ -19,7 +19,9 @@ export function Header({ language, page }: { language: Language; page: Page }) {
           className="flex min-h-11 items-center gap-2 font-bold tracking-tighter @min-[40rem]:text-lg @3xl:text-xl"
         >
           <img src="/icon.png" alt="" width="36" height="36" className="size-7 sm:size-9" />
-          <span className="@max-2xs:sr-only">YouTube Essentials</span>
+          <span lang="en" className="@max-[21rem]:sr-only">
+            YouTube Essentials
+          </span>
         </a>
         <div className="ms-auto flex flex-wrap items-center gap-2 @min-[40rem]:gap-4 @3xl:gap-6">
           <a href={home + '#features'} className="hidden min-h-11 items-center @min-[40rem]:flex">

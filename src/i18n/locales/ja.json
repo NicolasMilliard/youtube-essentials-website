@@ -1,0 +1,112 @@
+{
+  "title": "YouTubeを、シンプルに",
+  "description": "ショート動画やゲーム、おすすめを非表示に。",
+  "benefit": "見たい動画に集中できます。",
+  "meta": "YouTubeのショート動画やゲーム、おすすめを非表示にできる無料のオープンソース拡張機能です。ChromeとFirefoxに対応しています。ユーザーの行動を追跡しません。",
+  "install": {
+    "chrome": "Chrome に追加",
+    "firefox": "Firefox へ追加"
+  },
+  "facts": ["無料", "オープンソース", "トラッキングなし"],
+  "language": "言語",
+  "suggest": "日本語で表示",
+  "search": "検索",
+  "dismissSuggestion": "言語の提案を閉じる",
+  "demo": {
+    "name": "操作を試せるデモ",
+    "home": "YouTubeのホーム",
+    "hint": "動画を選んだり、設定を切り替えたりしてみましょう",
+    "reset": "デモをリセット",
+    "shortsHeading": "ショート",
+    "shorts": "ショート動画を非表示にする",
+    "allow": "チャンネルでは表示する",
+    "games": "ゲームルームを非表示にする",
+    "promo": "YouTubeの特集を非表示にする",
+    "shopping": "プレーヤー内のショッピングカードを非表示にする",
+    "quiet": "{{quietWatch}}",
+    "quietHint": "動画ページのサイドバーとおすすめを非表示にします。",
+    "subscriptions": "起動時に登録チャンネルを開く",
+    "content": "コンテンツ",
+    "navigation": "ナビゲーション",
+    "system": "システム設定",
+    "light": "ライト",
+    "dark": "ダーク",
+    "theme": "テーマを「{{next}}」に切り替える",
+    "watchNow": "今すぐ見る",
+    "featured": "YouTubeの特集",
+    "playables": "ゲームルーム",
+    "product": "ショッピング",
+    "subs": "登録チャンネル",
+    "play": "プレビューを再生",
+    "pause": "プレビューを一時停止",
+    "feed": "動画を探す",
+    "recommended": "次の動画",
+    "mountain": "ひとりで越える冬のアルプス",
+    "car": "クラシックポルシェで夕日を追いかけて",
+    "tokyo": "雨の東京を歩く夜",
+    "wave": "大西洋の巨大な波の中へ",
+    "forest": "森を抜ける道",
+    "camera": "フィルムで撮る一週間",
+    "building": "コンクリートに秘められた美しさ",
+    "settings": "デモの設定",
+    "shortLabel": "ショート動画・{{title}}"
+  },
+  "features": {
+    "nav": "機能",
+    "title": "表示するものを自分で選べます",
+    "shorts": {
+      "title": "ショート動画は見たいときだけ",
+      "description": "検索結果やメニュー、おすすめからショート動画を非表示にできます。チャンネルページの「ショート」タブだけを残すこともできます。"
+    },
+    "home": {
+      "title": "最初に登録チャンネルを表示",
+      "description": "YouTubeを開くと、すぐに登録チャンネルの動画が表示されます。ホームを使いたい場合は、ゲームルームや特集動画、プロモーションバナーを非表示にできます。"
+    },
+    "watch": {
+      "title": "動画をもっと広く表示",
+      "description": "{{quietWatch}} をオンにすると、おすすめを含むサイドバー全体が非表示になります。プレーヤー内のショッピングカードも個別に非表示にできます。"
+    },
+    "privacy": {
+      "title": "設定はお使いの端末に保存",
+      "description": "設定はブラウザーが端末内に保存します。アカウントは不要で、拡張機能がデータを収集したり、外部にリクエストを送ったりすることはありません。"
+    }
+  },
+  "faq": {
+    "title": "よくある質問",
+    "install": {
+      "question": "インストール方法を教えてください。",
+      "answer": "パソコンで<chrome>Chrome</chrome>または<firefox>Firefox</firefox>の拡張機能ページを開き、追加を承認します。次にYouTubeを開き、ブラウザーの拡張機能メニューからYouTube Essentialsを選んで設定します。"
+    },
+    "restore": {
+      "question": "非表示にしたものを元に戻せますか？",
+      "answer": "はい。拡張機能で該当するフィルターをオフにすると、開いているYouTubeのタブに再び表示されます。このページのスイッチはデモ内でのみ動作します。"
+    },
+    "access": {
+      "question": "なぜYouTubeへのアクセス権限が必要なのですか？",
+      "answer": "www.youtube.com へのアクセス権限は、指定した項目をページ内で見つけて非表示にするために必要です。詳しい仕組みは<codeLink>ソースコード</codeLink>で確認できます。"
+    },
+    "ads": {
+      "question": "広告をブロックできますか？",
+      "answer": "いいえ。ホームのプロモーションバナーやプレーヤー内のショッピングカードは非表示にできますが、動画の再生前や再生中の広告は引き続き流れます。"
+    },
+    "sidebar": {
+      "question": "チャットや再生リストが消えたのはなぜですか？",
+      "answer": "{{quietWatch}} をオンにすると、サイドバー全体が非表示になります。チャット、再生リスト、文字起こしも、サイドバー内にある場合は表示されません。オフにすると元に戻ります。自動再生や終了画面には影響しません。"
+    },
+    "mobile": {
+      "question": "スマートフォンでも使えますか？",
+      "answer": "YouTube Essentialsはパソコン版のChromeとFirefox向けです。iOSやAndroidのYouTubeアプリには影響しません。"
+    }
+  },
+  "cta": {
+    "title": "見たい動画に集中",
+    "description": "パソコン版のChromeとFirefoxで無料で使えます。"
+  },
+  "footer": {
+    "privacyLink": "プライバシーポリシー",
+    "credit": "<author>Nicolas Milliard</author> が独自に開発した拡張機能です。YouTubeとの提携関係はありません。",
+    "support": "プロジェクトを支援する"
+  },
+  "skipMain": "本文に移動",
+  "skipDemo": "デモをスキップ"
+}
