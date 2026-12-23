@@ -1,5 +1,5 @@
 import { ArrowRightIcon, TranslateIcon, XIcon } from '@phosphor-icons/react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { codes, languages, languageFor, pathFor, type Language } from '../i18n/config'
 
 function preferredLanguage() {
@@ -11,12 +11,32 @@ function preferredLanguage() {
   }
 }
 
+function trackScroll(toast: HTMLDivElement | null) {
+  if (!toast) return
+  const desktop = window.matchMedia('(min-width: 48rem)')
+  let anchor = window.scrollY
+  const update = () => {
+    const y = Math.max(0, window.scrollY)
+    if (!desktop.matches || y === 0 || toast.matches(':focus-within')) {
+      toast.inert = false
+    } else if (Math.abs(y - anchor) < 8) {
+      return
+    } else {
+      toast.inert = y > anchor
+    }
+    anchor = y
+  }
+  desktop.addEventListener('change', update)
+  window.addEventListener('scroll', update, { passive: true })
+  return () => {
+    desktop.removeEventListener('change', update)
+    window.removeEventListener('scroll', update)
+  }
+}
+
 export function LanguageSuggestion({ onDismiss }: { onDismiss: () => void }) {
-  const toast = useRef<HTMLDivElement>(null)
-  const [hidden, setHidden] = useState(false)
   const [language, setLanguage] = useState<Language>()
   useEffect(() => {
-    // Returning from a localized page already expresses a language choice.
     const previous = document.referrer && new URL(document.referrer)
     const [navigation] = performance.getEntriesByType('navigation') as PerformanceNavigationTiming[]
     if (
@@ -32,35 +52,11 @@ export function LanguageSuggestion({ onDismiss }: { onDismiss: () => void }) {
     return () => window.clearTimeout(timer)
   }, [])
 
-  useEffect(() => {
-    if (!language) return
-    const desktop = window.matchMedia('(min-width: 48rem)')
-    let anchor = window.scrollY
-    function update() {
-      const y = Math.max(0, window.scrollY)
-      if (!desktop.matches || y === 0 || toast.current?.matches(':focus-within')) {
-        setHidden(false)
-      } else if (Math.abs(y - anchor) < 8) {
-        return
-      } else {
-        setHidden(y > anchor)
-      }
-      anchor = y
-    }
-    desktop.addEventListener('change', update)
-    window.addEventListener('scroll', update, { passive: true })
-    return () => {
-      desktop.removeEventListener('change', update)
-      window.removeEventListener('scroll', update)
-    }
-  }, [language])
-
   return (
     <div role="status" aria-atomic="true">
       {language && (
         <div
-          ref={toast}
-          inert={hidden}
+          ref={trackScroll}
           lang={language}
           className="language-toast fixed inset-x-4 bottom-6 mx-auto flex w-fit max-w-full items-center gap-1 rounded-2xl border border-black/10 bg-white p-2 text-sm font-medium tracking-tight shadow-xl sm:bottom-8 md:absolute md:inset-x-auto md:top-full md:right-8 md:bottom-auto md:mt-2.5 md:p-0.5"
         >

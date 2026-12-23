@@ -9,7 +9,6 @@ export function useSectionReveal(id: string, selector: string) {
       section.current?.scrollIntoView({ behavior: 'instant' })
     }
     if (!section.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    // Stagger only elements entering together, never a row reached later.
     const observer = new IntersectionObserver(
       (entries) => {
         let delay = 0

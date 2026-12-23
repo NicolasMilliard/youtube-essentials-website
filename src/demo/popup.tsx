@@ -26,7 +26,7 @@ const icons = {
   subscriptions: StackIcon,
 }
 const themeIcons = { light: SunIcon, dark: MoonIcon, system: DesktopIcon }
-export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
+export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState) {
   const { t } = useTranslation()
   const [tooltipDismissed, setTooltipDismissed] = useState(false)
   const next = themes[theme]
@@ -72,7 +72,7 @@ export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
           }}
           onPointerEnter={() => setTooltipDismissed(false)}
           onFocus={() => setTooltipDismissed(false)}
-          onClick={() => setTheme(next)}
+          onClick={cycleTheme}
         >
           <Icon key={theme} size={19} aria-hidden />
           <span
