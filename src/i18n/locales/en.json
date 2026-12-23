@@ -94,5 +94,13 @@
       "question": "Does it work on mobile?",
       "answer": "YouTube Essentials is designed for Chrome and Firefox on desktop. It doesn’t change the YouTube app on iOS or Android."
     }
+  },
+  "cta": {
+    "title": "Back to the videos",
+    "description": "Free for Chrome and Firefox on desktop."
+  },
+  "footer": {
+    "credit": "An independent extension by <author>Nicolas Milliard</author>. Unaffiliated with YouTube.",
+    "support": "Support the project"
   }
 }

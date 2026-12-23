@@ -104,7 +104,7 @@ h1 {
   .intro {
     animation-delay: 55ms;
   }
-  .stores {
+  .hero .stores {
     animation-delay: 95ms;
   }
   .facts {
@@ -185,12 +185,17 @@ h1 {
   line-height: 1.05;
   letter-spacing: -0.065em;
 }
+@media (width < 30rem) {
+  #install .section-title {
+    font-size: clamp(2rem, 9vw, 2.4rem);
+  }
+}
 @media (width >= 48rem) {
   .split-section {
     grid-template-columns: 35% 1fr;
     column-gap: 4%;
   }
-  .section-title {
+  .split-section .section-title {
     max-width: 11ch;
   }
 }
@@ -203,7 +208,7 @@ h1 {
   html {
     scroll-behavior: smooth;
   }
-  .split-section .revealed {
+  .revealed {
     animation: appear 460ms var(--ease-snap) backwards;
   }
 }

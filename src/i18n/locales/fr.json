@@ -94,5 +94,13 @@
       "question": "Puis-je l’utiliser sur mobile ?",
       "answer": "YouTube Essentials est conçu pour Chrome et Firefox sur ordinateur. L’extension ne modifie pas l’application YouTube sur iOS ou Android."
     }
+  },
+  "cta": {
+    "title": "Retrouvez vos vidéos",
+    "description": "Gratuit sur Chrome et Firefox pour ordinateur."
+  },
+  "footer": {
+    "credit": "Une extension indépendante de <author>Nicolas Milliard</author>, sans affiliation avec YouTube.",
+    "support": "Soutenir le projet"
   }
 }

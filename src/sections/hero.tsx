@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next'
-import { StoreButton } from '../components/store-button'
+import { StoreButtons } from '../components/store-button'
 import { Demo } from '../demo/demo'
 
 export function Hero() {
@@ -16,10 +16,7 @@ export function Hero() {
         <br />
         {t('benefit')}
       </p>
-      <div className="stores mt-7 flex flex-wrap justify-center gap-2 px-3 sm:gap-3.5">
-        <StoreButton browser="chrome" />
-        <StoreButton browser="firefox" />
-      </div>
+      <StoreButtons />
       <ul className="facts mt-4 flex flex-wrap items-center justify-center gap-2.5 text-xs tracking-tight text-secondary sm:text-sm">
         {facts.map((fact) => (
           <li

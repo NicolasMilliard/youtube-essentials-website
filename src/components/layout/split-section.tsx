@@ -1,5 +1,5 @@
-import { inView } from 'motion/react'
-import { useEffect, useRef, type ReactNode } from 'react'
+import type { ReactNode } from 'react'
+import { useSectionReveal } from '../../sections/use-section-reveal'
 
 type SplitSectionProps = {
   id: string
@@ -8,19 +8,7 @@ type SplitSectionProps = {
 }
 
 export function SplitSection({ id, title, children }: SplitSectionProps) {
-  const section = useRef<HTMLElement>(null)
-
-  useEffect(() => {
-    // In development Vite serves an empty root before the anchor exists.
-    if (import.meta.env.DEV && location.hash === `#${id}`) {
-      section.current?.scrollIntoView({ behavior: 'instant' })
-    }
-    if (!section.current || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    return inView(section.current.querySelectorAll('h2, li, details'), (element) => {
-      element.classList.add('revealed')
-    })
-  }, [id])
-
+  const section = useSectionReveal(id, 'h2, li, details')
   return (
     <section
       ref={section}

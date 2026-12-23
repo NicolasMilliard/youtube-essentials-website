@@ -1,6 +1,7 @@
 import { useTranslation } from 'react-i18next'
 import { stores } from '../lib/constants'
-export function StoreButton({ browser }: { browser: keyof typeof stores }) {
+
+function StoreButton({ browser }: { browser: keyof typeof stores }) {
   const { t } = useTranslation()
   return (
     <a
@@ -18,5 +19,14 @@ export function StoreButton({ browser }: { browser: keyof typeof stores }) {
       />
       {t(`install.${browser}`)}
     </a>
+  )
+}
+
+export function StoreButtons() {
+  return (
+    <div className="stores mt-7 flex flex-wrap justify-center gap-2 px-3 sm:gap-3.5">
+      <StoreButton browser="chrome" />
+      <StoreButton browser="firefox" />
+    </div>
   )
 }
