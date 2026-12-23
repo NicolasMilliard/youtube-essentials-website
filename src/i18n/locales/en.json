@@ -22,7 +22,7 @@
     "games": "Hide Playables",
     "promo": "Hide YouTube featured",
     "shopping": "Hide Shopping cards in the player",
-    "quiet": "Quiet watch",
+    "quiet": "{{quietWatch}}",
     "quietHint": "Hide the watch sidebar and recommendations.",
     "subscriptions": "Open Subscriptions by default",
     "content": "Content",
@@ -63,7 +63,7 @@
     },
     "watch": {
       "title": "Give the video more room",
-      "description": "Quiet watch hides the sidebar and its recommendations. You can also hide Shopping cards in the player."
+      "description": "{{quietWatch}} hides the sidebar and its recommendations. You can also hide Shopping cards in the player."
     },
     "privacy": {
       "title": "Your settings stay with you",
@@ -90,7 +90,7 @@
     },
     "sidebar": {
       "question": "Where did live chat and playlists go?",
-      "answer": "Quiet watch hides the entire sidebar, including live chat, playlists, and transcripts when they appear there. Turn it off to bring them back. Autoplay and end screens stay the same."
+      "answer": "{{quietWatch}} hides the entire sidebar, including live chat, playlists, and transcripts when they appear there. Turn it off to bring them back. Autoplay and end screens stay the same."
     },
     "mobile": {
       "question": "Does it work on mobile?",

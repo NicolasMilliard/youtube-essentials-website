@@ -19,7 +19,10 @@ export function createI18n(lng: Language) {
     resources: languages,
     fallbackLng: 'en',
     initAsync: false,
-    interpolation: { escapeValue: false },
+    interpolation: {
+      escapeValue: false,
+      defaultVariables: { quietWatch: 'Quiet watch' },
+    },
   })
   return i18n
 }

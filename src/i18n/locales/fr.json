@@ -22,7 +22,7 @@
     "games": "Masquer les jeux",
     "promo": "Masquer les mises en avant YouTube",
     "shopping": "Masquer les fiches Shopping dans le lecteur",
-    "quiet": "Visionnage calme",
+    "quiet": "{{quietWatch}}",
     "quietHint": "Masquer la barre latérale et les recommandations.",
     "subscriptions": "Ouvrir les abonnements par défaut",
     "content": "Contenu",
@@ -63,7 +63,7 @@
     },
     "watch": {
       "title": "Toute la place pour la vidéo",
-      "description": "Quiet watch masque la barre latérale et ses recommandations. Vous pouvez aussi retirer les fiches Shopping du lecteur."
+      "description": "{{quietWatch}} masque la barre latérale et ses recommandations. Vous pouvez aussi retirer les fiches Shopping du lecteur."
     },
     "privacy": {
       "title": "Vos réglages restent chez vous",
@@ -90,7 +90,7 @@
     },
     "sidebar": {
       "question": "Où sont passés le chat et les playlists ?",
-      "answer": "Quiet watch masque toute la barre latérale, y compris le chat, les playlists et la transcription lorsqu’ils s’y trouvent. Désactivez ce mode pour les retrouver. La lecture automatique et les écrans de fin restent inchangés."
+      "answer": "{{quietWatch}} masque toute la barre latérale, y compris le chat, les playlists et la transcription lorsqu’ils s’y trouvent. Désactivez ce mode pour les retrouver. La lecture automatique et les écrans de fin restent inchangés."
     },
     "mobile": {
       "question": "Puis-je l’utiliser sur mobile ?",
