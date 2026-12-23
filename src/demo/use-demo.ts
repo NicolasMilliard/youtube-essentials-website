@@ -17,6 +17,8 @@ export function useDemo() {
     if (!element) return
     element.scrollTop = 0
     if (focus) element.focus({ preventScroll: true })
+    // Keep keyboard focus on the setting that triggered the change.
+    if (!focus && document.activeElement?.matches('.popup button:focus-visible')) return
     if (element.getBoundingClientRect().top < 140)
       element.scrollIntoView({ block: 'start', inline: 'nearest' })
   }

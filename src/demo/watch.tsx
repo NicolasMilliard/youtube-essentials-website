@@ -18,13 +18,14 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
       onClick={() => setPlaying(!playing)}
     >
       <Still video={video} />
-      {!shopping && (
-        <span className="absolute top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink">
-          <ShoppingBagIcon size={16} />
-          {t('demo.product')}
-        </span>
-      )}
-      <span className="absolute inset-0 m-auto grid size-11 place-items-center rounded-full bg-black/60">
+      <span
+        aria-hidden={shopping}
+        className="shopping-card absolute top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink"
+      >
+        <ShoppingBagIcon size={16} />
+        {t('demo.product')}
+      </span>
+      <span className="play-control absolute inset-0 m-auto grid size-11 place-items-center rounded-full bg-black/60">
         {playing ? <PauseIcon weight="fill" /> : <PlayIcon weight="fill" />}
       </span>
       <span className="absolute inset-x-3 bottom-3 h-1 bg-white/40">
@@ -38,10 +39,13 @@ export function Watch({ video, state }: { video: Video; state: DemoState }) {
   const { settings, watch, navigate } = state
   return (
     <div className="flex flex-col gap-4 sm:flex-row">
-      <m.div layout transition={{ duration: 0.25 }} className="min-w-0 flex-1">
+      <m.div layout className="min-w-0 flex-1">
         <Player key={video.id} video={video} shopping={settings.shopping} />
-        <h3 className="mt-3 text-lg leading-tight font-bold">{t(`demo.${video.id}`)}</h3>
-        <button
+        <m.h3 layout="position" className="mt-3 text-lg leading-tight font-bold">
+          {t(`demo.${video.id}`)}
+        </m.h3>
+        <m.button
+          layout="position"
           type="button"
           onClick={() => navigate({ page: 'channel', channel: video.channel }, true)}
           className="mt-2 flex min-h-11 items-center gap-2 text-sm font-medium hover:underline"
@@ -50,7 +54,7 @@ export function Watch({ video, state }: { video: Video; state: DemoState }) {
             <Still video={video} />
           </span>
           {video.channel}
-        </button>
+        </m.button>
       </m.div>
       {!settings.quiet && (
         <aside className="grid content-start gap-3 sm:w-1/3">

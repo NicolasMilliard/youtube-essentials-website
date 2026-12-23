@@ -31,7 +31,6 @@
   border-radius: 1rem;
   background: var(--color-switch-track);
   padding: 0.1875rem;
-  transition: background-color 0.18s;
 }
 .track:after {
   content: '';
@@ -74,7 +73,7 @@
   background-size: 300% 200%;
   transition: scale 0.3s var(--ease-snap);
 }
-@media (hover: hover) {
+@media (hover: hover) and (pointer: fine) {
   .group:hover .still {
     scale: 1.04;
   }
@@ -91,9 +90,8 @@
   }
   .popup {
     position: absolute;
-    top: 50%;
+    top: 3.5rem;
     right: -4%;
-    translate: 0 -50%;
     width: 18rem;
     margin: 0;
   }
@@ -105,22 +103,35 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .page {
-    animation: appear 0.24s var(--ease-snap);
+  .screen {
+    --offset: 24px;
+    animation: appear 560ms 180ms var(--ease-snap) backwards;
   }
   .popup {
-    animation: appear 0.48s 0.26s var(--ease-snap) backwards;
+    transform-origin: 75% 30%;
+    animation: popup-enter 480ms 260ms var(--ease-snap) backwards;
+  }
+  .page {
+    --offset: 6px;
+    animation: appear 210ms var(--ease-snap);
+  }
+  .feed > :is(.shorts, [data-shelf]),
+  .page aside {
+    transition: opacity 180ms ease-out;
+    @starting-style {
+      opacity: 0;
+    }
+  }
+  .theme-button > svg {
+    animation: theme-enter 180ms var(--ease-snap);
   }
   .player .still {
     animation: pan 12s linear infinite alternate paused;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .progress {
-    width: 20%;
-  }
-  .player[data-playing='true'] .progress {
-    width: 60%;
+  .player .progress {
+    display: none;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -144,4 +155,97 @@
   to {
     transform: scaleX(1);
   }
+}
+
+@keyframes popup-enter {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.965);
+  }
+}
+@keyframes theme-enter {
+  from {
+    opacity: 0;
+    transform: rotate(-18deg) scale(0.85);
+  }
+}
+
+.popup button {
+  transition:
+    background-color 140ms,
+    color 140ms;
+}
+.popup button:focus-visible {
+  outline-offset: -2px;
+}
+.popup :is(h3, small) {
+  transition: color 180ms;
+}
+.channel-option {
+  display: grid;
+  grid-template-rows: 1fr;
+  transition:
+    grid-template-rows 210ms var(--ease-snap),
+    opacity 150ms;
+}
+.channel-option[inert] {
+  grid-template-rows: 0fr;
+  opacity: 0;
+}
+.track,
+.play-control,
+.popup .theme-button,
+.reset-demo svg {
+  transition:
+    scale 160ms var(--ease-snap),
+    background-color 160ms,
+    rotate 200ms var(--ease-snap);
+}
+.setting:active .track,
+.theme-button:active,
+.player:active .play-control {
+  scale: 0.93;
+}
+.reset-demo:active svg {
+  rotate: -45deg;
+}
+.theme-button [role='tooltip'] {
+  translate: 0 3px;
+  transition:
+    opacity 100ms,
+    translate 120ms var(--ease-snap);
+}
+@media (hover: hover) and (pointer: fine) {
+  .theme-button:hover [role='tooltip'] {
+    opacity: 1;
+    translate: 0;
+    transition-delay: 350ms;
+  }
+  .player:hover:not(:active) .play-control {
+    scale: 1.06;
+  }
+}
+.theme-button:focus-visible [role='tooltip'] {
+  opacity: 1;
+  translate: 0;
+  transition: none;
+}
+.shopping-card {
+  transition:
+    opacity 140ms,
+    translate 180ms var(--ease-snap);
+}
+.shopping-card[aria-hidden='true'] {
+  opacity: 0;
+  translate: 0 -4px;
+}
+.viewport button {
+  transition: scale 150ms var(--ease-snap);
+}
+.viewport button:not(.player):active {
+  scale: 0.98;
+}
+.viewport button:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
 }

@@ -11,7 +11,7 @@ button {
 }
 @layer base {
   :focus-visible {
-    outline: 3px solid var(--color-link);
+    outline: 2px solid currentColor;
     outline-offset: 4px;
   }
 }
@@ -39,9 +39,15 @@ nav :is(a, button),
 nav :is(a, button):active,
 .store:active {
   transform: scale(0.97);
+  transition-duration: 100ms;
 }
 .hero {
-  padding-top: clamp(54px, 5vw, 92px);
+  padding-top: 54px;
+}
+@media (width >= 48rem) {
+  .hero {
+    padding-top: clamp(66px, 5vw, 92px);
+  }
 }
 h1 {
   font-size: clamp(3rem, 6.5vw, 6.35rem);
@@ -95,7 +101,8 @@ h1 {
 }
 @media (prefers-reduced-motion: no-preference) {
   .glass,
-  .hero > * {
+  .hero > :not(.showcase),
+  .showcase > p {
     animation: appear 500ms var(--ease-snap) backwards;
   }
   .glass {
@@ -110,22 +117,30 @@ h1 {
   .facts {
     animation-delay: 130ms;
   }
-  .showcase {
-    --offset: 22px;
-    animation-delay: 180ms;
+  .showcase > p {
+    animation-delay: 170ms;
+  }
+  .hero h1 {
+    --offset: 16px;
+    animation-duration: 560ms;
+  }
+  .hero h1 span {
+    display: inline-block;
+    transform-origin: 50% 85%;
+    animation: punctuation 410ms 180ms var(--ease-snap) backwards;
   }
   .language-toast {
     animation: appear 280ms var(--ease-snap);
   }
   @media (width >= 48rem) {
     .language-toast {
-      animation-name: slide-in;
+      --offset: -14px;
       transition:
         translate 230ms var(--ease-snap),
         opacity 180ms ease-out;
     }
     .language-toast[inert] {
-      translate: 0 calc(-100% - 0.5rem);
+      translate: 0 calc(-100% - 0.625rem);
       opacity: 0;
       transition:
         translate 200ms var(--ease-snap),
@@ -144,10 +159,16 @@ h1 {
     visibility: hidden;
   }
 }
-@keyframes slide-in {
+@keyframes punctuation {
   from {
     opacity: 0;
-    transform: translateX(16px);
+    transform: translateY(-0.15em) scale(0.8);
+  }
+  60% {
+    transform: translateY(0.015em) scale(1.05);
+  }
+  to {
+    transform: none;
   }
 }
 @keyframes appear {
@@ -209,7 +230,10 @@ h1 {
     scroll-behavior: smooth;
   }
   .revealed {
-    animation: appear 460ms var(--ease-snap) backwards;
+    animation: appear 460ms var(--ease-snap) var(--reveal-delay, 0ms) backwards;
+  }
+  .revealed:focus-within {
+    animation: none;
   }
 }
 

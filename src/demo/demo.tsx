@@ -16,7 +16,7 @@ export function Demo() {
   const { view, navigate, viewport } = state
   return (
     <LazyMotion features={loadFeatures} strict>
-      <MotionConfig reducedMotion="user" transition={{ duration: 0.22, ease: 'easeOut' }}>
+      <MotionConfig reducedMotion="user" transition={{ duration: 0.24, ease: [0.23, 1, 0.32, 1] }}>
         <section
           aria-label={t('demo.name')}
           className="showcase relative isolate px-4 pt-12 pb-18 sm:px-10 sm:pt-15"

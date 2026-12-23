@@ -11,6 +11,7 @@ import {
   StackIcon,
   ArrowElbowDownRightIcon,
 } from '@phosphor-icons/react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import { themes, type Setting } from './data'
 import type { DemoState } from './use-demo'
@@ -27,8 +28,9 @@ const icons = {
 const themeIcons = { light: SunIcon, dark: MoonIcon, system: DesktopIcon }
 export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
   const { t } = useTranslation()
-  const next = themes[theme],
-    Icon = themeIcons[theme]
+  const [tooltipDismissed, setTooltipDismissed] = useState(false)
+  const next = themes[theme]
+  const Icon = themeIcons[theme]
   const label = t('demo.theme', { next: t(`demo.${next}`) })
   function row(key: Setting) {
     const Glyph = icons[key]
@@ -62,14 +64,20 @@ export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
         <strong className="grow text-base tracking-tighter">YouTube Essentials</strong>
         <button
           type="button"
-          className="group relative grid size-11 place-items-center rounded-xl hover:bg-muted"
+          className="theme-button relative grid size-11 place-items-center rounded-xl hover:bg-muted"
           aria-label={`${t(`demo.${theme}`)}. ${label}`}
+          onKeyDown={(event) => {
+            if (event.key === 'Escape') setTooltipDismissed(true)
+          }}
+          onPointerEnter={() => setTooltipDismissed(false)}
+          onFocus={() => setTooltipDismissed(false)}
           onClick={() => setTheme(next)}
         >
-          <Icon size={19} aria-hidden />
+          <Icon key={theme} size={19} aria-hidden />
           <span
             role="tooltip"
-            className="pointer-events-none absolute right-0 bottom-full w-max max-w-56 rounded-lg bg-foreground px-3 py-2 text-xs text-background opacity-0 transition-opacity group-focus-visible:opacity-100 group-hover:opacity-100"
+            hidden={tooltipDismissed}
+            className="pointer-events-none absolute right-0 bottom-full w-max max-w-56 rounded-lg bg-foreground px-3 py-2 text-xs text-background opacity-0"
           >
             {label}
           </span>
@@ -77,7 +85,9 @@ export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
       </div>
       <h3>{t('demo.content')}</h3>
       {row('shorts')}
-      {settings.shorts && row('allow')}
+      <div className="channel-option" aria-hidden={!settings.shorts} inert={!settings.shorts}>
+        <div className="overflow-hidden">{row('allow')}</div>
+      </div>
       {row('games')}
       {row('promo')}
       {row('shopping')}
@@ -87,7 +97,7 @@ export function Popup({ settings, toggle, theme, setTheme, reset }: DemoState) {
       <button
         type="button"
         onClick={reset}
-        className="mt-2 flex min-h-11 w-full items-center justify-center gap-2 border-t border-line text-subtle hover:text-foreground"
+        className="reset-demo mt-2 flex min-h-11 w-full items-center justify-center gap-2 border-t border-line text-subtle hover:text-foreground"
       >
         <ArrowCounterClockwiseIcon aria-hidden size={16} />
         {t('demo.reset')}

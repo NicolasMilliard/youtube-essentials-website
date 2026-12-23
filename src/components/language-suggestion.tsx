@@ -62,7 +62,7 @@ export function LanguageSuggestion({ onDismiss }: { onDismiss: () => void }) {
           ref={toast}
           inert={hidden}
           lang={language}
-          className="language-toast fixed inset-x-4 bottom-6 mx-auto flex w-fit max-w-full items-center gap-1 rounded-2xl border border-black/10 bg-white p-2 text-sm font-medium tracking-tight shadow-xl sm:bottom-8 md:absolute md:inset-x-auto md:top-full md:right-8 md:bottom-auto md:mt-1.5 md:p-0.5"
+          className="language-toast fixed inset-x-4 bottom-6 mx-auto flex w-fit max-w-full items-center gap-1 rounded-2xl border border-black/10 bg-white p-2 text-sm font-medium tracking-tight shadow-xl sm:bottom-8 md:absolute md:inset-x-auto md:top-full md:right-8 md:bottom-auto md:mt-2.5 md:p-0.5"
         >
           <a
             className="group flex min-h-11 items-center gap-3 rounded-xl px-3 transition-colors hover:text-link"

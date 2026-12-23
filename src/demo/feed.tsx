@@ -35,7 +35,6 @@ export function VideoCard({
   return (
     <m.button
       layout="position"
-      transition={{ duration: 0.25 }}
       type="button"
       onClick={() => watch(video)}
       className={'group min-w-0 text-left ' + (compact ? 'flex items-start gap-2' : 'block')}
@@ -73,7 +72,7 @@ export function Feed({ view, settings, watch }: DemoState) {
     view.page !== 'subscriptions' && (!settings.shorts || (channel && settings.allow))
   const split = channel ? list.length : 3
   return (
-    <div className="feed grid grid-cols-2 items-start content-start gap-x-3 gap-y-5 sm:grid-cols-3">
+    <div className="feed grid grid-flow-row-dense grid-cols-2 items-start content-start gap-x-3 gap-y-5 sm:grid-cols-3">
       {view.page !== 'home' && (
         <h3 className="col-span-full text-xl font-bold">{channel ?? t('demo.subs')}</h3>
       )}
