@@ -47,5 +47,25 @@
     "forest": "La route à travers la forêt",
     "camera": "Une semaine en argentique",
     "building": "La beauté cachée du béton"
+  },
+  "features": {
+    "nav": "Fonctionnalités",
+    "title": "À vous de choisir",
+    "shorts": {
+      "title": "Les Shorts, quand vous le voulez",
+      "description": "Masquez les Shorts dans les recherches, les menus et les recommandations. Gardez leur onglet sur les chaînes si vous le souhaitez."
+    },
+    "home": {
+      "title": "Vos abonnements en premier",
+      "description": "Accédez directement à vos abonnements en ouvrant YouTube. Sur l’accueil, masquez les jeux, les vidéos à la une et les bannières promotionnelles."
+    },
+    "watch": {
+      "title": "Toute la place pour la vidéo",
+      "description": "Quiet watch masque la barre latérale et ses recommandations. Vous pouvez aussi retirer les fiches Shopping du lecteur."
+    },
+    "privacy": {
+      "title": "Vos réglages restent chez vous",
+      "description": "Votre navigateur conserve vos préférences en local. L’extension fonctionne sans compte, sans collecte de données ni requête externe."
+    }
   }
 }

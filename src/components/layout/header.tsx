@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import { LanguageSuggestion } from '../language-suggestion'
 import { GitHubMark } from '../github-mark'
 import type { Language } from '../../i18n/config'
@@ -6,6 +7,7 @@ import { repository } from '../../lib/constants'
 import { LanguageSelector } from '../language-selector'
 
 export function Header({ language }: { language: Language }) {
+  const { t } = useTranslation()
   const [dismissed, setDismissed] = useState(false)
   const dismiss = () => setDismissed(true)
   return (
@@ -19,6 +21,9 @@ export function Header({ language }: { language: Language }) {
           YouTube Essentials
         </a>
         <div className="flex items-center gap-2 sm:gap-6">
+          <a href="#features" className="hidden min-h-11 items-center sm:flex">
+            {t('features.nav')}
+          </a>
           <a
             href={repository}
             aria-label="GitHub"

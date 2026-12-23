@@ -47,5 +47,25 @@
     "forest": "The road through the forest",
     "camera": "A week shooting on film",
     "building": "The hidden beauty of concrete"
+  },
+  "features": {
+    "nav": "Features",
+    "title": "You choose what stays",
+    "shorts": {
+      "title": "Shorts, when you want them",
+      "description": "Hide Shorts in search results, menus, and recommendations. You can still keep the Shorts tab on channel pages."
+    },
+    "home": {
+      "title": "Start with your subscriptions",
+      "description": "Open YouTube directly on your Subscriptions feed. Prefer Home? Hide games, featured videos, and promotional banners."
+    },
+    "watch": {
+      "title": "Give the video more room",
+      "description": "Quiet watch hides the sidebar and its recommendations. You can also hide Shopping cards in the player."
+    },
+    "privacy": {
+      "title": "Your settings stay with you",
+      "description": "Your browser saves your preferences locally. The extension requires no account, collects no data, and makes no external requests."
+    }
   }
 }

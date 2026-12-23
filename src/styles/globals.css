@@ -176,3 +176,34 @@ h1 {
     animation: none !important;
   }
 }
+
+.split-section {
+  width: min(86%, 64.375rem);
+}
+.section-title {
+  font-size: clamp(2.4rem, 4vw, 3.8rem);
+  line-height: 1.05;
+  letter-spacing: -0.065em;
+}
+@media (width >= 48rem) {
+  .split-section {
+    grid-template-columns: 35% 1fr;
+    column-gap: 4%;
+  }
+  .section-title {
+    max-width: 11ch;
+  }
+}
+@media (width >= 68.75rem) {
+  .split-section {
+    grid-template-columns: 42% 1fr;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+  .split-section .revealed {
+    animation: appear 460ms var(--ease-snap) backwards;
+  }
+}
