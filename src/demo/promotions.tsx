@@ -124,9 +124,9 @@ export function Featured({ watch }: { watch: DemoState['watch'] }) {
         src="/summit-preview.webp"
         loading="lazy"
         alt=""
-        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:ltr:mask-[linear-gradient(90deg,transparent,black_85%)] sm:rtl:mask-[linear-gradient(270deg,transparent,black_85%)]"
+        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-45 sm:opacity-100 sm:ltr:mask-[linear-gradient(90deg,transparent,#0006_16.5rem,black_100%)] sm:rtl:mask-[linear-gradient(270deg,transparent,#0006_16.5rem,black_100%)]"
       />
-      <span className="flex items-center gap-2 text-xs font-medium">
+      <span className="flex max-w-60 items-center gap-2 text-xs font-medium">
         <YoutubeLogoIcon aria-hidden weight="fill" className="text-youtube" size={23} />
         {t('demo.featured')}
       </span>

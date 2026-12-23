@@ -40,7 +40,7 @@ export function LanguageSelector({
           className="transition-transform group-data-[state=open]:rotate-180"
         />
       </DropdownMenuTrigger>
-      <DropdownMenuContent>
+      <DropdownMenuContent navigationLabel={t('language')}>
         {codes.map((code) =>
           code === language ? (
             <DropdownMenuItem key={code} lang={code} aria-current="page" onSelect={onSelect}>

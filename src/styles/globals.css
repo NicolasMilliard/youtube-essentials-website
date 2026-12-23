@@ -19,6 +19,7 @@
 }
 :lang(ja) {
   line-break: strict;
+  word-break: auto-phrase;
 }
 .hero h1:lang(ja) {
   word-break: keep-all;

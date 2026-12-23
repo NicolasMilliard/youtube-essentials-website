@@ -4,15 +4,20 @@ import type { ComponentProps } from 'react'
 
 export const DropdownMenu = Menu.Root
 export const DropdownMenuTrigger = Menu.Trigger
-export function DropdownMenuContent(props: ComponentProps<typeof Menu.Content>) {
+export function DropdownMenuContent({
+  navigationLabel,
+  ...props
+}: ComponentProps<typeof Menu.Content> & { navigationLabel: string }) {
   return (
     <Menu.Portal>
-      <Menu.Content
-        sideOffset={8}
-        align="end"
-        className="menu z-50 motion-safe:animate-menu-in motion-safe:data-[state=closed]:animate-menu-out max-h-(--radix-dropdown-menu-content-available-height) min-w-40 origin-(--radix-dropdown-menu-content-transform-origin) overflow-y-auto rounded-2xl border border-line bg-white p-1.5 shadow-lg"
-        {...props}
-      />
+      <div role="navigation" aria-label={navigationLabel}>
+        <Menu.Content
+          sideOffset={8}
+          align="end"
+          className="menu z-50 motion-safe:animate-menu-in motion-safe:data-[state=closed]:animate-menu-out max-h-(--radix-dropdown-menu-content-available-height) min-w-40 origin-(--radix-dropdown-menu-content-transform-origin) overflow-y-auto rounded-2xl border border-line bg-white p-1.5 shadow-lg"
+          {...props}
+        />
+      </div>
     </Menu.Portal>
   )
 }
