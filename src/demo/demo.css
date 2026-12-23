@@ -1,64 +1,14 @@
-.stage {
-  max-width: 65.625rem;
-}
 .viewport {
-  height: clamp(18rem, 43svh, 32rem);
   scrollbar-width: thin;
   scrollbar-color: #555 transparent;
 }
-.popup {
-  position: relative;
-  margin: 1rem auto 0;
-  max-width: 30rem;
-  box-shadow:
-    0 18px 48px -12px #0003,
-    0 2px 6px #0001;
+.track > span {
   transition:
-    background-color 0.2s,
-    color 0.2s,
-    border-color 0.2s;
-}
-.popup h3 {
-  margin: 0.75rem 0.5rem 0.125rem;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--color-subtle);
-}
-.track {
-  width: 2.25rem;
-  height: 1.25rem;
-  flex: none;
-  border-radius: 1rem;
-  background: var(--color-switch-track);
-  padding: 0.1875rem;
-}
-.track:after {
-  content: '';
-  display: block;
-  width: 0.875rem;
-  height: 0.875rem;
-  background: var(--color-switch-thumb);
-  border-radius: 50%;
-  transition:
-    transform 0.2s var(--ease-snap),
+    translate 0.2s var(--ease-snap),
     background-color 0.18s;
 }
-.setting[aria-checked='true'] .track {
-  background: var(--color-foreground);
-}
-.setting[aria-checked='true'] .track:after {
-  transform: translateX(1rem);
-}
-.tile {
-  width: 100%;
-  aspect-ratio: 1;
-  top: 50%;
-  left: 50%;
-  translate: -50% -50%;
-}
 .shorts .tile {
-  width: auto;
-  height: 100%;
+  @apply h-full w-auto;
 }
 @media (width<40rem) {
   .feed:has(> .shorts):not(:has(> h3)) > :nth-child(-n + 2) {
@@ -69,52 +19,14 @@
   }
 }
 .still {
-  background-image: url(/thumbnails.webp);
-  background-size: 300% 200%;
-  transition: scale 0.3s var(--ease-snap);
+  @apply bg-[url(/thumbnails.webp)] bg-size-[300%_200%] transition-[scale] duration-300 ease-snap;
 }
 @media (hover: hover) and (pointer: fine) {
   .group:hover .still {
     scale: 1.04;
   }
 }
-@container (width>=64rem) {
-  .stage {
-    width: 92%;
-  }
-  .screen {
-    padding-right: 16rem;
-  }
-  .viewport {
-    height: 32rem;
-  }
-  .popup {
-    position: absolute;
-    top: 3.5rem;
-    right: -4%;
-    width: 18rem;
-    margin: 0;
-  }
-}
-@container (width>=80rem) {
-  .popup {
-    right: -6%;
-    width: 19rem;
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
-  .screen {
-    --offset: 24px;
-    animation: appear 560ms 180ms var(--ease-snap) backwards;
-  }
-  .popup {
-    transform-origin: 75% 30%;
-    animation: popup-enter 480ms 260ms var(--ease-snap) backwards;
-  }
-  .page {
-    --offset: 6px;
-    animation: appear 210ms var(--ease-snap);
-  }
   .feed > :is(.shorts, [data-shelf]),
   .page aside {
     transition: opacity 180ms ease-out;
@@ -122,22 +34,11 @@
       opacity: 0;
     }
   }
-  .theme-button > svg {
-    animation: theme-enter 180ms var(--ease-snap);
-  }
   .player .still {
     animation: pan 12s linear infinite alternate paused;
   }
-}
-@media (prefers-reduced-motion: reduce) {
-  .player .progress {
-    display: none;
-  }
-}
-@media (prefers-reduced-motion: no-preference) {
   .progress {
     animation: play 12s linear infinite paused;
-    transform-origin: left;
   }
   .player[data-playing='true'] :is(.still, .progress) {
     animation-play-state: running;
@@ -182,15 +83,9 @@
   transition: color 180ms;
 }
 .channel-option {
-  display: grid;
-  grid-template-rows: 1fr;
   transition:
     grid-template-rows 210ms var(--ease-snap),
     opacity 150ms;
-}
-.channel-option[inert] {
-  grid-template-rows: 0fr;
-  opacity: 0;
 }
 .track,
 .play-control,
@@ -200,14 +95,6 @@
     scale 160ms var(--ease-snap),
     background-color 160ms,
     rotate 200ms var(--ease-snap);
-}
-.setting:active .track,
-.theme-button:active,
-.player:active .play-control {
-  scale: 0.93;
-}
-.reset-demo:active svg {
-  rotate: -45deg;
 }
 .theme-button [role='tooltip'] {
   translate: 0 3px;
@@ -235,19 +122,14 @@
     opacity 140ms,
     translate 180ms var(--ease-snap);
 }
-.shopping-card[aria-hidden='true'] {
-  opacity: 0;
-  translate: 0 -4px;
-}
 .viewport button {
-  transition: scale 150ms var(--ease-snap);
+  @apply transition-[scale] duration-150 ease-snap;
 }
 .viewport button:not(.player button):active {
   scale: 0.98;
 }
 .viewport button:focus-visible {
-  outline: 2px solid white;
-  outline-offset: 2px;
+  @apply outline-2 outline-offset-2 outline-white;
 }
 
 @media (width >= 48rem) and (resolution >= 1.5dppx) {
@@ -267,39 +149,18 @@
   .popup {
     padding-inline: 8px;
   }
-  .youtube-bar {
-    gap: 4px;
-    flex-wrap: wrap;
-    height: auto;
-  }
   .youtube-bar > div {
     gap: 4px;
-  }
-  .youtube-bar > div:last-child {
-    display: none;
   }
   .popup-header {
     gap: 6px;
     padding-left: 4px;
   }
-  .popup-header img,
-  .setting > svg {
-    display: none;
-  }
   .setting {
     gap: 8px;
     padding-inline: 4px;
   }
-  .feed {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .shorts > div,
-  .feed ul {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
-
-/* Keep focus order aligned with the reflowed grid in supporting browsers. */
 .feed {
   reading-flow: grid-rows;
 }

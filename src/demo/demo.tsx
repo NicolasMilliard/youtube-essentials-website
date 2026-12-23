@@ -6,7 +6,6 @@ import { useDemo } from './use-demo'
 import { Feed } from './feed'
 import { Popup } from './popup'
 import { Watch } from './watch'
-import './demo.css'
 
 const loadFeatures = () => import('./motion-features').then((module) => module.default)
 
@@ -25,9 +24,12 @@ export function Demo() {
             {t('demo.name')}
           </h2>
           <p className="mb-4 text-sm tracking-tight text-secondary">{t('demo.hint')}</p>
-          <div data-nosnippet="" className="stage relative mx-auto text-left">
-            <div className="screen rounded-2xl bg-ink px-3 pb-3 text-white sm:rounded-3xl sm:px-5 sm:pb-5">
-              <div className="youtube-bar flex h-14 items-center justify-between gap-3 sm:h-16">
+          <div
+            data-nosnippet=""
+            className="stage relative mx-auto max-w-demo text-left @5xl:w-[92%]"
+          >
+            <div className="screen max-w-demo motion-safe:animate-screen [--offset:24px] rounded-2xl shadow-screen-mobile md:shadow-screen @5xl:pr-64 bg-ink px-3 pb-3 text-white sm:rounded-3xl sm:px-5 sm:pb-5">
+              <div className="youtube-bar flex h-14 @max-2xs:h-auto @max-2xs:flex-wrap items-center justify-between gap-3 sm:h-16">
                 <div className="flex items-center gap-3">
                   <ListIcon aria-hidden size={19} />
                   <button
@@ -49,7 +51,7 @@ export function Demo() {
                     <MagnifyingGlassIcon size={17} />
                   </span>
                 </div>
-                <div aria-hidden className="flex items-center gap-4">
+                <div aria-hidden className="flex items-center gap-4 @max-2xs:hidden">
                   <BellIcon size={19} />
                   <span className="size-7 rounded-full bg-[url(/summit-preview.webp)] bg-cover bg-center" />
                 </div>
@@ -60,9 +62,12 @@ export function Demo() {
                 tabIndex={0}
                 role="region"
                 aria-label={t('demo.feed')}
-                className="viewport relative scroll-mt-44 overflow-y-auto p-1"
+                className="viewport relative h-[clamp(18rem,43svh,32rem)] scroll-mt-44 overflow-y-auto p-1 @5xl:h-128"
               >
-                <div key={view.page === 'watch' ? view.video.id : view.page} className="page">
+                <div
+                  key={view.page === 'watch' ? view.video.id : view.page}
+                  className="page motion-safe:animate-page [--offset:6px]"
+                >
                   {view.page === 'watch' ? (
                     <Watch video={view.video} state={state} />
                   ) : (

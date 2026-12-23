@@ -6,6 +6,24 @@
   src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
 }
 @theme {
+  --container-demo: 65.625rem;
+  --text-hero: clamp(3rem, 6.5vw, 6.35rem);
+  --text-hero-mobile: clamp(2.4rem, 11.8vw, 4rem);
+  --text-intro: clamp(1rem, 1.39vw, 1.28rem);
+  --text-section: clamp(2.4rem, 4vw, 3.8rem);
+  --tracking-display: -0.065em;
+  --shadow-nav: 0 2px 4px #11182704, 0 8px 28px #1118270a;
+  --shadow-popup: 0 18px 48px -12px #0003, 0 2px 6px #0001;
+  --shadow-screen: 0 25px 48px -16px #0e111630, 0 8px 17px -8px #0002, 0 0 0 6px #16161a0a;
+  --shadow-screen-mobile: 0 16px 35px -10px #0003, 0 0 0 4px #1111;
+  --shadow-store: 0 5px 12px #1118271a;
+  --animate-screen: appear 560ms 180ms var(--ease-snap) backwards;
+  --animate-popup: popup-enter 480ms 260ms var(--ease-snap) backwards;
+  --animate-page: appear 210ms var(--ease-snap);
+  --animate-theme-icon: theme-enter 180ms var(--ease-snap);
+  --animate-punctuation: punctuation 410ms 180ms var(--ease-snap) backwards;
+  --animate-menu-in: open 160ms var(--ease-snap);
+  --animate-menu-out: close 110ms ease-out;
   --font-sans: Inter, system-ui, sans-serif;
   --color-background: #fff;
   --color-panel: #fcfcfd;

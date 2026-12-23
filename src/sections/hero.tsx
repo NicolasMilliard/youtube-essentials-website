@@ -1,3 +1,4 @@
+import { SkipLink } from '../components/skip-link'
 import { useTranslation } from 'react-i18next'
 import { StoreButtons } from '../components/store-button'
 import { Demo } from '../demo/demo'
@@ -6,12 +7,14 @@ export function Hero() {
   const { t } = useTranslation()
   const facts: string[] = t('facts', { returnObjects: true })
   return (
-    <section className="hero text-center">
-      <h1 className="mx-auto px-3 leading-none font-bold text-balance">
+    <section className="hero pt-13.5 text-center md:pt-[clamp(4.125rem,5vw,5.75rem)]">
+      <h1 className="mx-auto max-w-[13ch] px-3 text-hero-mobile leading-none font-bold tracking-display text-balance md:max-w-none md:text-hero">
         {t('title')}
-        <span className="text-youtube">.</span>
+        <span className="text-youtube motion-safe:inline-block motion-safe:origin-[50%_85%] motion-safe:animate-punctuation">
+          .
+        </span>
       </h1>
-      <p className="intro mx-auto mt-5 px-4 leading-normal tracking-tight text-balance text-secondary">
+      <p className="intro mx-auto mt-5 px-4 text-intro max-md:max-w-lg leading-normal tracking-tight text-balance text-secondary">
         {t('description')}
         <br />
         {t('benefit')}
@@ -27,9 +30,7 @@ export function Hero() {
           </li>
         ))}
       </ul>
-      <a href="#features" className="skip-link">
-        {t('skipDemo')}
-      </a>
+      <SkipLink href="#features">{t('skipDemo')}</SkipLink>
       <Demo />
     </section>
   )

@@ -14,7 +14,7 @@ export function Footer() {
         <img src="/icon.png" alt="" width="30" height="30" />
         YouTube Essentials
       </a>
-      <small className="order-last w-full text-center text-[0.8125rem] leading-relaxed text-balance text-secondary sm:text-left xl:order-none xl:w-auto">
+      <small className="order-last w-full text-center text-[0.8125rem] leading-relaxed text-balance text-secondary sm:text-left xl:order-0 xl:w-auto">
         <Trans
           t={t}
           i18nKey="footer.credit"

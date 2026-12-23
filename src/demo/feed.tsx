@@ -9,7 +9,11 @@ export function Still({ video }: { video: Video }) {
   return (
     <span
       aria-hidden
-      className={video.tile ? 'still tile absolute' : 'still absolute inset-0'}
+      className={
+        video.tile
+          ? 'still tile absolute top-1/2 left-1/2 aspect-square w-full -translate-1/2'
+          : 'still absolute inset-0'
+      }
       style={
         video.tile
           ? { backgroundPosition: video.tile }
@@ -72,7 +76,7 @@ export function Feed({ view, settings, watch }: DemoState) {
     view.page !== 'subscriptions' && (!settings.shorts || (channel && settings.allow))
   const split = channel ? list.length : 3
   return (
-    <div className="feed grid grid-flow-row-dense grid-cols-2 items-start content-start gap-x-3 gap-y-5 sm:grid-cols-3">
+    <div className="feed grid grid-flow-row-dense @max-2xs:grid-cols-1 grid-cols-2 items-start content-start gap-x-3 gap-y-5 sm:grid-cols-3">
       {view.page !== 'home' && (
         <h3 className="col-span-full text-xl font-bold">{channel ?? t('demo.subs')}</h3>
       )}
@@ -83,7 +87,7 @@ export function Feed({ view, settings, watch }: DemoState) {
             <YoutubeLogoIcon size={24} weight="fill" className="text-youtube" aria-hidden />
             Shorts
           </h3>
-          <div className="grid grid-cols-4 gap-2 sm:grid-cols-5">
+          <div className="grid grid-cols-4 gap-2 sm:grid-cols-5 @max-2xs:grid-cols-2">
             {(channel ? list : videos.slice(3)).map((video) => (
               <button
                 type="button"

@@ -92,7 +92,7 @@ export function Playables() {
         <GameControllerIcon aria-hidden size={24} weight="fill" />
         {t('demo.playables')}
       </h3>
-      <ul className="grid grid-cols-4 gap-2 sm:gap-4">
+      <ul className="grid grid-cols-4 gap-2 sm:gap-4 @max-2xs:grid-cols-2">
         {games.map((game) => (
           <li key={game.name} className="text-xs font-medium sm:text-sm">
             <svg
@@ -124,7 +124,7 @@ export function Featured({ watch }: { watch: DemoState['watch'] }) {
         src="/summit-preview.webp"
         loading="lazy"
         alt=""
-        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:[mask-image:linear-gradient(90deg,transparent,black_85%)]"
+        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:mask-[linear-gradient(90deg,transparent,black_85%)]"
       />
       <span className="flex items-center gap-2 text-xs font-medium">
         <YoutubeLogoIcon aria-hidden weight="fill" className="text-youtube" size={23} />

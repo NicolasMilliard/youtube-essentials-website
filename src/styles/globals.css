@@ -1,25 +1,17 @@
 @import 'tailwindcss';
 @import './theme.css';
+@import '../demo/demo.css';
 
-body {
-  overflow-wrap: anywhere;
-  color: var(--color-ink);
-  background: var(--color-background);
-  -webkit-font-smoothing: antialiased;
-}
-button {
-  cursor: pointer;
-}
 @layer base {
-  :focus-visible {
-    outline: 2px solid currentColor;
-    outline-offset: 4px;
+  body {
+    @apply wrap-anywhere bg-background text-ink antialiased;
   }
-}
-.glass {
-  box-shadow:
-    0 2px 4px #11182704,
-    0 8px 28px #1118270a;
+  button {
+    @apply cursor-pointer;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-current;
+  }
 }
 nav :is(a, button),
 .store {
@@ -34,7 +26,6 @@ nav :is(a, button),
   }
   .store:hover {
     transform: translateY(-2px);
-    box-shadow: 0 5px 12px #1118271a;
   }
 }
 nav :is(a, button):active,
@@ -42,63 +33,14 @@ nav :is(a, button):active,
   transform: scale(0.97);
   transition-duration: 100ms;
 }
-.hero {
-  padding-top: 54px;
-}
-@media (width >= 48rem) {
-  .hero {
-    padding-top: clamp(4.125rem, 5vw, 5.75rem);
-  }
-}
 h1 {
-  font-size: clamp(3rem, 6.5vw, 6.35rem);
-  letter-spacing: -0.065em;
   word-spacing: 0.028em;
-}
-.intro {
-  font-size: clamp(1rem, 1.39vw, 1.28rem);
-}
-.screen {
-  max-width: 65.625rem;
-  box-shadow:
-    0 25px 48px -16px #0e111630,
-    0 8px 17px -8px #0002,
-    0 0 0 6px #16161a0a;
 }
 .showcase:before {
   content: '';
-  position: absolute;
-  inset: -4rem 0 0;
-  pointer-events: none;
-  z-index: -1;
+  @apply pointer-events-none absolute inset-x-0 -top-16 bottom-0 -z-1;
   background: radial-gradient(#d7d7da 0.85px, transparent 1.15px) center top / 17px 17px;
   mask-image: linear-gradient(transparent, black 30%, black 65%, transparent);
-}
-@media (width<48rem) {
-  h1 {
-    font-size: clamp(2.4rem, 11.8vw, 4rem);
-    max-width: 13ch;
-  }
-  .intro {
-    max-width: 32rem;
-  }
-  .screen {
-    box-shadow:
-      0 16px 35px -10px #0003,
-      0 0 0 4px #1111;
-  }
-}
-@media (width<24rem) {
-  .stores {
-    flex-direction: column;
-    align-items: center;
-  }
-  .store {
-    width: 12rem;
-  }
-  nav {
-    font-size: 0.8rem;
-  }
 }
 @media (prefers-reduced-motion: no-preference) {
   .glass,
@@ -126,11 +68,6 @@ h1 {
     --start-opacity: 1;
     animation-duration: 560ms;
   }
-  .hero h1 span {
-    display: inline-block;
-    transform-origin: 50% 85%;
-    animation: punctuation 410ms 180ms var(--ease-snap) backwards;
-  }
   .language-toast {
     animation: appear 280ms var(--ease-snap);
   }
@@ -148,12 +85,6 @@ h1 {
         translate 200ms var(--ease-snap),
         opacity 150ms ease-in;
     }
-  }
-  .menu {
-    animation: open 160ms var(--ease-snap);
-  }
-  .menu[data-state='closed'] {
-    animation: close 110ms ease-out;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -200,37 +131,7 @@ h1 {
   }
 }
 
-.split-section {
-  width: min(86%, 64.375rem);
-}
-.section-title {
-  font-size: clamp(2.4rem, 4vw, 3.8rem);
-  line-height: 1.05;
-  letter-spacing: -0.065em;
-}
-@media (width < 30rem) {
-  #install .section-title {
-    font-size: clamp(2rem, 9vw, 2.4rem);
-  }
-}
-@media (width >= 48rem) {
-  .split-section {
-    grid-template-columns: 35% 1fr;
-    column-gap: 4%;
-  }
-  .split-section .section-title {
-    max-width: 11ch;
-  }
-}
-@media (width >= 68.75rem) {
-  .split-section {
-    grid-template-columns: 42% 1fr;
-  }
-}
 @media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
-  }
   .revealed {
     animation: appear 460ms var(--ease-snap) var(--reveal-delay, 0ms) backwards;
   }
@@ -259,27 +160,10 @@ h1 {
   }
 }
 
-.skip-link {
-  position: fixed;
-  inset: 1rem auto auto 1rem;
-  z-index: 50;
-  padding: 0.75rem 1rem;
-  background: var(--color-ink);
-  color: white;
-  border-radius: 0.75rem;
-  transform: translateY(calc(-100% - 2rem));
-}
-.skip-link:focus {
-  transform: none;
-}
 :where(main, section)[tabindex='-1']:focus {
   outline: none;
 }
 
-/* Allow text-only zoom to reflow independently of viewport breakpoints. */
-.store:focus-visible {
-  outline-color: var(--color-ink);
-}
 #root {
   container-type: inline-size;
 }

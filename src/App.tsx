@@ -1,3 +1,4 @@
+import { SkipLink } from './components/skip-link'
 import { I18nextProvider } from 'react-i18next'
 import { codes, createI18n, pathFor, type Language } from './i18n/config'
 import { site, repository, stores } from './lib/constants'
@@ -33,9 +34,7 @@ export function renderPage(language: Language) {
         <link key={code} rel="alternate" hrefLang={code} href={site + pathFor(code)} />
       ))}
       <link rel="alternate" hrefLang="x-default" href={site + '/'} />
-      <a className="skip-link" href="#main">
-        {i18n.t('skipMain')}
-      </a>
+      <SkipLink href="#main">{i18n.t('skipMain')}</SkipLink>
       <Header language={language} />
       <main id="main" tabIndex={-1} className="scroll-mt-24">
         <Hero />

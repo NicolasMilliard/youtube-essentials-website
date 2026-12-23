@@ -12,12 +12,12 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
   return (
     <div
       data-playing={playing}
-      className="player relative block aspect-video w-full overflow-hidden rounded-xl"
+      className="player group/player relative block aspect-video w-full overflow-hidden rounded-xl"
     >
       <Still video={video} />
       <span
         aria-hidden={shopping}
-        className="shopping-card absolute top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink"
+        className="shopping-card absolute aria-hidden:-translate-y-1 aria-hidden:opacity-0 top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink"
       >
         <ShoppingBagIcon size={16} />
         {t('demo.product')}
@@ -28,12 +28,12 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
         aria-label={t(playing ? 'demo.pause' : 'demo.play')}
         onClick={() => setPlaying(!playing)}
       >
-        <span className="play-control grid size-11 place-items-center rounded-full bg-black/60">
+        <span className="play-control grid group-active/player:scale-93 size-11 place-items-center rounded-full bg-black/60">
           {playing ? <PauseIcon weight="fill" /> : <PlayIcon weight="fill" />}
         </span>
       </button>
       <span className="pointer-events-none absolute inset-x-3 bottom-3 h-1 bg-white/40">
-        <span className="progress block h-full bg-youtube" />
+        <span className="progress block origin-left motion-reduce:hidden h-full bg-youtube" />
       </span>
     </div>
   )

@@ -10,7 +10,7 @@ export function DropdownMenuContent(props: ComponentProps<typeof Menu.Content>) 
       <Menu.Content
         sideOffset={8}
         align="end"
-        className="menu z-50 max-h-(--radix-dropdown-menu-content-available-height) min-w-40 origin-(--radix-dropdown-menu-content-transform-origin) overflow-y-auto rounded-2xl border border-line bg-white p-1.5 shadow-lg"
+        className="menu z-50 motion-safe:animate-menu-in motion-safe:data-[state=closed]:animate-menu-out max-h-(--radix-dropdown-menu-content-available-height) min-w-40 origin-(--radix-dropdown-menu-content-transform-origin) overflow-y-auto rounded-2xl border border-line bg-white p-1.5 shadow-lg"
         {...props}
       />
     </Menu.Portal>

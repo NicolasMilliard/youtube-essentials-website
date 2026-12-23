@@ -12,7 +12,10 @@ export function CallToAction() {
       aria-labelledby="install-title"
       className="scroll-mt-24 bg-muted py-16 text-center md:py-23"
     >
-      <h2 id="install-title" className="section-title px-3 font-bold text-balance">
+      <h2
+        id="install-title"
+        className="px-3 text-section leading-[1.05] font-bold tracking-display text-balance max-[30rem]:text-[clamp(2rem,9vw,2.4rem)]"
+      >
         {t('cta.title')}
         <span className="text-youtube">.</span>
       </h2>
