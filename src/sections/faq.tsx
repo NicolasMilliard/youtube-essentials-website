@@ -23,7 +23,7 @@ export function Faq() {
                 <span className="absolute h-full w-0.5 rounded-full bg-current transition-transform duration-200 ease-snap group-open:scale-y-0" />
               </span>
             </summary>
-            <p className="pr-6 pb-5.5 leading-[1.65] tracking-[-0.02em] text-pretty text-secondary [&_a]:underline [&_a]:underline-offset-3 [&_a]:transition-colors [&_a]:hover:text-link [&_a]:focus-visible:outline-1 [&_a]:focus-visible:outline-subtle">
+            <p className="pe-6 pb-5.5 leading-[1.65] tracking-[-0.02em] text-pretty text-secondary [&_a]:underline [&_a]:underline-offset-3 [&_a]:transition-colors [&_a]:hover:text-link [&_a]:focus-visible:outline-1 [&_a]:focus-visible:outline-subtle">
               <Trans t={t} i18nKey={`faq.${topic}.answer`} components={links} />
             </p>
           </details>

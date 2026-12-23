@@ -55,8 +55,8 @@ test('theme cycle follows the popup order', () => {
 })
 
 for (const language of codes) {
-  test(`Quiet watch matches the extension across the ${language} page`, () => {
-    const i18n = createI18n(language)
+  test(`Quiet watch matches the extension across the ${language} page`, async () => {
+    const i18n = await createI18n(language)
     expect(i18n.t('demo.quiet')).toBe('Quiet watch')
     expect(i18n.t('features.watch.description')).toContain('Quiet watch')
     expect(i18n.t('faq.sidebar.answer')).toContain('Quiet watch')

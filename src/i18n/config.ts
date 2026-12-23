@@ -1,30 +1,76 @@
 import { createInstance } from 'i18next'
 import en from './locales/en.json'
-import fr from './locales/fr.json'
+import type documents from './locales/en.pages.json'
 
 export const languages = {
-  en: { name: 'English', translation: en },
-  fr: { name: 'Français', translation: fr },
-} satisfies Record<string, { name: string; translation: typeof en }>
-export type Language = keyof typeof languages
-export const codes = Object.keys(languages) as Language[]
+  en: 'English',
+  fr: 'Français',
+  nl: 'Nederlands',
+  ro: 'Română',
+  'pt-PT': 'Português (Portugal)',
+  fi: 'Suomi',
+  pl: 'Polski',
+  ru: 'Русский',
+  ja: '日本語',
+  ar: 'العربية',
+}
+export type Locale = keyof typeof languages
+export const direction = (locale: Locale) => (locale === 'ar' ? 'rtl' : 'ltr')
+export const punctuation = (locale: string) => (locale === 'ja' ? '。' : '.')
+
+// Only reviewed locales belong here. This drives routes, menus, SEO and prerendering.
+export const published = {
+  en: {
+    translation: async () => ({ default: en }),
+    pages: () => import('./locales/en.pages.json'),
+  },
+  fr: {
+    translation: () => import('./locales/fr.json'),
+    pages: () => import('./locales/fr.pages.json'),
+  },
+} satisfies Partial<
+  Record<
+    Locale,
+    {
+      translation: () => Promise<{ default: typeof en }>
+      pages: () => Promise<{ default: typeof documents }>
+    }
+  >
+>
+export type Language = keyof typeof published
+export const codes = Object.keys(published) as Language[]
+
+export function preferredLanguage<T extends string>(
+  tags: readonly string[],
+  available: readonly T[],
+) {
+  for (const tag of tags) {
+    const lower = tag.toLowerCase()
+    const match =
+      available.find((code) => code.toLowerCase() === lower) ??
+      available.find((code) => code.split('-')[0] === lower.split('-')[0])
+    if (match) return match
+  }
+}
+
 export const pages = ['home', 'privacy', '404'] as const
 export type Page = (typeof pages)[number]
 export const pathFor = (code: Language, page: Page = 'home') =>
-  (code === 'en' ? '/' : '/' + code + '/') + (page === 'home' ? '' : page + '/')
+  (code === 'en' ? '/' : '/' + code.toLowerCase() + '/') + (page === 'home' ? '' : page + '/')
 export function translationPath(code: Language, page: Page, pathname?: string) {
   if (page !== '404' || !pathname) return pathFor(code, page)
   const suffix = pathname.slice(pathFor(languageFor(pathname)).length)
   return pathFor(code) + suffix
 }
 export function languageFor(path: string) {
-  return codes.find((code) => code === path.split('/')[1]) ?? 'en'
+  return codes.find((code) => code.toLowerCase() === path.split('/')[1]) ?? 'en'
 }
-export function createI18n(lng: Language) {
+export async function createI18n(lng: Language) {
+  const { default: translation } = await published[lng].translation()
   const i18n = createInstance()
-  void i18n.init({
+  await i18n.init({
     lng,
-    resources: languages,
+    resources: { en: { translation: en }, [lng]: { translation } },
     fallbackLng: 'en',
     initAsync: false,
     interpolation: {

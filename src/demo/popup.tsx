@@ -41,9 +41,16 @@ export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState)
         role="switch"
         aria-checked={settings[key]}
         onClick={() => toggle(key)}
-        className="setting group flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2 py-1 text-left hover:bg-muted"
+        className="setting group flex min-h-11 w-full items-center gap-2.5 rounded-lg px-2 py-1 text-start hover:bg-muted"
       >
-        <Glyph size={18} aria-hidden className="shrink-0 @max-2xs:hidden" />
+        <Glyph
+          size={18}
+          aria-hidden
+          className={
+            'shrink-0 @max-2xs:hidden' +
+            (key === 'allow' || key === 'quiet' ? ' rtl:-scale-x-100' : '')
+          }
+        />
         <span className="grow">
           {t(`demo.${key}`)}
           {key === 'quiet' && (
@@ -54,7 +61,7 @@ export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState)
           aria-hidden
           className="track h-5 w-9 flex-none rounded-2xl bg-switch-track p-0.75 group-aria-checked:bg-foreground group-active:scale-93"
         >
-          <span className="block size-3.5 rounded-full bg-switch-thumb group-aria-checked:translate-x-4" />
+          <span className="block size-3.5 rounded-full bg-switch-thumb ltr:group-aria-checked:translate-x-4 rtl:group-aria-checked:-translate-x-4" />
         </span>
       </button>
     )
@@ -63,14 +70,14 @@ export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState)
     <aside
       aria-label={t('demo.settings')}
       data-theme={theme}
-      className="popup relative mx-auto mt-4 max-w-120 rounded-3xl shadow-popup motion-safe:origin-[75%_30%] motion-safe:animate-popup transition-colors duration-200 ease-[ease] @5xl:absolute @5xl:top-14 @5xl:right-[-4%] @5xl:m-0 @5xl:w-72 @7xl:right-[-6%] @7xl:w-76 border border-line bg-background p-3 text-sm tracking-tight text-foreground"
+      className="popup relative mx-auto mt-4 max-w-120 rounded-3xl shadow-popup motion-safe:origin-[75%_30%] motion-safe:rtl:origin-[25%_30%] motion-safe:animate-popup transition-colors duration-200 ease-[ease] @5xl:absolute @5xl:top-14 @5xl:inset-e-[-4%] @5xl:m-0 @5xl:w-72 @7xl:inset-e-[-6%] @7xl:w-76 border border-line bg-background p-3 text-sm tracking-tight text-foreground"
     >
-      <div className="popup-header flex items-center gap-2 border-b border-line pb-1 pl-2">
+      <div className="popup-header flex items-center gap-2 border-b border-line pb-1 ps-2">
         <img src="/icon.png" alt="" className="size-7 @max-2xs:hidden" />
         <strong className="grow text-base tracking-tighter">YouTube Essentials</strong>
         <button
           type="button"
-          className="theme-button relative active:scale-93 grid size-11 place-items-center rounded-xl hover:bg-muted"
+          className="theme-button relative shrink-0 active:scale-93 grid size-11 place-items-center rounded-xl hover:bg-muted"
           aria-label={`${t(`demo.${theme}`)}. ${label}`}
           onKeyDown={(event) => {
             if (event.key === 'Escape') setTooltipDismissed(true)
@@ -83,7 +90,7 @@ export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState)
           <span
             role="tooltip"
             hidden={tooltipDismissed}
-            className="pointer-events-none absolute right-0 bottom-full w-max max-w-56 rounded-lg bg-foreground px-3 py-2 text-xs text-background opacity-0"
+            className="pointer-events-none absolute inset-e-0 bottom-full w-max max-w-56 rounded-lg bg-foreground px-3 py-2 text-xs text-background opacity-0"
           >
             {label}
           </span>

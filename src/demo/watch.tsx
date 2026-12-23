@@ -17,7 +17,7 @@ function Player({ video, shopping }: { video: Video; shopping: boolean }) {
       <Still video={video} />
       <span
         aria-hidden={shopping}
-        className="shopping-card absolute aria-hidden:-translate-y-1 aria-hidden:opacity-0 top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink"
+        className="shopping-card absolute aria-hidden:-translate-y-1 aria-hidden:opacity-0 top-2 inset-e-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink"
       >
         <ShoppingBagIcon size={16} />
         {t('demo.product')}

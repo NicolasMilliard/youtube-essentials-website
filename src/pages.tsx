@@ -1,12 +1,8 @@
-import { codes, pathFor, type Language } from './i18n/config'
-import en from './i18n/locales/en.pages.json'
-import fr from './i18n/locales/fr.pages.json'
+import { codes, pathFor, published, punctuation, type Language } from './i18n/config'
 import { repository, site } from './lib/constants'
 
-const translations = { en, fr } satisfies Record<Language, typeof en>
-
-export function renderDocument(language: Language, page: 'privacy' | '404') {
-  const copy = translations[language]
+export async function renderDocument(language: Language, page: 'privacy' | '404') {
+  const { default: copy } = await published[language].pages()
   const home = pathFor(language)
   const privacy = page === 'privacy'
   const title = privacy ? copy.title : copy.missing
@@ -44,7 +40,7 @@ export function renderDocument(language: Language, page: 'privacy' | '404') {
         )}
         <h1 className="text-section leading-tight font-bold tracking-display text-balance">
           {title}
-          <span className="text-youtube">.</span>
+          <span className="text-youtube">{punctuation(language)}</span>
         </h1>
         {privacy && (
           <>
@@ -62,7 +58,7 @@ export function renderDocument(language: Language, page: 'privacy' | '404') {
                     typeof block === 'string' ? (
                       <p key={block}>{block}</p>
                     ) : (
-                      <ul key={block[0]} className="mt-3 list-disc space-y-1 pl-6">
+                      <ul key={block[0]} className="mt-3 list-disc space-y-1 ps-6">
                         {block.map((item) => (
                           <li key={item}>{item}</li>
                         ))}
@@ -84,7 +80,9 @@ export function renderDocument(language: Language, page: 'privacy' | '404') {
           href={home}
           className="mt-9 inline-flex min-h-12 items-center gap-3 rounded-xl bg-ink px-5 text-sm font-semibold text-white transition-colors hover:bg-link"
         >
-          <span aria-hidden>←</span>
+          <span aria-hidden className="rtl:-scale-x-100">
+            ←
+          </span>
           {copy.back}
         </a>
       </main>

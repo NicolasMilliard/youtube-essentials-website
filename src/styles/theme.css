@@ -1,10 +1,4 @@
-@font-face {
-  font-family: Inter;
-  font-style: normal;
-  font-weight: 100 900;
-  font-display: swap;
-  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
-}
+@import '@fontsource-variable/inter/index.css';
 @theme {
   --container-demo: 65.625rem;
   --text-hero: clamp(3rem, 6.5vw, 6.35rem);
@@ -24,7 +18,7 @@
   --animate-punctuation: punctuation 410ms 180ms var(--ease-snap) backwards;
   --animate-menu-in: open 160ms var(--ease-snap);
   --animate-menu-out: close 110ms ease-out;
-  --font-sans: Inter, system-ui, sans-serif;
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
   --color-background: #fff;
   --color-panel: #fcfcfd;
   --color-muted: #f7f7f8;

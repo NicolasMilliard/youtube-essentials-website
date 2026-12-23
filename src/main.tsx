@@ -1,10 +1,11 @@
 import { createRoot, hydrateRoot } from 'react-dom/client'
 import './styles/globals.css'
 import { renderPage } from './App'
-import { pathFor, languageFor } from './i18n/config'
+import { direction, pathFor, languageFor } from './i18n/config'
 
 const language = languageFor(location.pathname)
 document.documentElement.lang = language
+document.documentElement.dir = direction(language)
 const root = document.getElementById('root')!
 const path = location.pathname.replace(/\/?$/, '/')
 const page =

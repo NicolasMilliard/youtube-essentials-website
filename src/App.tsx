@@ -1,6 +1,6 @@
 import { SkipLink } from './components/skip-link'
 import { I18nextProvider } from 'react-i18next'
-import { codes, createI18n, pathFor, type Page, type Language } from './i18n/config'
+import { codes, createI18n, punctuation, pathFor, type Page, type Language } from './i18n/config'
 import { site, repository, stores } from './lib/constants'
 import { Footer } from './components/layout/footer'
 import { Header } from './components/layout/header'
@@ -10,11 +10,11 @@ import { Features } from './sections/features'
 import { Hero } from './sections/hero'
 
 export async function renderPage(language: Language, page: Page) {
-  const i18n = createI18n(language)
+  const i18n = await createI18n(language)
   const content =
     page === 'home'
       ? renderHome(language, i18n)
-      : (await import('./pages')).renderDocument(language, page)
+      : await (await import('./pages')).renderDocument(language, page)
   return (
     <I18nextProvider i18n={i18n}>
       <SkipLink href="#main">{i18n.t('skipMain')}</SkipLink>
@@ -23,8 +23,8 @@ export async function renderPage(language: Language, page: Page) {
     </I18nextProvider>
   )
 }
-function renderHome(language: Language, i18n: ReturnType<typeof createI18n>) {
-  const title = `YouTube Essentials — ${i18n.t('title')}.`
+function renderHome(language: Language, i18n: Awaited<ReturnType<typeof createI18n>>) {
+  const title = `YouTube Essentials — ${i18n.t('title')}${punctuation(language)}`
   const description = i18n.t('meta')
   const url = site + pathFor(language)
   const image = `${site}/share-${language}.png`

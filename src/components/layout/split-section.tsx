@@ -1,3 +1,5 @@
+import { useTranslation } from 'react-i18next'
+import { punctuation } from '../../i18n/config'
 import type { ReactNode } from 'react'
 import { useSectionReveal } from '../../sections/use-section-reveal'
 
@@ -8,6 +10,7 @@ type SplitSectionProps = {
 }
 
 export function SplitSection({ id, title, children }: SplitSectionProps) {
+  const { i18n } = useTranslation()
   const section = useSectionReveal(id, 'h2, li, details')
   return (
     <section
@@ -22,7 +25,7 @@ export function SplitSection({ id, title, children }: SplitSectionProps) {
         className="text-section leading-[1.05] font-bold tracking-display text-balance md:max-w-[11ch]"
       >
         {title}
-        <span className="text-youtube">.</span>
+        <span className="text-youtube">{punctuation(i18n.language)}</span>
       </h2>
       {children}
     </section>

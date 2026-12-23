@@ -51,3 +51,14 @@ against the localized interface, especially Shorts, Playables and Shopping.
 5. Ask a second fluent speaker to review the translation in context. Record
    ambiguities and corrections in the review. Clearly flag translations that
    still need review by a native speaker.
+
+## Enabling a locale
+
+1. Add `locales/<tag>.json` and `locales/<tag>.pages.json` using the exact tag
+   from `languages` in `config.ts`. Use `pt-PT` for European Portuguese.
+2. Add both import functions to `published` in a review branch. This enables
+   the menu, language suggestions, prerendering, alternate links and sitemap.
+   URLs use lowercase tags (for example, `/pt-pt/`).
+3. Add `public/share-<tag>.png` (1200 × 630) before release. Run `bun run verify`
+   and inspect the generated home, privacy and 404 pages. Keep the locale
+   out of the production registry until review is complete.

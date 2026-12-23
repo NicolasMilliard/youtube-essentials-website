@@ -15,7 +15,7 @@ export function Footer({ language }: { language: Language }) {
         <img src="/icon.png" alt="" width="30" height="30" />
         YouTube Essentials
       </a>
-      <small className="order-last w-full text-center text-[0.8125rem] leading-relaxed text-balance text-secondary sm:text-left xl:order-0 xl:w-auto">
+      <small className="order-last w-full text-center text-[0.8125rem] leading-relaxed text-balance text-secondary sm:text-start xl:order-0 xl:w-auto">
         <Trans
           t={t}
           i18nKey="footer.credit"
@@ -31,7 +31,7 @@ export function Footer({ language }: { language: Language }) {
           }}
         />
       </small>
-      <div className="flex flex-wrap items-center justify-center gap-x-5 font-medium sm:gap-x-6 xl:ml-auto">
+      <div className="flex flex-wrap items-center justify-center gap-x-5 font-medium sm:gap-x-6 xl:ms-auto">
         <a
           className="flex min-h-11 items-center text-secondary transition-colors hover:text-link"
           href={pathFor(language, 'privacy')}

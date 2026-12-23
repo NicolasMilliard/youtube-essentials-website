@@ -2,7 +2,7 @@ import { site } from '../src/lib/constants'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { renderToString } from 'react-dom/server'
 import { renderPage } from '../src/App'
-import { codes, pages, pathFor } from '../src/i18n/config'
+import { codes, direction, pages, pathFor } from '../src/i18n/config'
 
 const template = await readFile('dist/index.html', 'utf8')
 const urls: string[] = []
@@ -17,7 +17,7 @@ for (const code of codes) {
     if (!head?.includes('<title>') || !template.includes('<div id="root"></div>'))
       throw new Error('Invalid prerender template')
     const html = template
-      .replace('lang="en"', `lang="${code}"`)
+      .replace('lang="en"', `lang="${code}" dir="${direction(code)}"`)
       .replace('</head>', () => head + '</head>')
       .replace('<div id="root"></div>', () => `<div id="root">${markup.slice(head.length)}</div>`)
     await mkdir(dir, { recursive: true })

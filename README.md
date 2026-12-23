@@ -2,7 +2,7 @@
 
 Run `bun install` and `bun run dev` for local development. Use `bun run typecheck`, `bun run lint` and `bun run build` for verification. Run `bun run preview` to test the static output in `dist/`.
 
-English lives at `/` and French at `/fr/`. Add translations under `src/i18n/locales` and register them in `src/i18n/config.ts`. The build generates the corresponding pages and alternate links. Check font coverage when adding languages.
+English lives at `/` and French at `/fr/`. See the [localization guide](src/i18n/README.md) for the glossary, review checklist and instructions for enabling a locale.
 
 The interactive demo in `src/demo` starts unfiltered to make changes visible. It uses fictional metadata and simulated playback. The mountain image, thumbnail sheet and browser logos come from the supplied prototype. Confirm image rights before publication. The product icon comes from the extension. Store links are in `src/lib/constants.ts`.
 
@@ -12,6 +12,6 @@ The production build includes a sitemap, robots.txt and cache headers for hashed
 
 In Workers Builds, connect this repository, select `main`, build with `bun run verify` and deploy with `npx wrangler deploy`. The build includes TypeScript checks. Keep deployment in one place to avoid duplicate releases.
 
-The extension policy is published at `/privacy/` and `/fr/privacy/`. When the extension's PRIVACY.md changes, update both `src/i18n/locales/*.pages.json` files, including the revision date. The policy describes the extension only.
+The extension policy is published at `/privacy/` and `/fr/privacy/`. When the extension's PRIVACY.md changes, update all `src/i18n/locales/*.pages.json` files, including the revision date. The policy describes the extension only.
 
 Use `npx wrangler dev --local` after building to test the production routing. Missing URLs under `/fr/` should return the French 404 and other unknown URLs the English 404.

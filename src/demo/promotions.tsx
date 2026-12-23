@@ -118,13 +118,13 @@ export function Featured({ watch }: { watch: DemoState['watch'] }) {
       data-shelf="promo"
       type="button"
       onClick={() => watch(videos[0])}
-      className="relative col-span-full isolate overflow-hidden rounded-xl bg-black p-4 text-left sm:p-6"
+      className="relative col-span-full isolate overflow-hidden rounded-xl bg-black p-4 text-start sm:p-6"
     >
       <img
         src="/summit-preview.webp"
         loading="lazy"
         alt=""
-        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:mask-[linear-gradient(90deg,transparent,black_85%)]"
+        className="absolute inset-0 -z-10 size-full object-cover object-left opacity-50 sm:opacity-100 sm:ltr:mask-[linear-gradient(90deg,transparent,black_85%)] sm:rtl:mask-[linear-gradient(270deg,transparent,black_85%)]"
       />
       <span className="flex items-center gap-2 text-xs font-medium">
         <YoutubeLogoIcon aria-hidden weight="fill" className="text-youtube" size={23} />

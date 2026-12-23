@@ -41,7 +41,7 @@ export function VideoCard({
       layout="position"
       type="button"
       onClick={() => watch(video)}
-      className={'group min-w-0 text-left ' + (compact ? 'flex items-start gap-2' : 'block')}
+      className={'group min-w-0 text-start ' + (compact ? 'flex items-start gap-2' : 'block')}
     >
       <span
         className={
@@ -50,7 +50,10 @@ export function VideoCard({
         }
       >
         <Still video={video} />
-        <span className="absolute right-1 bottom-1 rounded bg-black/80 px-1 text-[11px] font-medium">
+        <span
+          dir="ltr"
+          className="absolute right-1 bottom-1 rounded bg-black/80 px-1 text-[11px] font-medium"
+        >
           {video.duration}
         </span>
       </span>

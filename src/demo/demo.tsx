@@ -26,9 +26,9 @@ export function Demo() {
           <p className="mb-4 text-sm tracking-tight text-secondary">{t('demo.hint')}</p>
           <div
             data-nosnippet=""
-            className="stage relative mx-auto max-w-demo text-left @5xl:w-[92%]"
+            className="stage relative mx-auto max-w-demo text-start @5xl:w-[92%]"
           >
-            <div className="screen max-w-demo motion-safe:animate-screen [--offset:24px] rounded-2xl shadow-screen-mobile md:shadow-screen @5xl:pr-64 bg-ink px-3 pb-3 text-white sm:rounded-3xl sm:px-5 sm:pb-5">
+            <div className="screen max-w-demo motion-safe:animate-screen [--offset:24px] rounded-2xl shadow-screen-mobile md:shadow-screen @5xl:pe-64 bg-ink px-3 pb-3 text-white sm:rounded-3xl sm:px-5 sm:pb-5">
               <div className="youtube-bar flex h-14 @max-2xs:h-auto @max-2xs:flex-wrap items-center justify-between gap-3 sm:h-16">
                 <div className="flex items-center gap-3">
                   <ListIcon aria-hidden size={19} />
@@ -44,7 +44,7 @@ export function Demo() {
                 </div>
                 <div
                   aria-hidden
-                  className="hidden w-2/5 items-center justify-between overflow-hidden rounded-full border border-white/20 pl-4 text-sm text-white/70 @min-[40rem]:flex"
+                  className="hidden w-2/5 items-center justify-between overflow-hidden rounded-full border border-white/20 ps-4 text-sm text-white/70 @min-[40rem]:flex"
                 >
                   {t('search')}
                   <span className="bg-white/10 px-5 py-2">

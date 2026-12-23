@@ -154,7 +154,7 @@
   }
   .popup-header {
     gap: 6px;
-    padding-left: 4px;
+    padding-inline-start: 4px;
   }
   .setting {
     gap: 8px;
