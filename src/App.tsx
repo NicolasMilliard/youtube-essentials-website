@@ -1,6 +1,6 @@
 import { SkipLink } from './components/skip-link'
 import { I18nextProvider } from 'react-i18next'
-import { codes, createI18n, pathFor, type Language } from './i18n/config'
+import { codes, createI18n, pathFor, type Page, type Language } from './i18n/config'
 import { site, repository, stores } from './lib/constants'
 import { Footer } from './components/layout/footer'
 import { Header } from './components/layout/header'
@@ -9,14 +9,27 @@ import { Faq } from './sections/faq'
 import { Features } from './sections/features'
 import { Hero } from './sections/hero'
 
-export function renderPage(language: Language) {
+export async function renderPage(language: Language, page: Page) {
   const i18n = createI18n(language)
+  const content =
+    page === 'home'
+      ? renderHome(language, i18n)
+      : (await import('./pages')).renderDocument(language, page)
+  return (
+    <I18nextProvider i18n={i18n}>
+      <SkipLink href="#main">{i18n.t('skipMain')}</SkipLink>
+      <Header language={language} page={page} />
+      {content}
+    </I18nextProvider>
+  )
+}
+function renderHome(language: Language, i18n: ReturnType<typeof createI18n>) {
   const title = `YouTube Essentials — ${i18n.t('title')}.`
   const description = i18n.t('meta')
   const url = site + pathFor(language)
   const image = `${site}/share-${language}.png`
   return (
-    <I18nextProvider i18n={i18n}>
+    <>
       <title>{title}</title>
       <meta name="description" content={description} />
       <meta property="og:type" content="website" />
@@ -34,15 +47,14 @@ export function renderPage(language: Language) {
         <link key={code} rel="alternate" hrefLang={code} href={site + pathFor(code)} />
       ))}
       <link rel="alternate" hrefLang="x-default" href={site + '/'} />
-      <SkipLink href="#main">{i18n.t('skipMain')}</SkipLink>
-      <Header language={language} />
+
       <main id="main" tabIndex={-1} className="scroll-mt-24">
         <Hero />
         <Features />
         <Faq />
         <CallToAction />
       </main>
-      <Footer />
+      <Footer language={language} />
       <script type="application/ld+json">
         {JSON.stringify({
           '@context': 'https://schema.org',
@@ -59,6 +71,6 @@ export function renderPage(language: Language) {
           sameAs: repository,
         }).replaceAll('<', '\\u003c')}
       </script>
-    </I18nextProvider>
+    </>
   )
 }

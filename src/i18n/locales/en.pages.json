@@ -1,0 +1,109 @@
+{
+  "title": "Privacy Policy",
+  "date": "Last updated: October 23, 2026",
+  "back": "Back to home",
+  "missing": "Page not found",
+  "contact": "Open an issue",
+  "sections": [
+    {
+      "title": "Data collection",
+      "blocks": [
+        "YouTube Essentials does not collect personal or sensitive user data.",
+        "The extension does not use:",
+        [
+          "Analytics",
+          "Tracking",
+          "Advertising",
+          "User accounts",
+          "Remote servers",
+          "External APIs",
+          "Telemetry"
+        ]
+      ]
+    },
+    {
+      "title": "Local preferences",
+      "blocks": [
+        "YouTube Essentials stores extension preferences locally using the browser's extension storage API (chrome.storage.local in Chrome and browser.storage.local in Firefox).",
+        "These preferences currently include:",
+        [
+          "Whether Shorts are hidden",
+          "Whether Shorts remain available on creator channel pages",
+          "Whether Playables are hidden",
+          "Whether featured videos are hidden",
+          "Whether the watch-page sidebar is hidden (Quiet watch)",
+          "Whether opening the YouTube homepage redirects to subscriptions",
+          "Your selected appearance theme"
+        ],
+        "These settings remain on your device and are not transmitted to the developer or any third party."
+      ]
+    },
+    {
+      "title": "Website access",
+      "blocks": [
+        "YouTube Essentials runs only on YouTube pages.",
+        "Access to YouTube is used solely to modify the interface according to your preferences, such as hiding Shorts, Playables, featured videos, and related navigation or recommendation elements."
+      ]
+    },
+    {
+      "title": "Website content processing",
+      "blocks": [
+        "To identify the interface elements that should be hidden, YouTube Essentials processes a limited amount of YouTube page structure locally in your browser.",
+        "This may include inspecting DOM elements, labels, attributes, and links associated with Shorts, Playables, featured videos, or related interface controls.",
+        "This information:",
+        [
+          "Is processed only on your device",
+          "Is not stored as browsing data",
+          "Is not transmitted to the developer",
+          "Is not transmitted to third parties",
+          "Is not used for analytics, profiling, or advertising"
+        ],
+        "YouTube Essentials does not collect or transmit your:",
+        [
+          "Viewing history",
+          "Search history",
+          "Google or YouTube account information",
+          "Video activity",
+          "Comments",
+          "Subscriptions",
+          "Personal information"
+        ]
+      ]
+    },
+    {
+      "title": "Network requests",
+      "blocks": [
+        "YouTube Essentials does not make external network requests.",
+        "No browsing data, website content, or extension data is sent to the developer or third parties."
+      ]
+    },
+    {
+      "title": "Data retention",
+      "blocks": [
+        "The developer does not retain user data because YouTube Essentials does not transmit or remotely store user data.",
+        "Preferences stored locally by your browser remain on your device until they are changed, cleared, or the extension is uninstalled."
+      ]
+    },
+    {
+      "title": "Third parties",
+      "blocks": ["YouTube Essentials does not sell, share, or transfer user data to third parties."]
+    },
+    {
+      "title": "Changes to this policy",
+      "blocks": [
+        "This privacy policy may be updated if the functionality of YouTube Essentials changes.",
+        "Any change involving data collection, processing, or transmission will be reflected in this policy and in the Chrome Web Store and Firefox Add-ons privacy disclosures."
+      ]
+    },
+    {
+      "title": "Contact",
+      "blocks": [
+        "For questions, issues, or privacy concerns, please open an issue in the YouTube Essentials GitHub repository."
+      ]
+    }
+  ],
+  "intro": [
+    "YouTube Essentials is designed with privacy as a core principle.",
+    "The extension does not collect, transmit, sell, share, or analyze personal data."
+  ]
+}

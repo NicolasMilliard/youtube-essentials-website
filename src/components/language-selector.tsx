@@ -1,6 +1,6 @@
 import { CaretDownIcon, CheckIcon, GlobeIcon } from '@phosphor-icons/react'
 import { useTranslation } from 'react-i18next'
-import { languages, codes, pathFor, type Language } from '../i18n/config'
+import { languages, codes, translationPath, type Page, type Language } from '../i18n/config'
 import {
   DropdownMenu,
   DropdownMenuTrigger,
@@ -10,8 +10,10 @@ import {
 
 export function LanguageSelector({
   language,
+  page,
   onSelect,
 }: {
+  page: Page
   language: Language
   onSelect: () => void
 }) {
@@ -40,7 +42,11 @@ export function LanguageSelector({
             </DropdownMenuItem>
           ) : (
             <DropdownMenuItem key={code} asChild onSelect={onSelect}>
-              <a href={pathFor(code)} lang={code} hrefLang={code}>
+              <a
+                href={translationPath(code, page, globalThis.location?.pathname)}
+                lang={code}
+                hrefLang={code}
+              >
                 {languages[code].name}
               </a>
             </DropdownMenuItem>

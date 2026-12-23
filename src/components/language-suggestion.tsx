@@ -1,6 +1,13 @@
 import { ArrowRightIcon, TranslateIcon, XIcon } from '@phosphor-icons/react'
 import { useEffect, useState } from 'react'
-import { codes, languages, languageFor, pathFor, type Language } from '../i18n/config'
+import {
+  codes,
+  languages,
+  languageFor,
+  translationPath,
+  type Page,
+  type Language,
+} from '../i18n/config'
 
 function preferredLanguage() {
   for (const tag of navigator.languages) {
@@ -34,7 +41,7 @@ function trackScroll(toast: HTMLDivElement | null) {
   }
 }
 
-export function LanguageSuggestion({ onDismiss }: { onDismiss: () => void }) {
+export function LanguageSuggestion({ page, onDismiss }: { page: Page; onDismiss: () => void }) {
   const [language, setLanguage] = useState<Language>()
   useEffect(() => {
     const previous = document.referrer && new URL(document.referrer)
@@ -62,7 +69,7 @@ export function LanguageSuggestion({ onDismiss }: { onDismiss: () => void }) {
         >
           <a
             className="group flex min-h-11 items-center gap-3 rounded-xl px-3 transition-colors hover:text-link"
-            href={pathFor(language)}
+            href={translationPath(language, page, globalThis.location?.pathname)}
             hrefLang={language}
           >
             <TranslateIcon aria-hidden size={22} className="shrink-0" />

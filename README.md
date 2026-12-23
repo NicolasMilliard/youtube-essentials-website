@@ -6,4 +6,12 @@ English lives at `/` and French at `/fr/`. Add translations under `src/i18n/loca
 
 The interactive demo in `src/demo` starts unfiltered to make changes visible. It uses fictional metadata and simulated playback. The mountain image, thumbnail sheet and browser logos come from the supplied prototype. Confirm image rights before publication. The product icon comes from the extension. Store links are in `src/lib/constants.ts`.
 
-The production build includes a sitemap, robots.txt and cache headers for hashed assets on Cloudflare Pages. The canonical origin comes from `src/lib/constants.ts`. Social previews are static 1200 × 630 PNG files in `public/share-{language}.png`. Update them when changing the hero or adding a language. The demo uses a 960 px WebP preview and reserves the full-size image for high-density desktop playback.
+The production build includes a sitemap, robots.txt and cache headers for hashed assets on Cloudflare Workers Static Assets. The canonical origin comes from `src/lib/constants.ts`. Social previews are static 1200 × 630 PNG files in `public/share-{language}.png`. Update them when changing the hero or adding a language. The demo uses a 960 px WebP preview and reserves the full-size image for high-density desktop playback.
+
+## Production
+
+In Workers Builds, connect this repository, select `main`, build with `bun run verify` and deploy with `npx wrangler deploy`. The build includes TypeScript checks. Keep deployment in one place to avoid duplicate releases.
+
+The extension policy is published at `/privacy/` and `/fr/privacy/`. When the extension's PRIVACY.md changes, update both `src/i18n/locales/*.pages.json` files, including the revision date. The policy describes the extension only.
+
+Use `npx wrangler dev --local` after building to test the production routing. Missing URLs under `/fr/` should return the French 404 and other unknown URLs the English 404.

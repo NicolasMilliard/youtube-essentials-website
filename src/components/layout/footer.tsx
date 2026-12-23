@@ -3,7 +3,8 @@ import { Trans, useTranslation } from 'react-i18next'
 import { authorProfile, repository, supportUrl } from '../../lib/constants'
 import { GitHubMark } from '../github-mark'
 
-export function Footer() {
+import { pathFor, type Language } from '../../i18n/config'
+export function Footer({ language }: { language: Language }) {
   const { t } = useTranslation()
   return (
     <footer className="mx-auto flex max-w-7xl flex-col items-center gap-x-6 gap-y-2 px-5 py-7 text-sm tracking-tight sm:flex-row sm:flex-wrap sm:justify-between sm:px-8 sm:py-9">
@@ -31,6 +32,12 @@ export function Footer() {
         />
       </small>
       <div className="flex flex-wrap items-center justify-center gap-x-5 font-medium sm:gap-x-6 xl:ml-auto">
+        <a
+          className="flex min-h-11 items-center text-secondary transition-colors hover:text-link"
+          href={pathFor(language, 'privacy')}
+        >
+          {t('footer.privacyLink')}
+        </a>
         {supportUrl && (
           <a
             href={supportUrl}

@@ -102,6 +102,7 @@
     "description": "Free for Chrome and Firefox on desktop."
   },
   "footer": {
+    "privacyLink": "Privacy",
     "credit": "An independent extension by <author>Nicolas Milliard</author>. Unaffiliated with YouTube.",
     "support": "Support the project"
   },
