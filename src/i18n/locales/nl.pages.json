@@ -8,7 +8,7 @@
     {
       "title": "Gegevensverzameling",
       "blocks": [
-        "YouTube Essentials verzamelt geen persoonlijke of gevoelige gegevens van gebruikers.",
+        "YouTube Essentials verzamelt geen persoonsgegevens of gevoelige gegevens van gebruikers.",
         "De extensie maakt geen gebruik van:",
         [
           "Analysetools",
@@ -49,7 +49,7 @@
       "title": "Verwerking van webpagina’s",
       "blocks": [
         "Om te bepalen welke onderdelen verborgen moeten worden, verwerkt YouTube Essentials lokaal in je browser een beperkt deel van de structuur van YouTube-pagina’s.",
-        "De extensie kan daarbij DOM-elementen, labels, kenmerken en links bekijken die verband houden met Shorts, Playables, uitgelichte video’s of de bijbehorende bedieningselementen.",
+        "De extensie kan daarbij DOM-elementen, labels, attributen en links bekijken die verband houden met Shorts, Playables, uitgelichte video’s of de bijbehorende bedieningselementen.",
         "Voor deze informatie geldt het volgende:",
         [
           "De informatie wordt alleen op je apparaat verwerkt.",

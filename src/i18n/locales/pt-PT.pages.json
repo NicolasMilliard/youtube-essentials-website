@@ -24,7 +24,7 @@
     {
       "title": "Preferências locais",
       "blocks": [
-        "O YouTube Essentials guarda as preferências da extensão localmente através da API de armazenamento de extensões do navegador (chrome.storage.local no Chrome e browser.storage.local no Firefox).",
+        "O YouTube Essentials guarda as preferências da extensão localmente através da API do navegador para armazenamento de dados das extensões (chrome.storage.local no Chrome e browser.storage.local no Firefox).",
         "Atualmente, estas preferências incluem:",
         [
           "Ocultar os Shorts",
@@ -42,7 +42,7 @@
       "title": "Acesso a sites",
       "blocks": [
         "O YouTube Essentials funciona apenas em páginas do YouTube.",
-        "O acesso ao YouTube é utilizado exclusivamente para adaptar a interface às suas preferências, por exemplo, para ocultar os Shorts, os jogos, os vídeos em destaque e os elementos de navegação ou as recomendações associados."
+        "A extensão usa o acesso ao YouTube apenas para adaptar a interface às suas preferências. Por exemplo, pode ocultar os Shorts, os jogos, os vídeos em destaque e os elementos de navegação ou de recomendação associados."
       ]
     },
     {
@@ -87,7 +87,7 @@
     {
       "title": "Terceiros",
       "blocks": [
-        "O YouTube Essentials não vende, partilha nem transfere dados dos utilizadores para terceiros."
+        "O YouTube Essentials não vende nem transfere dados dos utilizadores para terceiros, nem partilha esses dados com terceiros."
       ]
     },
     {

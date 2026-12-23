@@ -25,7 +25,7 @@
       "title": "Paikalliset asetukset",
       "blocks": [
         "YouTube Essentials tallentaa laajennuksen asetukset paikallisesti selaimen laajennuksille tarkoitetun tallennusrajapinnan avulla (Chromessa chrome.storage.local ja Firefoxissa browser.storage.local).",
-        "Tällä hetkellä tallennettaviin asetuksiin sisältyvät seuraavat valinnat:",
+        "Selain tallentaa tällä hetkellä muun muassa seuraavat asetukset:",
         [
           "Piilotetaanko Shorts-videot",
           "Näytetäänkö Shorts-videot edelleen sisällöntuottajien kanavasivuilla",
@@ -42,14 +42,14 @@
       "title": "Sivustojen käyttöoikeudet",
       "blocks": [
         "YouTube Essentials toimii vain YouTuben sivuilla.",
-        "YouTuben käyttöoikeutta käytetään ainoastaan käyttöliittymän mukauttamiseen asetustesi mukaan. Sen avulla voidaan esimerkiksi piilottaa Shorts-videot, Pelattavat, esiin nostetut videot sekä niihin liittyvät navigointikohteet ja suositukset."
+        "Laajennus tarvitsee pääsyn YouTubeen vain käyttöliittymän mukauttamiseen asetustesi mukaan. Se voi esimerkiksi piilottaa Shorts-videot, Pelattavat, esiin nostetut videot sekä niihin liittyvät navigointikohteet ja suositukset."
       ]
     },
     {
       "title": "Verkkosivujen sisällön käsittely",
       "blocks": [
         "YouTube Essentials käsittelee paikallisesti selaimessasi rajattua osaa YouTube-sivujen rakenteesta tunnistaakseen piilotettavat käyttöliittymän osat.",
-        "Laajennus voi tarkastella DOM-elementtejä, tunnisteita, attribuutteja ja linkkejä, jotka liittyvät Shorts-videoihin, peleihin, esiin nostettuihin videoihin tai niiden hallintatoimintoihin.",
+        "Laajennus voi tarkastella DOM-elementtejä, tunnisteita, attribuutteja ja linkkejä, jotka liittyvät Shorts-videoihin, Pelattavat-osioon, esiin nostettuihin videoihin tai niiden hallintatoimintoihin.",
         "Näitä tietoja koskevat seuraavat rajoitukset:",
         [
           "Tietoja käsitellään vain laitteellasi.",
@@ -105,7 +105,7 @@
     }
   ],
   "intro": [
-    "Yksityisyyden suoja on YouTube Essentialsin suunnittelun keskeinen periaate.",
+    "Yksityisyydensuoja on YouTube Essentialsin suunnittelun keskeinen periaate.",
     "Laajennus ei kerää, lähetä, myy, jaa eikä analysoi henkilötietoja."
   ]
 }

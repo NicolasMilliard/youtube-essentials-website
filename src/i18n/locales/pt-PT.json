@@ -1,7 +1,7 @@
 {
   "title": "YouTube sem distrações",
   "description": "Oculte os Shorts, os jogos e as recomendações.",
-  "benefit": "Veja os vídeos que escolheu.",
+  "benefit": "Concentre-se nos vídeos que veio ver.",
   "meta": "Oculte os Shorts, os jogos e as recomendações no YouTube. Uma extensão gratuita e de código aberto para o Chrome e o Firefox, sem rastreio.",
   "install": {
     "chrome": "Adicionar ao Chrome",
@@ -19,9 +19,9 @@
     "reset": "Repor demonstração",
     "shortsHeading": "Shorts",
     "shorts": "Ocultar Shorts",
-    "allow": "Mostrar nos canais",
+    "allow": "Mostrar nas páginas dos canais",
     "games": "Ocultar jogos",
-    "promo": "Ocultar conteúdos em destaque no YouTube",
+    "promo": "Ocultar conteúdos destacados pelo YouTube",
     "shopping": "Ocultar cartões de compras no leitor",
     "quiet": "{{quietWatch}}",
     "quietHint": "Oculta a barra lateral e as recomendações na página do vídeo.",
@@ -33,7 +33,7 @@
     "dark": "Escuro",
     "theme": "Mudar para o tema «{{next}}»",
     "watchNow": "Ver agora",
-    "featured": "Em destaque no YouTube",
+    "featured": "Seleção do YouTube",
     "playables": "Jogos",
     "product": "Compras",
     "subs": "Subscrições",
@@ -64,7 +64,7 @@
     },
     "watch": {
       "title": "Mais espaço para o vídeo",
-      "description": "O modo {{quietWatch}} oculta a barra lateral e as respetivas recomendações. Também pode ocultar os cartões de compras no leitor."
+      "description": "O modo {{quietWatch}} oculta a barra lateral com as recomendações. Também pode ocultar os cartões de compras no leitor."
     },
     "privacy": {
       "title": "As definições ficam no seu dispositivo",

@@ -13,6 +13,7 @@ import {
 } from '@phosphor-icons/react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { punctuation } from '../i18n/config'
 import { themes, type Setting } from './data'
 import type { DemoState } from './use-demo'
 
@@ -27,7 +28,7 @@ const icons = {
 }
 const themeIcons = { light: SunIcon, dark: MoonIcon, system: DesktopIcon }
 export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState) {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const [tooltipDismissed, setTooltipDismissed] = useState(false)
   const next = themes[theme]
   const Icon = themeIcons[theme]
@@ -78,7 +79,7 @@ export function Popup({ settings, toggle, theme, cycleTheme, reset }: DemoState)
         <button
           type="button"
           className="theme-button relative shrink-0 active:scale-93 grid size-11 place-items-center rounded-xl hover:bg-muted"
-          aria-label={`${t(`demo.${theme}`)}. ${label}`}
+          aria-label={`${t(`demo.${theme}`)}${punctuation(i18n.language)} ${label}`}
           onKeyDown={(event) => {
             if (event.key === 'Escape') setTooltipDismissed(true)
           }}

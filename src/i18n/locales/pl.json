@@ -13,9 +13,9 @@
   "search": "Szukaj",
   "dismissSuggestion": "Zamknij sugestię zmiany języka",
   "demo": {
-    "name": "Interaktywna wersja demonstracyjna",
+    "name": "Interaktywne demo",
     "home": "Strona główna YouTube",
-    "hint": "Wybierz film lub wypróbuj ustawienia",
+    "hint": "Wybierz film lub wypróbuj przełączniki",
     "reset": "Zresetuj demo",
     "shortsHeading": "Shorts",
     "shorts": "Ukryj filmy Shorts",
@@ -40,7 +40,7 @@
     "play": "Odtwórz podgląd",
     "pause": "Wstrzymaj podgląd",
     "feed": "Przeglądaj filmy",
-    "recommended": "Następny film",
+    "recommended": "Następne filmy",
     "mountain": "Samotnie przez Alpy • Zimowa przeprawa",
     "car": "Klasycznym Porsche za ostatnimi promieniami słońca",
     "tokyo": "Tokio po zmroku • Nocny spacer w deszczu",
@@ -48,7 +48,7 @@
     "forest": "Droga przez las",
     "camera": "Tydzień z aparatem analogowym",
     "building": "Ukryte piękno betonu",
-    "settings": "Ustawienia wersji demonstracyjnej",
+    "settings": "Ustawienia demo",
     "shortLabel": "Short · {{title}}"
   },
   "features": {
@@ -79,7 +79,7 @@
     },
     "restore": {
       "question": "Czy mogę przywrócić ukryte elementy?",
-      "answer": "Tak. Wyłącz odpowiedni filtr w rozszerzeniu, a ukryte elementy pojawią się ponownie w otwartych kartach YouTube. Przełączniki na tej stronie działają tylko w wersji demonstracyjnej."
+      "answer": "Tak. Wyłącz odpowiedni filtr w rozszerzeniu, a ukryte elementy pojawią się ponownie w otwartych kartach YouTube. Przełączniki na tej stronie wpływają tylko na demo."
     },
     "access": {
       "question": "Dlaczego rozszerzenie wymaga dostępu do YouTube?",
@@ -94,12 +94,12 @@
       "answer": "Tryb {{quietWatch}} ukrywa cały panel boczny, w tym czat na żywo, playlisty i transkrypcje, jeśli są w nim wyświetlane. Wyłącz ten tryb, aby je przywrócić. Autoodtwarzanie i ekrany końcowe pozostają bez zmian."
     },
     "mobile": {
-      "question": "Czy rozszerzenie działa na telefonie?",
+      "question": "Czy rozszerzenie działa na urządzeniach mobilnych?",
       "answer": "Rozszerzenie YouTube Essentials jest przeznaczone do Chrome i Firefoksa na komputerze. Nie wpływa na działanie aplikacji YouTube na urządzeniach z iOS lub Androidem."
     }
   },
   "cta": {
-    "title": "Wróć do swoich filmów",
+    "title": "Wróć do oglądania",
     "description": "Bezpłatnie w Chrome i Firefoksie na komputerze."
   },
   "footer": {

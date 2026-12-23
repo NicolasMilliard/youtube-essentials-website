@@ -63,25 +63,27 @@ against the localized interface, especially Shorts, Playables and Shopping.
    and inspect the generated home, privacy and 404 pages. Keep the locale
    out of the production registry until review is complete.
 
-## Japanese and Arabic review notes
+## Independent review of the eight additional languages
 
-Both locales have had an AI translation and a second pass against the English
-source. Independent native-speaker review is pending for both.
+Three independent AI reviewers compared the interface and privacy documents
+with the English source. The revisions were checked in the rendered site.
+Native-speaker review is still pending for all eight languages.
+
+The review clarified that the Shorts exception applies to channel pages and
+that switching the default page to Subscriptions is optional. The policies
+retain the source date, storage API names and preference list. Confirm whether
+the extension saves the Shopping setting before changing that list.
+
+### Japanese and Arabic
 
 - Japanese uses [ゲームルーム](https://support.google.com/youtube/answer/14328604?hl=ja)
   for the YouTube feature and ゲーム in introductory copy. The headline breaks
   after the Japanese comma on narrow screens.
-- Arabic uses Modern Standard Arabic. The theme control introduces each option
-  as a standalone label so the system setting and the light and dark options
-  all read naturally. Check the wording of الألعاب against the localized
+- Arabic uses Modern Standard Arabic. The theme control uses complete noun phrases
+  for the system, light and dark options. Check the wording of الألعاب against the localized
   YouTube interface during native review.
-- Both policies preserve the original date and list of preferences. Confirm
-  whether the extension saves the Shopping setting before revising that list.
 
-## Dutch, Romanian and European Portuguese review notes
-
-All three translations have had a second AI pass against the English source.
-Independent native-speaker review is pending for all three.
+### Dutch, Romanian and European Portuguese
 
 - Dutch uses informal “je”. The demo uses [Playables](https://support.google.com/youtube/answer/14328604?hl=nl)
   for the feature and the introduction uses “games”.
@@ -90,13 +92,8 @@ Independent native-speaker review is pending for all three.
 - European Portuguese uses “definições”, “subscrições”, “separador”, “ecrã”
   and “telemóvel”. Verify “Jogos” against the YouTube interface in Portugal
   during native review. Use the tag `pt-PT` and the lowercase route `/pt-pt/`.
-- All three policies retain the source date, local storage API names and
-  preference list. The Shopping setting still needs confirmation in the extension.
 
-## Finnish, Polish and Russian review notes
-
-All three translations have had a second AI pass against the English source.
-Independent native-speaker review is pending for all three.
+### Finnish, Polish and Russian
 
 - Finnish uses [Pelattavat](https://support.google.com/youtube/answer/14328604?hl=fi)
   in the demo and “pelit” in introductory copy. Keep the hyphen in compounds
@@ -106,5 +103,3 @@ Independent native-speaker review is pending for all three.
 - Russian uses [Игротека](https://support.google.com/youtube/answer/14328604?hl=ru)
   for Playables and “Подписки” for the subscriptions tab. Theme labels agree
   with the feminine noun “тема”.
-- The policy translations retain the source date, local storage API names
-  and preference list. The Shopping setting still needs confirmation.

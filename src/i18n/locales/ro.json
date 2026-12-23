@@ -1,7 +1,7 @@
 {
   "title": "YouTube fără distrageri",
   "description": "Ascunde videoclipurile Shorts, jocurile și recomandările.",
-  "benefit": "Concentrează-te pe ce vrei să vezi.",
+  "benefit": "Urmărește ce ți-ai propus să vezi.",
   "meta": "Ascunde videoclipurile Shorts, jocurile și recomandările de pe YouTube. O extensie gratuită, cu sursă deschisă, pentru Chrome și Firefox. Nu îți urmărește activitatea.",
   "install": {
     "chrome": "Adaugă în Chrome",
@@ -19,9 +19,9 @@
     "reset": "Resetează demonstrația",
     "shortsHeading": "Shorts",
     "shorts": "Ascunde videoclipurile Shorts",
-    "allow": "Afișează-le pe canale",
+    "allow": "Arată-le pe paginile canalelor",
     "games": "Ascunde secțiunea Sală de jocuri",
-    "promo": "Ascunde videoclipurile din prim-plan",
+    "promo": "Ascunde conținutul din prim-plan",
     "shopping": "Ascunde cardurile de cumpărături din player",
     "quiet": "{{quietWatch}}",
     "quietHint": "Ascunde bara laterală cu recomandări de pe pagina de vizionare.",
@@ -60,11 +60,11 @@
     },
     "home": {
       "title": "Începe cu abonamentele tale",
-      "description": "Deschide YouTube direct în pagina Abonamente. Preferi pagina principală? Poți ascunde jocurile, videoclipurile din prim-plan și bannerele promoționale."
+      "description": "Deschide YouTube direct pe pagina Abonamente. Preferi pagina principală? Poți ascunde jocurile, videoclipurile din prim-plan și bannerele promoționale."
     },
     "watch": {
       "title": "Mai mult spațiu pentru videoclip",
-      "description": "{{quietWatch}} ascunde bara laterală și recomandările din ea. Poți ascunde și cardurile de cumpărături din player."
+      "description": "{{quietWatch}} ascunde bara laterală cu recomandări. Poți ascunde și cardurile de cumpărături din player."
     },
     "privacy": {
       "title": "Setările rămân pe dispozitivul tău",
@@ -87,7 +87,7 @@
     },
     "ads": {
       "question": "Extensia blochează reclamele?",
-      "answer": "Nu. YouTube Essentials poate ascunde bannerele promoționale de pe pagina principală și cardurile de cumpărături din player. Reclamele de dinaintea videoclipurilor și din timpul acestora se redau în continuare."
+      "answer": "Nu. YouTube Essentials poate ascunde bannerele promoționale de pe pagina principală și cardurile de cumpărături din player. Reclamele se redau în continuare înaintea videoclipurilor și în timpul lor."
     },
     "sidebar": {
       "question": "Unde au dispărut chatul live și playlisturile?",
@@ -95,7 +95,7 @@
     },
     "mobile": {
       "question": "Funcționează și pe telefon?",
-      "answer": "Extensia YouTube Essentials este concepută pentru Chrome și Firefox pe computer. Extensia nu modifică aplicația YouTube pentru iOS sau Android."
+      "answer": "Extensia YouTube Essentials este concepută pentru Chrome și Firefox pe computer. Nu modifică aplicația YouTube pentru iOS sau Android."
     }
   },
   "cta": {

@@ -1,7 +1,7 @@
 {
   "title": "YouTube zonder afleiding",
   "description": "Verberg Shorts, games en aanbevelingen.",
-  "benefit": "Kijk wat je zelf hebt gekozen.",
+  "benefit": "Bekijk de video’s waarvoor je kwam.",
   "meta": "Verberg Shorts, games en aanbevelingen op YouTube. Een gratis opensource-extensie voor Chrome en Firefox, zonder tracking.",
   "install": {
     "chrome": "Toevoegen aan Chrome",
@@ -19,7 +19,7 @@
     "reset": "Demo opnieuw instellen",
     "shortsHeading": "Shorts",
     "shorts": "Shorts verbergen",
-    "allow": "Wel tonen op kanalen",
+    "allow": "Wel tonen op kanaalpagina’s",
     "games": "Playables verbergen",
     "promo": "Uitgelichte content van YouTube verbergen",
     "shopping": "Shopping-kaarten in de speler verbergen",
@@ -60,7 +60,7 @@
     },
     "home": {
       "title": "Begin bij je abonnementen",
-      "description": "Laat YouTube meteen openen op het tabblad Abonnementen. Gebruik je liever de homepage? Verberg daar dan games, uitgelichte video’s en promotiebanners."
+      "description": "Open YouTube meteen op de pagina Abonnementen. Gebruik je liever de homepage? Verberg daar dan games, uitgelichte video’s en promotiebanners."
     },
     "watch": {
       "title": "Meer ruimte voor de video",
@@ -79,7 +79,7 @@
     },
     "restore": {
       "question": "Kan ik verborgen onderdelen weer tonen?",
-      "answer": "Ja. Schakel het betreffende filter uit in de extensie. De verborgen onderdelen verschijnen weer in alle geopende YouTube-tabbladen. De schakelaars op deze pagina werken alleen in de demo."
+      "answer": "Ja. Zet een filter uit in de extensie om de onderdelen die het verbergt weer te zien in je geopende YouTube-tabbladen. De schakelaars op deze pagina werken alleen in de demo."
     },
     "access": {
       "question": "Waarom heeft de extensie toegang tot YouTube nodig?",

@@ -3,7 +3,7 @@
   "date": "Ostatnia aktualizacja: 23 października 2026 r.",
   "back": "Wróć na stronę główną",
   "missing": "Nie znaleziono strony",
-  "contact": "Otwórz zgłoszenie",
+  "contact": "Utwórz zgłoszenie na GitHubie",
   "sections": [
     {
       "title": "Zbieranie danych",
@@ -24,11 +24,11 @@
     {
       "title": "Ustawienia lokalne",
       "blocks": [
-        "YouTube Essentials zapisuje ustawienia rozszerzenia lokalnie za pomocą udostępnianego przez przeglądarkę interfejsu API do przechowywania danych rozszerzeń (chrome.storage.local w Chrome i browser.storage.local w Firefoksie).",
+        "YouTube Essentials zapisuje ustawienia rozszerzenia lokalnie za pomocą interfejsu API przeglądarki do przechowywania danych rozszerzeń (chrome.storage.local w Chrome i browser.storage.local w Firefoksie).",
         "Obecnie zapisywane są między innymi następujące ustawienia:",
         [
           "Ukrywanie filmów Shorts",
-          "Pozostawienie filmów Shorts na stronach kanałów twórców",
+          "Wyświetlanie filmów Shorts na stronach kanałów twórców",
           "Ukrywanie gier",
           "Ukrywanie wyróżnionych filmów",
           "Ukrywanie panelu bocznego na stronie odtwarzania (Quiet watch)",
@@ -56,7 +56,7 @@
           "Nie są zapisywane jako dane przeglądania.",
           "Nie są przesyłane do twórcy rozszerzenia.",
           "Nie są przesyłane do osób trzecich.",
-          "Nie służą do analiz, profilowania ani wyświetlania reklam."
+          "Nie są wykorzystywane do analiz, profilowania ani celów reklamowych."
         ],
         "YouTube Essentials nie zbiera ani nie przesyła następujących danych:",
         [
@@ -100,12 +100,12 @@
     {
       "title": "Kontakt",
       "blocks": [
-        "Jeśli masz pytania, problemy lub wątpliwości dotyczące prywatności, otwórz zgłoszenie w repozytorium YouTube Essentials w serwisie GitHub."
+        "Jeśli masz pytania, problemy lub wątpliwości dotyczące prywatności, utwórz zgłoszenie w repozytorium YouTube Essentials na GitHubie."
       ]
     }
   ],
   "intro": [
-    "Ochrona prywatności jest jedną z podstawowych zasad, którymi kierowano się przy projektowaniu YouTube Essentials.",
+    "Ochrona prywatności to jedna z podstawowych zasad projektowania YouTube Essentials.",
     "Rozszerzenie nie zbiera, nie przesyła, nie sprzedaje, nie udostępnia ani nie analizuje danych osobowych."
   ]
 }

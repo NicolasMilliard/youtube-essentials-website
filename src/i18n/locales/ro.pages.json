@@ -28,7 +28,7 @@
         "În prezent, aceste preferințe includ:",
         [
           "Ascunderea videoclipurilor Shorts",
-          "Păstrarea videoclipurilor Shorts pe paginile canalelor creatorilor",
+          "Afișarea în continuare a videoclipurilor Shorts pe paginile canalelor creatorilor",
           "Ascunderea secțiunii Sală de jocuri",
           "Ascunderea videoclipurilor din prim-plan",
           "Ascunderea barei laterale de pe pagina de vizionare (Quiet watch)",
@@ -42,14 +42,14 @@
       "title": "Accesul la site-uri",
       "blocks": [
         "YouTube Essentials funcționează numai pe paginile YouTube.",
-        "Accesul la YouTube este folosit exclusiv pentru a adapta interfața la preferințele tale, de exemplu, pentru a ascunde videoclipurile Shorts, jocurile, videoclipurile din prim-plan și elementele de navigare sau recomandările asociate."
+        "Accesul la YouTube este folosit exclusiv pentru a adapta interfața la preferințele tale, de exemplu, pentru a ascunde videoclipurile Shorts, secțiunea Sală de jocuri, videoclipurile din prim-plan și elementele de navigare sau recomandările asociate."
       ]
     },
     {
       "title": "Prelucrarea conținutului paginilor web",
       "blocks": [
         "Pentru a identifica elementele interfeței care trebuie ascunse, YouTube Essentials prelucrează local, în browserul tău, o parte limitată din structura paginilor YouTube.",
-        "Extensia poate examina elementele DOM, etichetele, atributele și linkurile asociate videoclipurilor Shorts, jocurilor, videoclipurilor din prim-plan sau comenzilor aferente.",
+        "Extensia poate examina elementele DOM, etichetele, atributele și linkurile asociate videoclipurilor Shorts, secțiunii Sală de jocuri, videoclipurilor din prim-plan sau comenzilor aferente.",
         "Aceste informații:",
         [
           "Sunt prelucrate numai pe dispozitivul tău.",
@@ -87,7 +87,7 @@
     {
       "title": "Terți",
       "blocks": [
-        "YouTube Essentials nu vinde, nu divulgă și nu transferă date despre utilizatori către terți."
+        "YouTube Essentials nu vinde și nu transferă datele utilizatorilor către terți și nici nu le partajează cu aceștia."
       ]
     },
     {
@@ -106,6 +106,6 @@
   ],
   "intro": [
     "Protejarea vieții private este un principiu de bază în proiectarea extensiei YouTube Essentials.",
-    "Extensia nu colectează, nu transmite, nu vinde, nu divulgă și nu analizează date cu caracter personal."
+    "Extensia nu colectează, nu transmite, nu vinde, nu partajează și nu analizează date cu caracter personal."
   ]
 }

@@ -13,18 +13,18 @@
   "search": "Hae",
   "dismissSuggestion": "Sulje kieliehdotus",
   "demo": {
-    "name": "Kokeile laajennusta",
+    "name": "Interaktiivinen demo",
     "home": "YouTuben etusivu",
-    "hint": "Valitse video tai kokeile asetuksia",
+    "hint": "Valitse video tai kokeile kytkimiä",
     "reset": "Nollaa demo",
     "shortsHeading": "Shorts",
     "shorts": "Piilota Shorts-videot",
     "allow": "Näytä kanavasivuilla",
     "games": "Piilota Pelattavat",
-    "promo": "Piilota YouTuben nostot",
+    "promo": "Piilota YouTuben esiin nostamat videot",
     "shopping": "Piilota ostoskortit videosoittimesta",
     "quiet": "{{quietWatch}}",
-    "quietHint": "Piilota sivupalkki ja sen suositukset katselusivulla.",
+    "quietHint": "Piilota katselusivun sivupalkki ja sen suositukset.",
     "subscriptions": "Avaa oletuksena Tilaukset-sivu",
     "content": "Sisältö",
     "navigation": "Navigointi",
@@ -33,7 +33,7 @@
     "dark": "Tumma",
     "theme": "Vaihda teemaksi ”{{next}}”",
     "watchNow": "Katso nyt",
-    "featured": "YouTuben nostot",
+    "featured": "YouTuben valinta",
     "playables": "Pelattavat",
     "product": "Ostokset",
     "subs": "Tilaukset",
@@ -94,7 +94,7 @@
       "answer": "{{quietWatch}} piilottaa koko sivupalkin ja samalla siellä näkyvät livechatit, soittolistat ja tekstiversiot. Saat ne takaisin näkyviin poistamalla toiminnon käytöstä. Automaattinen toisto ja päätösruudut eivät muutu."
     },
     "mobile": {
-      "question": "Toimiiko laajennus puhelimella?",
+      "question": "Toimiiko laajennus mobiililaitteilla?",
       "answer": "YouTube Essentials on tarkoitettu Chromen ja Firefoxin tietokoneversioille. Se ei muuta YouTube-sovelluksen toimintaa iOS- tai Android-laitteilla."
     }
   },
@@ -108,5 +108,5 @@
     "support": "Tue projektia"
   },
   "skipMain": "Siirry sisältöön",
-  "skipDemo": "Ohita demo"
+  "skipDemo": "Ohita interaktiivinen demo"
 }
