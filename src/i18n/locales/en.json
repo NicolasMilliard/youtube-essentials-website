@@ -1,0 +1,15 @@
+{
+  "title": "YouTube, minus the noise",
+  "description": "Hide Shorts, games, and recommendations.",
+  "benefit": "Keep the videos you came to watch.",
+  "meta": "Hide Shorts, games, and recommendations on YouTube. A free, open-source extension for Chrome and Firefox. No tracking.",
+  "install": {
+    "chrome": "Add to Chrome",
+    "firefox": "Add to Firefox"
+  },
+  "facts": ["Free", "Open source", "No tracking"],
+  "language": "Language",
+  "suggest": "View in English",
+  "search": "Search",
+  "dismissSuggestion": "Dismiss language suggestion"
+}

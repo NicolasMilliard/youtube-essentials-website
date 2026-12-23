@@ -1,0 +1,152 @@
+@import 'tailwindcss';
+@import './theme.css';
+
+body {
+  color: var(--color-ink);
+  background: var(--color-background);
+  -webkit-font-smoothing: antialiased;
+}
+button {
+  cursor: pointer;
+}
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-link);
+    outline-offset: 4px;
+  }
+}
+.glass {
+  box-shadow:
+    0 2px 4px #11182704,
+    0 8px 28px #1118270a;
+}
+nav :is(a, button),
+.store {
+  transition:
+    color 150ms,
+    transform 180ms var(--ease-snap),
+    box-shadow 180ms;
+}
+@media (hover: hover) and (pointer: fine) {
+  nav :is(a, button):hover {
+    color: var(--color-link);
+  }
+  .store:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px #1118271a;
+  }
+}
+nav :is(a, button):active,
+.store:active {
+  transform: scale(0.97);
+}
+.hero {
+  padding-top: clamp(54px, 5vw, 92px);
+}
+h1 {
+  font-size: clamp(3rem, 6.5vw, 6.35rem);
+  letter-spacing: -0.065em;
+  word-spacing: 0.028em;
+}
+.intro {
+  font-size: clamp(1rem, 1.39vw, 1.28rem);
+}
+.screen {
+  max-width: 65.625rem;
+  box-shadow:
+    0 25px 48px -16px #0e111630,
+    0 8px 17px -8px #0002,
+    0 0 0 6px #16161a0a;
+}
+.showcase:before {
+  content: '';
+  position: absolute;
+  inset: -4rem 0 0;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(#d7d7da 0.85px, transparent 1.15px) center top / 17px 17px;
+  mask-image: linear-gradient(transparent, black 30%, black 65%, transparent);
+}
+@media (width<48rem) {
+  h1 {
+    font-size: clamp(2.4rem, 11.8vw, 4rem);
+    max-width: 13ch;
+  }
+  .intro {
+    max-width: 32rem;
+  }
+  .screen {
+    box-shadow:
+      0 16px 35px -10px #0003,
+      0 0 0 4px #1111;
+  }
+}
+@media (width<24rem) {
+  .stores {
+    flex-direction: column;
+    align-items: center;
+  }
+  .store {
+    width: 12rem;
+  }
+  nav {
+    font-size: 0.8rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .glass,
+  .hero > * {
+    animation: appear 500ms var(--ease-snap) backwards;
+  }
+  .glass {
+    --offset: -8px;
+  }
+  .intro {
+    animation-delay: 55ms;
+  }
+  .stores {
+    animation-delay: 95ms;
+  }
+  .facts {
+    animation-delay: 130ms;
+  }
+  .showcase {
+    --offset: 22px;
+    animation-delay: 180ms;
+  }
+  .language-toast {
+    animation: appear 280ms var(--ease-snap);
+  }
+  .menu {
+    animation: open 160ms var(--ease-snap);
+  }
+  .menu[data-state='closed'] {
+    animation: close 110ms ease-out;
+  }
+}
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(var(--offset, 12px));
+  }
+}
+@keyframes open {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+}
+@keyframes close {
+  to {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

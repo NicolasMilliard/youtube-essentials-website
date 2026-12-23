@@ -1,0 +1,22 @@
+import { useTranslation } from 'react-i18next'
+import { stores } from '../lib/constants'
+export function StoreButton({ browser }: { browser: keyof typeof stores }) {
+  const { t } = useTranslation()
+  return (
+    <a
+      href={stores[browser]}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="store flex min-h-12 items-center justify-center gap-2 rounded-xl border border-black/15 bg-white px-3 text-sm font-semibold tracking-tight shadow-sm first:border-ink first:bg-ink first:text-white sm:min-h-14 sm:gap-3 sm:px-6 sm:text-base"
+    >
+      <img
+        src={'/' + browser + '.png'}
+        alt=""
+        width="24"
+        height="24"
+        className="size-5 sm:size-6"
+      />
+      {t(`install.${browser}`)}
+    </a>
+  )
+}

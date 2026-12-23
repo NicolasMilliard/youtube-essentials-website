@@ -1,0 +1,52 @@
+import { CaretDownIcon, CheckIcon, GlobeIcon } from '@phosphor-icons/react'
+import { useTranslation } from 'react-i18next'
+import { languages, codes, pathFor, type Language } from '../i18n/config'
+import {
+  DropdownMenu,
+  DropdownMenuTrigger,
+  DropdownMenuContent,
+  DropdownMenuItem,
+} from './ui/dropdown-menu'
+
+export function LanguageSelector({
+  language,
+  onSelect,
+}: {
+  language: Language
+  onSelect: () => void
+}) {
+  const { t } = useTranslation()
+  return (
+    <DropdownMenu modal={false}>
+      <DropdownMenuTrigger
+        aria-label={t('language') + ', ' + languages[language].name}
+        className="group flex min-h-11 items-center gap-1.5 uppercase data-[state=open]:text-link"
+      >
+        <GlobeIcon size={19} aria-hidden />
+        {language}
+        <CaretDownIcon
+          aria-hidden
+          size={12}
+          weight="bold"
+          className="transition-transform group-data-[state=open]:rotate-180"
+        />
+      </DropdownMenuTrigger>
+      <DropdownMenuContent>
+        {codes.map((code) =>
+          code === language ? (
+            <DropdownMenuItem key={code} lang={code} aria-current="page" onSelect={onSelect}>
+              {languages[code].name}
+              <CheckIcon aria-hidden weight="bold" />
+            </DropdownMenuItem>
+          ) : (
+            <DropdownMenuItem key={code} asChild onSelect={onSelect}>
+              <a href={pathFor(code)} lang={code} hrefLang={code}>
+                {languages[code].name}
+              </a>
+            </DropdownMenuItem>
+          ),
+        )}
+      </DropdownMenuContent>
+    </DropdownMenu>
+  )
+}

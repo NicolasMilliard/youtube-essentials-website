@@ -1,0 +1,23 @@
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+}
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --color-background: #fff;
+  --color-panel: #fcfcfd;
+  --color-muted: #f7f7f8;
+  --color-line: #e5e7eb;
+  --color-foreground: #111827;
+  --color-subtle: #6b7280;
+  --color-switch-track: #858b98;
+  --color-switch-thumb: #fff;
+  --color-ink: #111113;
+  --color-secondary: #595960;
+  --color-youtube: #ff0033;
+  --color-link: #cc1425;
+  --ease-snap: cubic-bezier(0.23, 1, 0.32, 1);
+}

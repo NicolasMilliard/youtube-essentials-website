@@ -1,0 +1,15 @@
+{
+  "title": "YouTube, sans le bruit",
+  "description": "Masquez les Shorts, les jeux et les recommandations.",
+  "benefit": "Gardez les vidéos que vous avez choisies.",
+  "meta": "Masquez les Shorts, les jeux et les recommandations sur YouTube. Une extension gratuite et open source pour Chrome et Firefox, sans pistage.",
+  "install": {
+    "chrome": "Ajouter à Chrome",
+    "firefox": "Ajouter à Firefox"
+  },
+  "facts": ["Gratuit", "Open source", "Sans pistage"],
+  "language": "Langue",
+  "suggest": "Voir en français",
+  "search": "Rechercher",
+  "dismissSuggestion": "Fermer la suggestion de langue"
+}
