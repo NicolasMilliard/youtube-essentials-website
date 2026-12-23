@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next'
 import { StoreButton } from '../components/store-button'
-import { HeroPreview } from './hero-preview'
+import { Demo } from '../demo/demo'
 
 export function Hero() {
   const { t } = useTranslation()
@@ -30,7 +30,7 @@ export function Hero() {
           </li>
         ))}
       </ul>
-      <HeroPreview />
+      <Demo />
     </section>
   )
 }

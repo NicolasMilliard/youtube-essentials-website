@@ -117,11 +117,37 @@ h1 {
   .language-toast {
     animation: appear 280ms var(--ease-snap);
   }
+  @media (width >= 48rem) {
+    .language-toast {
+      animation-name: slide-in;
+      transition:
+        translate 230ms var(--ease-snap),
+        opacity 180ms ease-out;
+    }
+    .language-toast[inert] {
+      translate: 0 calc(-100% - 0.5rem);
+      opacity: 0;
+      transition:
+        translate 200ms var(--ease-snap),
+        opacity 150ms ease-in;
+    }
+  }
   .menu {
     animation: open 160ms var(--ease-snap);
   }
   .menu[data-state='closed'] {
     animation: close 110ms ease-out;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .language-toast[inert] {
+    visibility: hidden;
+  }
+}
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(16px);
   }
 }
 @keyframes appear {

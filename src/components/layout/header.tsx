@@ -10,7 +10,7 @@ export function Header({ language }: { language: Language }) {
   const dismiss = () => setDismissed(true)
   return (
     <header className="sticky top-4 z-30 mx-auto mt-4 max-w-7xl px-3 sm:px-8">
-      <nav className="glass flex min-h-15 items-center justify-between gap-2 rounded-2xl border border-black/8 bg-white/85 px-3 text-sm font-medium tracking-tight backdrop-blur-md backdrop-saturate-150 sm:min-h-17 sm:rounded-3xl sm:px-6">
+      <nav className="glass relative z-10 flex min-h-15 items-center justify-between gap-2 rounded-2xl border border-black/8 bg-white/85 px-3 text-sm font-medium tracking-tight backdrop-blur-md backdrop-saturate-150 sm:min-h-17 sm:rounded-3xl sm:px-6">
         <a
           href="#"
           className="flex min-h-11 items-center gap-2 font-bold tracking-tighter sm:text-xl"

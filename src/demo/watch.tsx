@@ -1,0 +1,67 @@
+import * as m from 'motion/react-m'
+import { ShoppingBagIcon, PlayIcon, PauseIcon } from '@phosphor-icons/react'
+import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
+import { VideoCard, Still } from './feed'
+import { videos, type Video } from './data'
+import type { DemoState } from './use-demo'
+
+function Player({ video, shopping }: { video: Video; shopping: boolean }) {
+  const { t } = useTranslation()
+  const [playing, setPlaying] = useState(false)
+  return (
+    <button
+      type="button"
+      aria-label={t(playing ? 'demo.pause' : 'demo.play')}
+      data-playing={playing}
+      className="player relative block aspect-video w-full overflow-hidden rounded-xl"
+      onClick={() => setPlaying(!playing)}
+    >
+      <Still video={video} />
+      {!shopping && (
+        <span className="absolute top-2 right-2 flex items-center gap-1 rounded-lg bg-white/95 px-2 py-1 text-xs font-medium text-ink">
+          <ShoppingBagIcon size={16} />
+          {t('demo.product')}
+        </span>
+      )}
+      <span className="absolute inset-0 m-auto grid size-11 place-items-center rounded-full bg-black/60">
+        {playing ? <PauseIcon weight="fill" /> : <PlayIcon weight="fill" />}
+      </span>
+      <span className="absolute inset-x-3 bottom-3 h-1 bg-white/40">
+        <span className="progress block h-full bg-youtube" />
+      </span>
+    </button>
+  )
+}
+export function Watch({ video, state }: { video: Video; state: DemoState }) {
+  const { t } = useTranslation()
+  const { settings, watch, navigate } = state
+  return (
+    <div className="flex flex-col gap-4 sm:flex-row">
+      <m.div layout transition={{ duration: 0.25 }} className="min-w-0 flex-1">
+        <Player key={video.id} video={video} shopping={settings.shopping} />
+        <h3 className="mt-3 text-lg leading-tight font-bold">{t(`demo.${video.id}`)}</h3>
+        <button
+          type="button"
+          onClick={() => navigate({ page: 'channel', channel: video.channel }, true)}
+          className="mt-2 flex min-h-11 items-center gap-2 text-sm font-medium hover:underline"
+        >
+          <span className="relative size-8 overflow-hidden rounded-full">
+            <Still video={video} />
+          </span>
+          {video.channel}
+        </button>
+      </m.div>
+      {!settings.quiet && (
+        <aside className="grid content-start gap-3 sm:w-1/3">
+          <h3 className="font-semibold">{t('demo.recommended')}</h3>
+          {videos
+            .filter((v) => v.id !== video.id)
+            .map((v) => (
+              <VideoCard key={v.id} compact video={v} watch={watch} />
+            ))}
+        </aside>
+      )}
+    </div>
+  )
+}

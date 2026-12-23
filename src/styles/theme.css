@@ -21,3 +21,22 @@
   --color-link: #cc1425;
   --ease-snap: cubic-bezier(0.23, 1, 0.32, 1);
 }
+[data-theme='system'] {
+  color-scheme: light dark;
+}
+[data-theme='dark'] {
+  color-scheme: dark;
+}
+[data-theme='light'] {
+  color-scheme: light;
+}
+[data-theme] {
+  --color-background: light-dark(#fff, #0f1012);
+  --color-panel: light-dark(#fcfcfd, #17181b);
+  --color-muted: light-dark(#f7f7f8, #1d1f23);
+  --color-line: light-dark(#e5e7eb, #2a2d33);
+  --color-foreground: light-dark(#111827, #f3f4f6);
+  --color-subtle: light-dark(#6b7280, #9ca3af);
+  --color-switch-track: light-dark(#858b98, #6b7280);
+  --color-switch-thumb: light-dark(#fff, #18181b);
+}

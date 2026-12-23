@@ -1,0 +1,147 @@
+.stage {
+  max-width: 65.625rem;
+}
+.viewport {
+  height: clamp(18rem, 43svh, 32rem);
+  scrollbar-width: thin;
+  scrollbar-color: #555 transparent;
+}
+.popup {
+  position: relative;
+  margin: 1rem auto 0;
+  max-width: 30rem;
+  box-shadow:
+    0 18px 48px -12px #0003,
+    0 2px 6px #0001;
+  transition:
+    background-color 0.2s,
+    color 0.2s,
+    border-color 0.2s;
+}
+.popup h3 {
+  margin: 0.75rem 0.5rem 0.125rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-subtle);
+}
+.track {
+  width: 2.25rem;
+  height: 1.25rem;
+  flex: none;
+  border-radius: 1rem;
+  background: var(--color-switch-track);
+  padding: 0.1875rem;
+  transition: background-color 0.18s;
+}
+.track:after {
+  content: '';
+  display: block;
+  width: 0.875rem;
+  height: 0.875rem;
+  background: var(--color-switch-thumb);
+  border-radius: 50%;
+  transition:
+    transform 0.2s var(--ease-snap),
+    background-color 0.18s;
+}
+.setting[aria-checked='true'] .track {
+  background: var(--color-foreground);
+}
+.setting[aria-checked='true'] .track:after {
+  transform: translateX(1rem);
+}
+.tile {
+  width: 100%;
+  aspect-ratio: 1;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+}
+.shorts .tile {
+  width: auto;
+  height: 100%;
+}
+@media (width<40rem) {
+  .feed:has(> .shorts):not(:has(> h3)) > :nth-child(-n + 2) {
+    order: -2;
+  }
+  .feed:not(:has(> h3)) > .shorts {
+    order: -1;
+  }
+}
+.still {
+  background-image: url(/thumbnails.webp);
+  background-size: 300% 200%;
+  transition: scale 0.3s var(--ease-snap);
+}
+@media (hover: hover) {
+  .group:hover .still {
+    scale: 1.04;
+  }
+}
+@media (width>=64rem) {
+  .stage {
+    width: 92%;
+  }
+  .screen {
+    padding-right: 16rem;
+  }
+  .viewport {
+    height: 32rem;
+  }
+  .popup {
+    position: absolute;
+    top: 50%;
+    right: -4%;
+    translate: 0 -50%;
+    width: 18rem;
+    margin: 0;
+  }
+}
+@media (width>=80rem) {
+  .popup {
+    right: -6%;
+    width: 19rem;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .page {
+    animation: appear 0.24s var(--ease-snap);
+  }
+  .popup {
+    animation: appear 0.48s 0.26s var(--ease-snap) backwards;
+  }
+  .player .still {
+    animation: pan 12s linear infinite alternate paused;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress {
+    width: 20%;
+  }
+  .player[data-playing='true'] .progress {
+    width: 60%;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .progress {
+    animation: play 12s linear infinite paused;
+    transform-origin: left;
+  }
+  .player[data-playing='true'] :is(.still, .progress) {
+    animation-play-state: running;
+  }
+}
+@keyframes pan {
+  to {
+    scale: 1.16;
+  }
+}
+@keyframes play {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
